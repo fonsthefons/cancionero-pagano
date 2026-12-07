@@ -612,6 +612,22 @@ body.drawer-open {
     font-size: 1rem;
 }
 
+.horas-session {
+    margin-left: 8px;
+    padding: 2px 8px;
+    min-height: 0;
+    font-size: 0.8rem;
+    line-height: 1.2;
+    vertical-align: middle;
+}
+
+@media (pointer: coarse) {
+    .horas-session {
+        min-height: 36px;
+        padding: 6px 10px;
+    }
+}
+
 .subtag-index {
     padding-left: 1em;
 }
@@ -1243,6 +1259,7 @@ body.tour-on .drawer .nav {
     .controls,
     .formula-pick,
     .syllables-toggle,
+    .horas-session,
     .print-dialog {
         display: none !important;
     }
@@ -14983,7 +15000,7 @@ const BOOK = {"storagePrefix": "cancionero-pagano.", "notationSetting": false, "
 
 const actionHandlers = {};
 
-// handler(button, song) — `song` is the enclosing .song element, or null.
+// handler(button, song, event) — `song` is the enclosing .song element, or null.
 function onAction(name, handler) {
     actionHandlers[name] = handler;
 }
@@ -14992,7 +15009,7 @@ document.addEventListener("click", (event) => {
     const button = event.target.closest("[data-action]");
     if (!button) return;
     const handler = actionHandlers[button.dataset.action];
-    if (handler) handler(button, button.closest(".song"));
+    if (handler) handler(button, button.closest(".song"), event);
 });
 
 // Set the text of every button with this data-action (e.g. global toggles).
@@ -15836,6 +15853,14 @@ onAction("session-toggle", (button, song) => {
 });
 onAction("session-clear", () => {
     if (confirm("Clear the whole session?")) setSession([]);
+});
+onAction("session-load", (button, _song, event) => {
+    event.preventDefault();
+    const ids = [...new Set((button.dataset.songs || "").split(","))]
+        .filter((id) => document.getElementById(id)?.classList.contains("song"));
+    setSession(ids);
+    document.getElementById("session").open = true;
+    setDrawerOpen(true);
 });
 
 // Share: a link with ?session=id1,id2 that replaces the opener's session
