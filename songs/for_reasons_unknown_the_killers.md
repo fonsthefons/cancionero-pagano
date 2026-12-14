@@ -14,24 +14,35 @@ F
 
    F
 I pack my case. I check my face.
-                    C                           G
-I look a little bit older. I look a little bit colder.
+                    C
+I look a little bit older.
+                     G
+I look a little bit colder.
       F
 With one deep breath, and one big step,
-                     C                           G
-I move a little bit closer. I move a little bit closer.
+                     C
+I move a little bit closer.
+                     G
+I move a little bit closer.
 
       F
-For reasons unknown. I caught my stride. I flew and flied.
-           C                            G          E
-I know if destiny's kind, I've got the rest on my mind.
+For reasons unknown.
+I caught my stride. I flew and flied.
+           C
+I know if destiny's kind,
+              G          E
+I've got the rest on my mind.
 
-        Am                             F
-But my heart, it don't beat, it don't beat the way it used to.
+        Am
+But my heart, it don't beat,
+          F
+it don't beat the way it used to.
         C                           G            E
 And my eyes, they don't see you no more.
-        Am                                 F
-And my lips, they don't kiss, they don't kiss the way they used to,
+        Am
+And my lips, they don't kiss,
+             F
+they don't kiss the way they used to,
         C                           G         E
 and my eyes don't recognize you no more.
 
@@ -41,16 +52,23 @@ For reasons unknown;
 for reasons unknown
 
               F
-There was an open chair. We sat down in the open chair.
-           C                            G          E
-I said if destiny's kind, I've got the rest on my mind.
+There was an open chair.
+We sat down in the open chair.
+           C
+I said if destiny's kind,
+              G          E
+I've got the rest on my mind.
 
-         Am                            F
-But my heart, it don't beat, it don't beat the way it used to.
+         Am
+But my heart, it don't beat,
+          F
+it don't beat the way it used to.
         C                           G        E
 And my eyes, they don't see you no more.
-        Am                                F
-And my lips, they don't kiss, they don't kiss the way they used to,
+        Am
+And my lips, they don't kiss,
+            F
+they don't kiss the way they used to,
         C                           G        E
 and my eyes don't recognize you at all.
 
@@ -59,12 +77,16 @@ For reasons unknown;
      C         F       Am         G
 for reasons unknown
 
-            C              F              Am               G
-I said my heart, it don't beat, it don't beat the way it used to
+            C              F
+I said my heart, it don't beat,
+          Am               G
+it don't beat the way it used to
         C               F           Am      G
 and my eyes don't recognize you no more.
-        Am               F                C                 G
-And my lips, they don't kiss, they don't kiss the way they used to,
+        Am               F
+And my lips, they don't kiss,
+            C                 G
+they don't kiss the way they used to,
         Am              F           C        G
 and my eyes don't recognize you no more.
 

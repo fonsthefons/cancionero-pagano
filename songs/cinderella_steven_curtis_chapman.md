@@ -16,8 +16,10 @@ G  C  D  Em  C  Csus2  C
 She spins and she sways to whatever song plays,
     D/B
 Without a care in the world.
-     C                                                    Em    D
-And I'm sitting here wearing the weight of the world on my shoulders.
+     C
+And I'm sitting here wearing the
+                         Em    D
+weight of the world on my shoulders.
      Em
 It's been a long day and there's still work to do,
        D/B
@@ -33,8 +35,10 @@ And I need to practice my dancin'"
 So I will dance with Cinderella
 Em            D          C
 While she is here in my arms
-       Em  D    G             C            D    Em  D
-'Cause I know something the prince never knew
+       Em  D    G
+'Cause I know something
+      C            D    Em  D
+the prince never knew
    G      G/A      G/B      C
 Oh I will dance with Cinderella
         Em            D        C
@@ -59,14 +63,18 @@ And I need to practice my dancin'"
 So I will dance with Cinderella
 Em            D          C
 While she is here in my arms
-       Em  D    G             C            D    Em  D
-'Cause I know something the prince never knew
+       Em  D    G
+'Cause I know something
+      C            D    Em  D
+the prince never knew
    G      G/A      G/B      C
 Oh I will dance with Cinderella
         Em            D        C
 I don't want to miss even one song
-       Em       D        G               C         G
-'Cause all too soon the clock will strike midnight
+       Em       D        G
+'Cause all too soon the clock
+           C         G
+will strike midnight
     Em     D   F    C  G  G
 And she'll be gone.
               F    C  D/F#  D/G  D/A
@@ -87,8 +95,10 @@ But I need to practice my dancin'"
 So I will dance with Cinderella
 Em            D          C
 While she is here in my arms
-       Em  D    G             C            D    Em  D
-'Cause I know something the prince never knew
+       Em  D    G
+'Cause I know something
+      C            D    Em  D
+the prince never knew
    G      G/A      G/B      C
 Oh I will dance with Cinderella
         Em            D        C

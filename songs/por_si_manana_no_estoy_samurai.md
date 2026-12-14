@@ -56,7 +56,8 @@ Estoy viendo todo pasar
 
 Me quedaría una vida
 
-Y si la tuviera te prometo que me quedaría otra más
+Y si la tuviera te prometo
+que me quedaría otra más
         A                           B
 Yo me siento como el ron que ha quedado
                      G#m

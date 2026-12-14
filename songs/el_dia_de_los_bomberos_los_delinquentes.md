@@ -24,8 +24,10 @@ G#  C#
 
 C#                                         G#
 El día de los atracos es cuando salgo a pasear
-    F#                                      G#
-y las tiendas tienen abiertas sus puertas donde puedo entrar
+    F#
+y las tiendas tienen abiertas sus puertas
+  G#
+donde puedo entrar
 C#                                           G#
 la cabeza del calvorota está a punto de reventar
 F#                                          G#
@@ -51,9 +53,12 @@ chupa del botijo con un ojo abierto
 
 (Id. 1ª)
 Coge la sartén por el mango yo mando en tu cocina
- llora como el aceite desde la calle y me pica como una ortiga
- cada vez que pienso en tu ombligo el aire se vuelve caliente
-yo me pierdo en tu piel oscura y me cuesta dinero verte
+ llora como el aceite desde la calle
+y me pica como una ortiga
+ cada vez que pienso en tu
+ombligo el aire se vuelve caliente
+yo me pierdo en tu piel oscura
+y me cuesta dinero verte
 
 me dice guapa vente conmigo a mi huerto verde
 dile a tu jefe que abra el portón

@@ -12,12 +12,15 @@ Intro:
 C D Em7 Am  x2
 
 G                         B7
-  Hace días que te obsevo,   y he contado con los dedos,
+  Hace días que te obsevo,
+y he contado con los dedos,
 Em                           C
-  Cuantas veces te has reído, una mano me ha valido.
+  Cuantas veces te has reído,
+una mano me ha valido.
 
 G                       B7
-  Hace días que me fijo,  no sé qué guardas ahí dentro
+  Hace días que me fijo,
+no sé qué guardas ahí dentro
 Em                        D
   A juzgar por lo que veo, nada bueno, nada bueno.
 
@@ -29,9 +32,11 @@ Em                  C
   A romper el hielo, que recubre tu silencio.
 
 G                          B7
-  Suéltate ya! y cuéntame,   que aquí estamos para eso,
+  Suéltate ya! y cuéntame,
+que aquí estamos para eso,
 Em                             D
-  "pa" lo bueno y "pa" lo malo, llora ahora y ríe luego.
+  "pa" lo bueno y "pa" lo malo,
+llora ahora y ríe luego.
 
 C                    D
   Si salgo corriendo, tú me agarras por el cuello,
@@ -45,13 +50,17 @@ Em                      Am
 G B7 Em C    G B7 Em D  N.C.
 
 G                            B7
-  Hace tiempo alguien me dijo cuál era el mejor remedio
+  Hace tiempo alguien me dijo
+cuál era el mejor remedio
 Em                        C
-  Cuando sin motivo alguno se te iba el mundo al suelo
+  Cuando sin motivo alguno
+se te iba el mundo al suelo
 G                           B7
-  Y si quieres yo te explico en qué consiste el misterio
+  Y si quieres yo te explico
+en qué consiste el misterio
 Em                                D
-  Que no hay cielo, mar ni tierra; que la vida es un sueño.
+  Que no hay cielo, mar ni tierra;
+que la vida es un sueño.
 
 C                    D
   Si salgo corriendo, tú me agarras por el cuello,

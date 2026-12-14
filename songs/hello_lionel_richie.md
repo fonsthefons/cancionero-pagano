@@ -14,8 +14,10 @@ Am  Am/G F  Am/G
 
      Am              Am/G            F    G
 I've been alone with you inside my mind
-    Am                 Am/G             F      G
-And in my dreams I've kissed your lips a thousand times
+    Am                 Am/G
+And in my dreams I've kissed
+           F      G
+your lips a thousand times
   Am                 Am/G              F    G
 I sometimes see you pass outside my door
 Am   Am/G    F                  A
@@ -25,8 +27,10 @@ Hello, is it me you're looking for?
 I can see it in your eyes
       C               F
 I can see it in your smile
-       Bb           Esus4 E            Am    Am/B   Am/C
-You're all I've ever wanted, (and) my arms are open wide
+       Bb           Esus4 E
+You're all I've ever wanted,
+          Am    Am/B   Am/C
+(and) my arms are open wide
        Dm                      G
 'Cause you know just what to say
         C                  F
@@ -47,8 +51,10 @@ Hello, I've just got to let you know
 'Cause I wonder where you are
       C               F
 And I wonder what you do
-       Bb           Esus4 E            Am    Am/B   Am/C
-Are you somewhere feeling lonely, or is someone loving you?
+       Bb           Esus4 E
+Are you somewhere feeling lonely,
+     Am    Am/B   Am/C
+or is someone loving you?
         Dm                G
 Tell me how to win your heart
       C               F
@@ -63,11 +69,15 @@ Hello, is it me you're looking for?
 'Cause I wonder where you are
       C               F
 And I wonder what you do
-       Bb             Esus4 E            Am    Am/B   Am/C
-Are you somewhere feeling lonely, or is someone loving you?
+       Bb             Esus4 E
+Are you somewhere feeling lonely,
+       Am    Am/B   Am/C
+or is someone loving you?
         Dm                G
 Tell me how to win your heart
       C               F
 For I haven't got a clue
-    Bb              Esus4 E       Am  G  F  G                      A
-but let me start by saying, I love you ...
+    Bb              Esus4 E
+but let me start by saying,
+      Am  G  F  G                      A
+I love you ...

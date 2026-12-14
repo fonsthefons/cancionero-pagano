@@ -26,16 +26,19 @@ Niña, me he tragado todas tus palabras malas
 Salgo de aquí a pedazos y orgullo herido
                             B
 Hierve cada bocanada que respiro
-                    B7                    E       F#m
-Me siento en el infierno y es julio en mi piso
+                    B7
+Me siento en el infierno
+                 E       F#m
+y es julio en mi piso
                            B
 Y vuelvo a ser todos los atontados
                                          E
 Que venden su amor propio por un par de abrazos
                                    A
 Cuando tú has caído, yo me hundí contigo
-                                        F#m    B   E
-Y cuando tú has fallado, yo he pegado el tiro
+Y cuando tú has fallado,
+               F#m    B   E
+yo he pegado el tiro
                                    A
 Me va a costar mirar tu lado de la cama
                                         F#m
@@ -50,8 +53,9 @@ Que aunque no sufriré, voy a soñar contigo
 Que si no lo hice bien, ha sido por descuido
                                       B
 Que hay tantos cachitos dentro de mí mismo
-                                        E     A  F#m  B   E
-Que tú habías juntado y que ahora he perdido
+Que tú habías juntado y
+                E     A  F#m  B   E
+que ahora he perdido
                                            G#m
 Que te has vuelto a fugar cuando más falta hace
                                     F#m
@@ -74,8 +78,9 @@ Y vuelvo a ser todos los atontados
 Que venden su amor propio por un par de abrazos
                                    A
 Cuando tú has caído, yo me hundí contigo
-                                        F#m    B   E
-Y cuando tú has fallado, yo he pegado el tiro
+Y cuando tú has fallado,
+               F#m    B   E
+yo he pegado el tiro
                                    A
 Me va a costar mirar tu lado de la cama
                                         F#m
@@ -90,5 +95,6 @@ Que aunque no sufriré, voy a soñar contigo
 Que si no lo hice bien, ha sido por descuido
                                       B
 Que hay tantos cachitos dentro de mí mismo
-                                        E     A  F#m  B   E
-Que tú habías juntado y que ahora he perdido
+Que tú habías juntado y
+                E     A  F#m  B   E
+que ahora he perdido

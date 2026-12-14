@@ -84,18 +84,24 @@ C               G        F
 C            G            F           Bb
  Just like I always wanted but I'm so sorry
 
-                      C                         Am
-'Cause I'm not your princess, this ain't our fairytale
-          F                              G
-I'm gonna find someone someday who might actually treat me well
+                      C
+'Cause I'm not your princess,
+                  Am
+this ain't our fairytale
+          F
+I'm gonna find someone someday
+          G
+who might actually treat me well
           C                     Am
 This is a big world, that was a small town
             F                    G
 There in my rearview mirror disappearing now
          Am           G              F
 And it's too late for you and your white horse
-         Am           G              F                     C
-Now it's too late for you and your white horse, to catch me now
+         Am           G              F
+Now it's too late for you and your white horse,
+           C
+to catch me now
 
 F      Am
  Oh, whoa, whoa, whoa

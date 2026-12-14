@@ -11,8 +11,10 @@ song_tags:
 Intro:
           G
 "I wanna talk to you."
-                                                    D/F#
-"The last time we talked, Mr. Smith, you reduced me to tears. I promise you it won't happen again."
+"The last time we talked, Mr. Smith,
+               D/F#
+you reduced me to tears.
+I promise you it won't happen again."
 
 G
 Do I attract you?
@@ -109,8 +111,10 @@ Why don't you walk out the door!
 
 Cm7                   G                C
 Say what you want to satisfy yourself
-    Cm7       F         G  D/F#       Em        D    A7/C#
-But you only want what everybody else says you should want...
+    Cm7       F         G  D/F#
+But you only want what everybody
+     Em        D    A7/C#
+else says you should want...
      Dsus4 D
 You want
 
@@ -147,8 +151,10 @@ Gotta be green, gotta be mean
 Gotta be everything  more
                C                     D7sus4
 Why don't you like me? Why don't you like me?
-               D7             Em*  G*  C  G/B  Am7  G  F
-Why don't you walk out the door
+               D7
+Why don't you walk
+           Em*  G*  C  G/B  Am7  G  F
+out the door
 
 (F)
 "Humphrey! We're leaving. Ka-ching!"

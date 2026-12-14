@@ -42,8 +42,10 @@ Am         C              Em                  G
  I want to recognize your beauty's not just a mask
 Am         C            Em               G
  I want to exorcise the demons from your past
-Am         C           Em            G             C
- I want to satisfy the undisclosed desires in your heart
+Am         C           Em
+ I want to satisfy the undisclosed
+  G             C
+desires in your heart
 
  You trick your lovers
              Em
@@ -67,8 +69,10 @@ Am         C              Em                  G
  I want to recognize your beauty's not just a mask
 Am         C            Em               G
  I want to exorcise the demons from your past
-Am         C           Em            G             C
- I want to satisfy the undisclosed desires in your heart
+Am         C           Em
+ I want to satisfy the undisclosed
+  G             C
+desires in your heart
 
 Am Em x2
 
@@ -87,7 +91,9 @@ Am         C              Em                  G
  I want to recognize your beauty's not just a mask
 Am         C            Em               G
  I want to exorcise the demons from your past
-Am         C           Em            G             C
- I want to satisfy the undisclosed desires in your heart
+Am         C           Em
+ I want to satisfy the undisclosed
+  G             C
+desires in your heart
 
 C Em x2

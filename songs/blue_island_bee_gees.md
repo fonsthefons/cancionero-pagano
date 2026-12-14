@@ -71,8 +71,10 @@ But you may save the world
      Maybe it's the words that mean goodbye
                   C               Bm
 There but for the grace of God go I
-             C              G                 Am
-I can see an open door that leads to my blue island
+             C
+I can see an open
+          G                 Am
+door that leads to my blue island
            Am    G
 Gonna be a blue island
              Am    G

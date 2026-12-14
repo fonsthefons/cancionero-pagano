@@ -12,8 +12,10 @@ song_tags:
 Intro:
 Am
 
-Am                                                      Cmaj7
-I remember when, I remember, I remember when I lost my mind
+Am
+I remember when, I remember,
+                           Cmaj7
+I remember when I lost my mind
                                              F
 There was something so pleasant about that place.
 
@@ -38,12 +40,16 @@ Does that make me crazy???
                   Esus4     E
 Possibly.
 
-A                                                F
-And I hope that you are having the time of your life
+A
+And I hope that you are
+                         F
+having the time of your life
             Cmaj7                    Esus4   E
 But think twice, that's my only advice
-Am                                                                     C
-Come on now, who do you, who do you, who do you, who do you think you are,
+Am
+Come on now, who do you, who do you,
+                                  C
+who do you, who do you think you are,
                       F
 Ha ha ha bless your soul
                              Esus4       E
@@ -58,12 +64,18 @@ I think you're crazy,
                   Esus4     E
 Just like me.
 
-A                                                      F
-  My heroes had the heart to lose their lives out on a limb
-            Cmaj7                                Esus4     E
-And all I remember is thinking, I wanna be like them
-Am                                                                  C
-  Ever since I was little, ever since I was little it looked like fun
+A
+  My heroes had the heart
+                             F
+to lose their lives out on a limb
+            Cmaj7
+And all I remember is thinking,
+                 Esus4     E
+I wanna be like them
+Am
+  Ever since I was little,
+                                         C
+ever since I was little it looked like fun
                                F
 And it's no coincidence I've come
                         Esus4     E

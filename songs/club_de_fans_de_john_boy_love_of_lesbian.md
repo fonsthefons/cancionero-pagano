@@ -11,18 +11,26 @@ song_tags:
 Intro:
 G
 
-          G                    A               Bm
-Todos los raros fuimos al concierto del gran telépata de Dublín
-          G                    A                Bm
-Media hora antes invadimos el metro, yo iba obligado y tu en éxtasis
-          G                    A          Bm
-Y tanto os daba ocho como ochenta a los fanáticos de John Boy
+          G                    A
+Todos los raros fuimos al concierto
+           Bm
+del gran telépata de Dublín
+          G                    A
+Media hora antes invadimos el metro,
+           Bm
+yo iba obligado y tu en éxtasis
+          G                    A
+Y tanto os daba ocho como ochenta
+        Bm
+a los fanáticos de John Boy
           G                       A
 Frente al estadio ya cantabais sus temas,
          Bm
 primeras filas vuestra obsesión
-         G                A             Bm
-Decíais que John Boy era boreal, algo ambiguo y de infancia gris
+         G                A
+Decíais que John Boy era boreal,
+       Bm
+algo ambiguo y de infancia gris
         G               A             Bm
 Sinceramente yo lo detestaba hasta morir
 (Pre -Chorus):
@@ -55,10 +63,14 @@ De aquellas masas era el gran insecto,
 Creo que lleva media vida huyendo,
            Bm
 quizás le pasa lo mismo que a mi
-           G            A               Bm
-Había expandido su emisión global desde Lima hasta Reikiavik
-         G                   A          Bm
-Y sin embargo a quien tenía cerca no podía transmitir
+           G            A
+Había expandido su emisión
+             Bm
+global desde Lima hasta Reikiavik
+         G                   A
+Y sin embargo a quien tenía cerca
+      Bm
+no podía transmitir
 (Pre-Chorus):
              Em A
 Mirada universal de alcance personal

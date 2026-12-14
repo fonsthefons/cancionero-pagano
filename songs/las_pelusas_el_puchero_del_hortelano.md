@@ -61,16 +61,20 @@ no me hace falta más de lo que tengo.
 
 Bm                        F#
 Y siento que a veces todo cambia tan deprisa,
-        G                      D            A       Bm
-¡qué bonito me parece que del llanto nazca una sonrisa!
+        G                      D
+¡qué bonito me parece que del llanto
+       A       Bm
+nazca una sonrisa!
                F#m                     G
 Que apaga los miedos, que enciende el deseo,
                 D   A
 que frena las prisas.
 Bm                         F#
 Si vuelvo a teñirme de colores del pasado,
-        G                      D                A       Bm
-y sabotean mi alegría las mil veces que me he equivocado,
+        G                      D
+y sabotean mi alegría las mil veces
+            A       Bm
+que me he equivocado,
          F#m                G
 será necesario mirarse al espejo
                      D    A
@@ -78,8 +82,10 @@ y ver cómo hemos cambiado.
 
 D Bm F#m G A x2
 
-D                                                   F#m
-No quiero vivir en un ayer que es tiempo que no volverá,
+D
+No quiero vivir en un ayer
+                         F#m
+que es tiempo que no volverá,
               G A
 ni lo pretendo.
 D                                   Bm
@@ -90,19 +96,25 @@ que hace tiempo se extinguió,
 y estar perdiendo
 D                   Bm
 el calor del verano, el sol de invierno
-    F#m                  G             A    Bm F# G D A
-y a mí no me hace falta más de lo que tengo.
+    F#m                  G
+y a mí no me hace falta más
+           A    Bm F# G D A
+de lo que tengo.
 
 Y siento que a veces todo cambia tan deprisa,
-¡qué bonito me parece que del llanto nazca una sonrisa!
+¡qué bonito me parece
+que del llanto nazca una sonrisa!
 Que apaga los miedos, que enciende el deseo,
 que frena las prisas.
 Si vuelvo a teñirme de colores del pasado,
-y sabotean mi alegría las mil veces que me he equivocado,
+y sabotean mi alegría las mil veces
+que me he equivocado,
 será necesario mirarse al espejo
 y ver cómo hemos cambiado.
 
 D Bm F#m G A x2
 
-D                         Bm                      F#m
-Flotan las pelusas en el aire y ya no puedo decir na'.
+D                         Bm
+Flotan las pelusas en el aire
+                    F#m
+y ya no puedo decir na'.

@@ -11,8 +11,10 @@ song_tags:
 Intro:
 G
 
-G               G               Am      G          D
-Lerelélelelelé, Lerelélelelelé, Lerelélelelelelelé
+G               G
+Lerelélelelelé, Lerelélelelelé,
+Am      G          D
+Lerelélelelelelelé
     G                          Em
 1.- Las arañas cuelgan de la pared
             C             D

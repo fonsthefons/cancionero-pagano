@@ -70,14 +70,22 @@ C                     D             Em
       D            C
 donde nunca pasa nada.
 
-      G                  D/F#                C/E    D
-Se rompio la cadena que ataba el reloj a las horas,
-     G                    D/F#               C/E    D
-se paró el aguacero ahora somos flotando dos gotas.
-    C                    D                  Em       Bm
-Agarrado un momento a la cola del viento me siento mejor,
-      C                 D                   Em       Bm
-y olvidé de poner en el suelo los pies y me siento mejor.
+      G                  D/F#
+Se rompio la cadena que ataba
+               C/E    D
+el reloj a las horas,
+     G                    D/F#
+se paró el aguacero ahora somos
+             C/E    D
+flotando dos gotas.
+    C                    D
+Agarrado un momento a la cola
+              Em       Bm
+del viento me siento mejor,
+      C                 D
+y olvidé de poner en el suelo
+              Em       Bm
+los pies y me siento mejor.
 C      D
  Volar! volar!
 

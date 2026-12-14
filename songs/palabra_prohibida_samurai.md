@@ -40,8 +40,10 @@ Y que es la última vez
 
 Bb                                C
 Es la última vez que vas a oír de mi, hablar de ti
-        Dm               C                Bb
-Que mi boca se está olvidando cómo es tu nombre en mis labios
+        Dm               C
+Que mi boca se está olvidando
+            Bb
+cómo es tu nombre en mis labios
        Gm7                      C
 Sin querer, sin saber como a pasado
                 Dm
@@ -50,9 +52,11 @@ Me cuesta recordarlo
 Es tu nombre en mis labios
 
           Bb
-Tengo tu voz en la punta de la lengua, amenazándome con saltar
+Tengo tu voz en la punta de la lengua,
+amenazándome con saltar
        F/A
-Tenía ganas, pero ahora pereza, algo tiene que significar
+Tenía ganas, pero ahora pereza,
+algo tiene que significar
           Gm7
 Pienso en ti, y no hay color
          C               F
@@ -71,8 +75,10 @@ Y que es la última vez
 
 Bb                                C
 Es la última vez que vas a oír de mi, hablar de ti
-        Dm               C                Bb
-Que mi boca se está olvidando cómo es tu nombre en mis labios
+        Dm               C
+Que mi boca se está olvidando
+            Bb
+cómo es tu nombre en mis labios
        Gm7                      C
 Sin querer, sin saber como a pasado
                 Dm

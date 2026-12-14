@@ -15,8 +15,10 @@ F#m A Asus4 A Bm Bm11 Bm A E F#m (x2)
 
 F#m        A Asus4 A Bm  Bm11  Bm
 You said you'd marry me if I was twenty three
-                 A         E  F#m
-But I'm one that you can't see if I'm only eighteen
+                 A
+But I'm one that you
+      E  F#m
+can't see if I'm only eighteen
            A Asus4 A
 Tell me who made these rules
 Bm Bm11 Bm
@@ -41,14 +43,18 @@ F#m         A Asus4 A  Bm Bm11  Bm
 I'll be around again to see the other men
 Bm            A   E F#m
 That are more adequate in the age department
-F#m         A Asus4 A  Bm Bm11  Bm
-I did not think you cared. There'd be no problems here.
+F#m         A Asus4 A  Bm Bm11
+I did not think you cared.
+     Bm
+There'd be no problems here.
                A       E  F#m
 But now you're looking at me like you're disgusted
 F#m         A Asus4 A Bm  Bm11    Bm
-Then I'm definitely waiting for you to smile and change your mind
+Then I'm definitely waiting for you
+to smile and change your mind
 Bm         A         E        F#m
-Then I'll say I'm sorry and I'll wrap my arms 'round your body
+Then I'll say I'm sorry and I'll
+wrap my arms 'round your body
 F#m         A Asus4 A  Bm  Bm11   Bm
 I really hope that you forgive in a hurry
           A           E  F#m
@@ -102,5 +108,7 @@ F#m D A Bm Bm A E F#m (x2)
 
 F#m             A Asus4 A  Bm  Bm11 Bm
 You said you'd marry me if I was twenty three
-                 A         E  F#m
-But I'm one that you can't see if I'm only eighteen
+                 A
+But I'm one that you
+      E  F#m
+can't see if I'm only eighteen

@@ -161,8 +161,10 @@ Am         F     C         E
 And all of it is yours and mine
 Am         F     C         G
 And all of it is yours and mine
-Am        F        C        E        Am    F   C   G
-Oh, let's ride and ride and ride and ride
+Am        F        C
+Oh, let's ride and ride
+    E        Am    F   C   G
+and ride and ride
 
 Am   F   C   E
                Oh, singing
@@ -178,7 +180,8 @@ Laa
 
 (repeat to fade)
 
-Here are the power chords if you want to play it louder in a more punk style.
+Here are the power chords if you want
+to play it louder in a more punk style.
 
    Am      F       C       G
 e|---------------------------------|

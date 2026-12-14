@@ -16,10 +16,14 @@ A  D  G  D  A
 
 N.C.                              A  D  G  D  A G
 Don't wanna be an American idiot.
-N.C.                                     A  D  G  D  A
-Don't want a nation under the new media.
-N.C.                                    A  D  G  D  A G
-And can you hear the sound of hysteria?
+N.C.
+Don't want a nation under
+               A  D  G  D  A
+the new media.
+N.C.
+And can you hear the sound
+             A  D  G  D  A G
+of hysteria?
 N.C.                            A  D  G  D  A Bb
 The subliminal mindfuck America.
 
@@ -39,14 +43,18 @@ For that's enough to argue.
 A  D  G  D  A G
 A  D  G  D  A
 
-N.C.                                A  D  G  D  A G
-Well, maybe I'm the faggot America.
+N.C.
+Well,
+                              A  D  G  D  A G
+maybe I'm the faggot America.
 N.C.                                A  D  G  D  A
 I'm not a part of a redneck agenda.
 N.C.                             A  D  G  D  A G
 Now everybody do the propaganda.
-N.C.                                   A  D  G  D  A Bb
-And sing along to the age of paranoia.
+N.C.
+And sing along
+                        A  D  G  D  A Bb
+to the age of paranoia.
 
 D
 Welcome to a new kind of tension.

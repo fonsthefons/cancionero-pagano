@@ -26,7 +26,8 @@ Every time      I close my eyes
                                      Em
    Do anything I want   be anyone I wanna be
                             C
-   But it is us I see   and I cannot believe I'm falling
+   But it is us I see   and I
+cannot believe I'm falling
 
    G                                        D
    That's where I'm going   where are you going
@@ -54,7 +55,8 @@ G          C           G             C
                                       Em
    Do anything I want   be anyone I wanna be
                              C
-   But it is us I see   and I cannot believe I'm falling
+   But it is us I see   and I
+cannot believe I'm falling
 
     G                                       D
    That's where I'm going   where are you going
@@ -69,8 +71,10 @@ G          C           G             C
 
 Em                   C                    G
    See you as a mountain   a fountain of God
-                     D                     Em
-   See you as as a descant soul   in the setting sun
+                     D
+   See you as as a descant
+                Em
+soul   in the setting sun
                 C                         G
    You as the sound   as the sight of us love
  D
@@ -81,14 +85,16 @@ Em                   C                    G
                                       Em
    Do anything I want   be anyone I wanna be
                              C
-   But it is us I see   and I cannot believe I'm falling
+   But it is us I see   and I
+cannot believe I'm falling
 
     G                                D
    There's a place I go   when I'm alone
                                       Em
    Do anything I want   be anyone I wanna be
                              C
-   But it is us I see   and I cannot believe I'm falling
+   But it is us I see   and I
+cannot believe I'm falling
 
     G                                       D
    That's where I'm going   where are you going

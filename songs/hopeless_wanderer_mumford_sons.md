@@ -103,10 +103,14 @@ Cause I'm a hopeless wanderer
 Hold me fast, hold me fast
             C   Em   D   Em
 Cause I'm a hopeless wanderer
-            Em                         C     Em  D  G
-I will learn, I will learn to love the skies I'm un-der
-            G                          C     Em  D  G
-I will learn, I will learn to love the skies I'm un-der
+            Em
+I will learn, I will learn
+            C     Em  D  G
+to love the skies I'm un-der
+            G
+I will learn, I will learn
+            C     Em  D  G
+to love the skies I'm un-der
     C     G   D  Em  D   C   C
 The skies I'm un-der-er-er....
 

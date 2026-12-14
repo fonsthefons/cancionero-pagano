@@ -17,16 +17,20 @@ G     C          D        G
   Outside another yellow moon
               C           D
 Has punched a hole in the nighttime
-G                     C           D             G
-  I climb through the window and down to the street
+G                     C
+  I climb through the window
+     D             G
+and down to the street
     C              D
 I'm shining like a new dime
 C           D
    The downtown trains are full
 C                     D
    Full of all them Brooklyn girls
-Em                 D/F#             D/F#
-   They try so hard to break out of their little world
+Em                 D/F#
+   They try so hard
+                D/F#
+to break out of their little world
 
 G                      C             D     G
   You wave your hand and they scatter like crows
@@ -36,10 +40,14 @@ G                                 C
   They're just thorns without the rose
 G
   Be careful of them in the dark
-C         D           C                     D
-  Oh if I was the one you chose to be your only one
-Em                  D/F#           D/F#
-  Oh baby can't you hear me now,  can't you hear me now
+C         D           C
+  Oh if I was the one you
+                  D
+chose to be your only one
+Em                  D/F#
+  Oh baby can't you hear me now,
+ D/F#
+can't you hear me now
 
 G                  C     G                C
   Will I see you tonight    on a downtown train

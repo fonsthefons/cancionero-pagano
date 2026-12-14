@@ -19,8 +19,10 @@ Am          G
  In Alabama she would swing a hammer,
 Dm                           Am
 Price you gotta pay when you break the panorama
-Am         G                   Dm       Am
- She never knew that there was anything more than poor,
+Am         G
+ She never knew
+               Dm       Am
+that there was anything more than poor,
 Am           G               Dm      Am
  What in the world does your company take me for?
 
@@ -51,7 +53,8 @@ She's my priestess, I'm your priest, yeah, yeah
 Am              G
  She's a lover, baby and a fighter,
 Dm                             Am
-Shoulda seen it coming when it got a little brighter,
+Shoulda seen it coming when it got
+a little brighter,
 Am                 G
  With a name like "Dani California",
 Dm                      Am
@@ -87,8 +90,10 @@ Am             G
  Never made it up to Minnesota,
 Dm                     Am
 North Dakota man was a gunnin' for the quota
-Am           G                Dm         Am
- Down in the Badlands she was saving the best for last,
+Am           G
+ Down in the Badlands
+        Dm         Am
+she was saving the best for last,
 Am       G            | Dm       | E7
  It only hurts when I laugh;  gone too fast
 

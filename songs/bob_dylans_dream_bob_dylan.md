@@ -18,8 +18,10 @@ While riding on a train going west,
 I fell asleep for to take my rest,
   E                          A       E
 Iiiiii dreamed a dream that made me sad,
-              B                A                   E
-Concerning myself ... and the first few friends I had.
+              B
+Concerning myself ...
+         A                   E
+and the first few friends I had.
 
       E                 F#m
 With half damp eyes I stared to the room,
@@ -27,8 +29,10 @@ With half damp eyes I stared to the room,
 Where my friends and I spent many'n afternoon,
     E                             A     E
 Wheeeeeere we together weathered many a storm,
-              B                     A                E
-Laughing and singing ... 'till the early hours of the morn.
+              B
+Laughing and singing ...
+           A                E
+'till the early hours of the morn.
 
        E                          F#m
 By the old wooden stove where our hats was hung,
@@ -36,8 +40,10 @@ By the old wooden stove where our hats was hung,
 Our words was told, our songs was sung;
    E                              A       E
 Weeeeee longed for nothing and were satisfied,
-            B                  A               E
-Joking and talking ... about theee wooorld outside.
+            B
+Joking and talking ...
+        A               E
+about theee wooorld outside.
 
       E                        F#m
 With hungry hearts through the heat and cold,
@@ -54,10 +60,14 @@ And our chances really ... was a million to one.
 As easy it was to tell black from white,
                 ( A )          B
 It was all that easy to tell wrong from right;
-           E                           A            E
-An' our choices they was few, so the thought never hit,
-                       B               A                 E
-That the one road we traveled ... woul'ever shatter or split.
+           E
+An' our choices they was few,
+         A            E
+so the thought never hit,
+                       B
+That the one road we traveled ...
+     A                 E
+woul'ever shatter or split.
 
     E               F#m
 Ah many a year has passed and gone,
@@ -72,7 +82,11 @@ And each one ... I've never seen again.
 I wish, I wish, I wish in vain,
                  ( A )            B
 That we could sit simply in that room again;
-    E                               A          E
-Teeeeeeen thousand dollars at the drop of a haaaaaat,
-                  B                A                   E
-I'd give it all gladly ... if our lives could be like that.
+    E
+Teeeeeeen thousand dollars
+         A          E
+at the drop of a haaaaaat,
+                  B
+I'd give it all gladly ...
+        A                   E
+if our lives could be like that.

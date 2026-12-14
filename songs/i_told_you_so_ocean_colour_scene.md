@@ -33,10 +33,13 @@ Oh I told you so
 E              A   E       D   E
 Oh I told you so
 
-A                                          E
-Yes I told you, I told you, I told you, I told you so
-                                           A            E E
-Yes I told you, I told you, I told you, I told you so
+A
+Yes I told you, I told you,
+               E
+I told you, I told you so
+Yes I told you, I told you,
+               A            E E
+I told you, I told you so
 
                A       E       D
 When she gets home and nobody follows
@@ -49,10 +52,13 @@ Oh I told you so
 E              A   E       D   E
 Oh I told you so
 
-A                                          E
-Yes I told you, I told you, I told you, I told you so
-                                           A            E E
-Yes I told you, I told you, I told you, I told you so
+A
+Yes I told you, I told you,
+               E
+I told you, I told you so
+Yes I told you, I told you,
+               A            E E
+I told you, I told you so
 
              A     E        D
 Oh when she talks everyone listens

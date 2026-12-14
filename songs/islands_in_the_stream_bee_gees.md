@@ -20,8 +20,10 @@ I was soft inside there was something going on.
 
 C                             C6      C
 You do something to me that I can't explain
-                     C6      C7         F
-Hold me closer and I feel no pain every beat of my heart
+                     C6
+Hold me closer and I feel
+   C7         F
+no pain every beat of my heart
                        C
 We got something going on.
 

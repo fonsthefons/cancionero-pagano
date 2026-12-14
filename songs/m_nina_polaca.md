@@ -60,14 +60,24 @@ Me escribiste en un papel
 C       G         F
 Que los silencios son bonitos
 
-C             G                           E            F
-Hacías fácil sonreír a los que nunca se dejaron conquistar
-C                G                               E            F
-Eras terrazas de Madrid, música cutre en barrios pijos y aún así
-C                  G                                  E                        F
-Ena morarías a Oscar Wilde, te escribirían Flores del Mal, Hojas de hierba y algo más
-C          G              Am          C           G              F
-Que para ti sería poco un masterpiece, yo arrancaría todo el mundo de
+C             G
+Hacías fácil sonreír
+                     E            F
+a los que nunca se dejaron conquistar
+C                G
+Eras terrazas de Madrid,
+                        E            F
+música cutre en barrios pijos y aún así
+C                  G
+Ena morarías a Oscar Wilde,
+                          E
+te escribirían Flores del Mal,
+                    F
+Hojas de hierba y algo más
+C          G              Am          C
+Que para ti sería poco un masterpiece,
+           G              F
+yo arrancaría todo el mundo de
 Fm
 raíz
 
@@ -88,14 +98,24 @@ Que me digan que mas dará
 C       G         F
 Si yo había perdido las bragas...
 
-C             G                           E            F
-Hacías fácil sonreír a los que nunca se dejaron conquistar
-C                G                               E            F
-Eras terrazas de Madrid, música cutre en barrios pijos y aún así
-C                  G                                  E                        F
-Ena morarías a Oscar Wilde, te escribirían Flores del Mal, Hojas de hierba y algo más
-C          G              Am          C           G              F
-Que para ti sería poco un masterpiece, yo arrancaría todo el mundo de
+C             G
+Hacías fácil sonreír
+                     E            F
+a los que nunca se dejaron conquistar
+C                G
+Eras terrazas de Madrid,
+                        E            F
+música cutre en barrios pijos y aún así
+C                  G
+Ena morarías a Oscar Wilde,
+                          E
+te escribirían Flores del Mal,
+                    F
+Hojas de hierba y algo más
+C          G              Am          C
+Que para ti sería poco un masterpiece,
+           G              F
+yo arrancaría todo el mundo de
 Fm
 raíz
 

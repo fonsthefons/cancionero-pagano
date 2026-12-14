@@ -33,8 +33,10 @@ She can take you or leave you
 She can ask for the truth
            D       G
 But she'll never believe
-           A7            D            A7           F#
-And she'll take what you give her, as long as it's free
+           A7            D
+And she'll take what you give her,
+   A7           F#
+as long as it's free
     Bm            Bm/A
 She steals like a thief
           G        A7       D   D7

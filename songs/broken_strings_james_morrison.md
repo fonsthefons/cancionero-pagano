@@ -37,8 +37,10 @@ It's the voice of someone else
 Oh it tears me up
   F           G          Em
 I try to hold on, but it hurts too much
-  F         G              Em             F              C
-I try to forgive, but it's not enough to make it all okay
+  F         G
+I try to forgive,
+         Em             F              C
+but it's not enough to make it all okay
 
           Dm             Am
 You can't play on broken strings
@@ -67,15 +69,19 @@ Playing house in the ruins of us
 Running back through the fire
              F
 When there's nothing left to save
-          Am               C                        F    Dm
-It's like chasing the very last train when it's too late
+          Am               C
+It's like chasing the very last
+                    F    Dm
+train when it's too late
 
       F     G  Am
 Oh it tears me up
   F           G          Em
 I try to hold on, but it hurts too much
-  F         G              Em            F               C
-I try to forgive, but it's not enough to make it all okay
+  F         G
+I try to forgive,
+         Em            F               C
+but it's not enough to make it all okay
 
           Dm             Am
 You can't play on broken strings

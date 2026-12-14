@@ -30,8 +30,10 @@ G7                 C
 
          F   C          G7   C
 Under da sea,  under da sea
-C              F                      G7                   C   C7
-  Darling it's better down where it's wetter, take it from me
+C              F                      G7
+  Darling it's better down where it's wetter,
+             C   C7
+take it from me
          F                  G
 Up on da shore dey work all day
           Am            D7
@@ -60,8 +62,10 @@ G7                  C
 
 C        F   C          G   C
 Under da sea,  under da sea
-C        F                   G               C    C7
-  Nobody beat us, fry us and eat us in fricassee
+C        F
+  Nobody beat us,
+           G               C    C7
+fry us and eat us in fricassee
            F                   G
 We what da land folks loves to cook
          Am            D7
@@ -70,8 +74,10 @@ Under da sea we off da hook
 We got no troubles, life is da bubbles
          F    C           G     C
 Under da sea,   Under da sea
-C               F                     G                 C  C7
-  Since life is sweet here, we got da beat here, naturally
+C               F
+  Since life is sweet here,
+          G                 C  C7
+we got da beat here, naturally
         F               G7
 Even da sturgeon an' de ray
            Am               D7
@@ -118,8 +124,10 @@ D  A7 D D
 
          G   D/F#         A7  D
 Under da sea,    under da sea
-           G               A                    D  D7
-When da sardine begin da beguine, it's music to me
+           G               A
+When da sardine begin da beguine,
+              D  D7
+it's music to me
             G             A
 What do dey got, a lot of sand
          Bm             E7

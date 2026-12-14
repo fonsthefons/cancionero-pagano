@@ -12,15 +12,23 @@ song_tags:
 Intro:
     E               F                     E
 Que bonito se va el alba, bonita se va tu falda,
-                    F                         E
-que trabajito olvidarte, y arrastro mi pena de marte en marte,
-   G            F    G                 F     F
-y soy un niño perdío y lloro si no estas conmigo...
+                    F
+que trabajito olvidarte,
+                     E
+y arrastro mi pena de marte en marte,
+   G            F    G
+y soy un niño perdío y
+                F     F
+lloro si no estas conmigo...
 
-        E               F                        E
-Que distinto se ve el camino, distinta se ve la tinta,
-                        F                     E
-por más que la echo de menos, ella se aleja lejos más lejos.
+        E               F
+Que distinto se ve el camino,
+                   E
+distinta se ve la tinta,
+                        F
+por más que la echo de menos,
+                E
+ella se aleja lejos más lejos.
    G           F       G            F       F
 Y vivo el día a día, las noches son mi fatiga...
 
@@ -41,7 +49,8 @@ que voy buscando mollera.
      Am                         G
 Que vuela la suerte vuela y mis ojos como candelas
    Am                           G
-y voy con la corriente que me arrastra y que me lleva,
+y voy con la corriente que me arrastra
+y que me lleva,
           F
 que me lleva...
 
@@ -49,10 +58,14 @@ que me lleva...
 
   E             F                        E
 Luna llévame contigo, tu me alumbras yo te sigo,
-                       F                        E
-se va el alba tronco nuevo verdín curao en el limonero.
-      G           F         G              F
-Y es tiempo de mosquitos, de zapa...atos con brillo...
+                       F
+se va el alba tronco nuevo
+                     E
+verdín curao en el limonero.
+      G           F
+Y es tiempo de mosquitos,
+  G              F
+de zapa...atos con brillo...
 
         E             F                     E
 Pero bombillas como estrellas alumbran la palmera,
@@ -75,10 +88,13 @@ estaba diciendo al escarabajo
      Dm6             E
 que voy buscando mollera.
 
-        Am                         G
-Porque vuela la suerte vuela y mis ojos como candelas
+        Am
+Porque vuela la suerte vuela
+      G
+y mis ojos como candelas
    Am                          G
-y voy con la corriente que me arrastra y que me lleva...
+y voy con la corriente que me arrastra
+y que me lleva...
 
  Am                  G
 Pin parapa chin mi sendero la carretera,

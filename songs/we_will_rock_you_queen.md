@@ -29,8 +29,9 @@ We will,  we will, Rock you!
 
 Em
 Buddy you're a young man hard man,
-                                         G          D
-Shoutin' in the street gonna take on the world some day.
+Shoutin' in the street gonna
+            G          D
+take on the world some day.
         Em
 You got blood on yo' face, you big disgrace,
 D                      Asus4    Em
@@ -45,8 +46,9 @@ We will,  we will, Rock you!
 
 Em
 Buddy you're an old man poor man,
-                                            G          D
-Pleadin' with your eyes gonna make you some peace some day.
+Pleadin' with your eyes gonna
+              G          D
+make you some peace some day.
         Em
 You got mud on your face, you big disgrace,
 D                            Asus4     Em

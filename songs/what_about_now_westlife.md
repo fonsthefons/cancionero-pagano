@@ -42,12 +42,16 @@ Love will find you.
    What about now?
      C/B      Am
 What about today?
-           G   F                  C      Dm
-What if you're making me all that I was meant to be?
+           G   F
+What if you're making
+            C      Dm
+me all that I was meant to be?
              C         C/B   Am
 What if our love never went away?
-         G   F                     C      Dm
-What if it's lost behind words we could never find?
+         G   F
+What if it's lost
+                 C      Dm
+behind words we could never find?
          C            F
 Baby, before it's too late,
              Am   Em
@@ -72,12 +76,16 @@ Where love will find you.
    What about now?
      C/B      Am
 What about today?
-           G   F                  C      Dm
-What if you're making me all that I was meant to be?
+           G   F
+What if you're making
+            C      Dm
+me all that I was meant to be?
              C         C/B   Am
 What if our love never went away?
-         G   F                     C      Dm
-What if it's lost behind words we could never find?
+         G   F
+What if it's lost
+                 C      Dm
+behind words we could never find?
          C            F
 Baby, before it's too late,
 
@@ -102,22 +110,30 @@ I am yours.
 What about now?
               C
 What about today?
-               F                  C      Dm
-What if you're making me all that I was meant to be?
+               F
+What if you're making
+            C      Dm
+me all that I was meant to be?
              Am               C
 What if our love never went away?
-              F                          G
-What if it's lost behind words we could never find?
+              F
+What if it's lost
+                       G
+behind words we could never find?
 
            C
    What about now?
      C/B      Am
 What about today?
-           G   F                  C      Dm
-What if you're making me all that I was meant to be?
+           G   F
+What if you're making
+            C      Dm
+me all that I was meant to be?
              C         C/B   Am
 What if our love never went away?
-         G   F                     C      Dm
-What if it's lost behind words we could never find?
+         G   F
+What if it's lost
+                 C      Dm
+behind words we could never find?
          C            F
 Baby, before it's too late,(3)

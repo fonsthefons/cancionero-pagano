@@ -20,8 +20,10 @@ She was looking kinda dumb with her finger and her
 C            G            D         Am       C
 Thumb in the shape of an "L" on her forehead
 
-         G                           D
-Well the years start coming and they don't stop coming
+         G
+Well the years start coming
+         D
+and they don't stop coming
 Am                     C
 Fed to the rules and I hit the ground running
 G                        D
@@ -38,10 +40,14 @@ You'll never know if you don't go
        Am                       C
 You'll never shine if you don't glow
 
-G                 C                 C#dim      C
-Hey now you're an All Star get your game on, go play
-G                C                 C#dim      C
-Hey now you're a Rock Star get the show on get paid
+G                 C
+Hey now you're an All
+              C#dim      C
+Star get your game on, go play
+G                C
+Hey now you're a Rock
+             C#dim      C
+Star get the show on get paid
     G        C           C#dim
 And all that glitters is gold
 C             G     F         C
@@ -65,10 +71,14 @@ My world's on fire how about yours
                  Am                      C
 That's the way I like it and I never get bored
 
-G                 C                 C#dim      C
-Hey now you're an All Star get your game on, go play
-G                C                 C#dim      C
-Hey now you're a Rock Star get the show on get paid
+G                 C
+Hey now you're an All
+              C#dim      C
+Star get your game on, go play
+G                C
+Hey now you're a Rock
+             C#dim      C
+Star get the show on get paid
 G        C           C#dim
 all that glitters is gold
 C             G     F         C
@@ -76,26 +86,36 @@ Only shooting stars break the mold
 
 G  C  C#dim  C  x4
 
-G                 C                 C#dim      C
-Hey now you're an All Star get your game on, go play
-G                C                 C#dim      C
-Hey now you're a Rock Star get the show on get paid
+G                 C
+Hey now you're an All
+              C#dim      C
+Star get your game on, go play
+G                C
+Hey now you're a Rock
+             C#dim      C
+Star get the show on get paid
      G       C           C#dim
 And all that glitters is gold
 C             G    F
 Only shooting stars
 
-    G         D              Am                    C
-Somebody once asked, could I spare some change for gas
+    G         D
+Somebody once asked,
+        Am                    C
+could I spare some change for gas
           G           D             Am    C
 I need to get myself away from this place
-       G             D            Am                  C
-I said yep what a concept I could use a little fuel myself
+       G             D
+I said yep what a concept
+        Am                  C
+I could use a little fuel myself
              G         D      Am       C
 And we could all use a little change
 
-         G                           D
-Well the years start coming and they don't stop coming
+         G
+Well the years start coming
+         D
+and they don't stop coming
 Am                     C
 Fed to the rules and I hit the ground running
 G                        D
@@ -112,10 +132,14 @@ You'll never know if you don't go, go
        Am                       C
 You'll never shine if you don't glow
 
-G                 C                 C#dim      C
-Hey now you're an All Star get your game on, go play
-G                C                 C#dim      C
-Hey now you're a Rock Star get the show on get paid
+G                 C
+Hey now you're an All
+              C#dim      C
+Star get your game on, go play
+G                C
+Hey now you're a Rock
+             C#dim      C
+Star get the show on get paid
     G        C           C#dim
 And all that glitters is gold
 C             G     F         C

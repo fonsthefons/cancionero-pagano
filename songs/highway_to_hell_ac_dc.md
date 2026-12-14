@@ -11,14 +11,16 @@ song_tags:
 Intro:
 (G in riff is really G5, A can be played as A5)
 
-     A              D/F# G          D/F# G  D/F# G  D/F# A
+     A              D/F#
+G          D/F# G  D/F# G  D/F# A
 e|-----------------------------------------------------------------|
 B|---2-2-2-----------3-3-3-----------3-3-3---3-3-3---3---2-2-------|
 G|---2-2-2-----------2-2-0-----------2-2-0---2-2-0---2---2-2-------|
 D|---2-2-2-----------0-0-0-----------0-0-0---0-0-0---0---2-2-------| x2
 A|---0-0-0-----------x-x-x-----------x-x-x---x-x-x---x---0-0-------|
 E|-------------------2-2-3-----------2-2-3---2-2-3---2-------------|
-   3 + 4 + 1 + 2 + 3 + 4 + 1 + 2 + 3 + 4 + 1 + 2 + 3 + 4 + 1 + 2 +
+   3 + 4 + 1 + 2 + 3 + 4 + 1 + 2
++ 3 + 4 + 1 + 2 + 3 + 4 + 1 + 2 +
 
 A A A          D/F# D/F# G            D/F# D/F# G
       Livin' easy,         lovin' free
@@ -29,8 +31,10 @@ A A A          D/F# D/F# G            D/F# D/F# G
 D/F# D/F# G  D/F#  A A
    Takin' everythin' in my stride
 
-A A A               D/F# D/F# G                D/F# D/F# G
-      Don't need reason,        don't need rhyme
+A A A               D/F# D/F# G
+      Don't need reason,
+               D/F# D/F# G
+don't need rhyme
 D/F# D/F# G  D/F#     A A
     Ain't nothin' I'd rather do
 A A A         D/F# D/F# G           D/F# D/F# G
@@ -51,8 +55,10 @@ A A A         D/F# D/F# G           D/F# D/F# G
       No stop signs,      speed limit
 D/F# D/F# G     D/F#  A A
        Nobody's gonna slow me down
-A A A           D/F# D/F# G              D/F# D/F# G
-      Like a wheel,         gonna spin it
+A A A           D/F# D/F# G
+      Like a wheel,
+             D/F# D/F# G
+gonna spin it
 D/F# D/F# G    D/F# A A
        Nobody's gonna mess me around
 
@@ -98,5 +104,6 @@ D/F#     A   A   A  D/A   G
 to hell) Highway to hell (Highway
 D/F#     A   A   A  D/A
 to hell) Highway to hell
-                                         A                            A N.C.
-An' I'm goin' down... all the way... whoa...... on the highway to hell
+An' I'm goin' down... all the way...
+    A                            A N.C.
+whoa...... on the highway to hell

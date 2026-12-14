@@ -15,30 +15,42 @@ A - Bm7 - E7 - A
 Que dime donde estas,
                 Bm7
 le pregunto a la noche
-           E7                                  A
-En el mismo sitio con la misma gente en el mismo lugar
+           E7
+En el mismo sitio con la
+                      A
+misma gente en el mismo lugar
             A                  Bm7
 Yo quisiera pensar que llegaste tarde,
           E7                            A
 no es tan difícil sentir el quejio de mi corazón
           A                      FaHm
 No quiero ver despertar ahora que empiezo a volar,
-           Bm                              E
-por que no puedo, no quiero olvidarte y solo así consigo andar
+           Bm
+por que no puedo,
+                         E
+no quiero olvidarte y solo así consigo andar
    A                     FaHm
 Las cosas que me das son tan difícil de olvidar
        Bm                           E
-, no imagino un mundo sin ti tu y yo me sobra lo demás
+, no imagino un mundo sin ti tu y yo
+me sobra lo demás
 
    A                                     FaHm
 Sale el sol y en mi ventana veo tu mañana florecer
-                             Bm               E
-y en la mañana también veo tu cara des de mi ventana
+                             Bm
+y en la mañana también veo tu
+                E
+cara des de mi ventana
   A                                           FaHm
-Quiero ser el que te arranca una sonrisa y al rozar tu piel,
-                                    Bm                 E
-aquel que hace tonterías pa que te sientas bien, tu descuidao.
+Quiero ser el que te arranca una sonrisa
+y al rozar tu piel,
+                                    Bm
+aquel que hace tonterías pa que te sientas
+            E
+bien, tu descuidao.
    A                                     FaHm
 Sale el sol y en mi ventana veo tu mañana florecer
-                             Bm               E
-y en la mañana también veo tu cara des de mi ventana
+                             Bm
+y en la mañana también veo tu
+                E
+cara des de mi ventana

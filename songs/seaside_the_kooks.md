@@ -18,8 +18,10 @@ Dm                          F
 I'm not trying to say that everybody wants to
 Dm                        F
 go. I fell in love at the seaside
-  Bb                    C                  G      G/F
-I handled my charm with time and slight of hand
+  Bb                    C
+I handled my charm with time
+              G      G/F
+and slight of hand
 
 Dm                          F
    Do you want to go to the seaside?
@@ -27,17 +29,25 @@ Dm                          F
 I'm not trying to say that everybody wants to
 Dm                        F
 go. I fell in love at the seaside
-    Bb                     C                  G                  G/F
-She handled her charm with time and slight of hand, hand, hand..
+    Bb                     C
+She handled her charm with time
+              G                  G/F
+and slight of hand, hand, hand..
 
-Dm                           Bb           C
-      But I'm just trying to love you any  kind of way
-Dm                          Bb                      C      G            G/F
-      But I find it hard to love you girl when your  far awa-a-ay, away
+Dm                           Bb
+      But I'm just trying to love
+        C
+you any  kind of way
+Dm                          Bb
+      But I find it hard to love
+                   C      G            G/F
+you girl when your  far awa-a-ay, away
 
 Dm                          F
    Do you want to go to the seaside?
     Bb                     C
 I'm not trying to say that everybody wants to
-Dm                            F      Bb       F      Bb       F
-go. But I fell in love on the seaside, on the seaside, in the seaside ...
+Dm                            F      Bb
+go. But I fell in love on the seaside,
+       F      Bb       F
+on the seaside, in the seaside ...

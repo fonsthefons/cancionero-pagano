@@ -24,10 +24,14 @@ tormented and torn apart.
 I wish I could carry your smile in my heart,
      F                          C
 For times when my life seems so low.
-          F                     G/B
-It would make me believe what tomorrow could bring,
-        Am                  F              G
-When today doesn't really know, doesn't really know.
+          F
+It would make me believe
+       G/B
+what tomorrow could bring,
+        Am                  F
+When today doesn't really know,
+           G
+doesn't really know.
 
     C                    G/B
 I'm all out of love, I'm so lost without you,

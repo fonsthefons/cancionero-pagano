@@ -11,8 +11,10 @@ song_tags:
 Intro:
 A#
 
-A#                          D#           Dsus2   Csus2
-Sworn to secrecy I might go after school
+A#                          D#
+Sworn to secrecy I might go after
+       Dsus2   Csus2
+school
 She was an angel I saw her swimming there
 I am in such a mess I can't cope without this
 She just teases me pretends she can't see me here
@@ -54,8 +56,10 @@ I Don't want to wake up
 G - F - A# - F - A# - F -
 - A#
 
-A#                                        D#       Dsus2  Csus2
-The blind lead the blind so why can't I find my way
+A#                                        D#
+The blind lead the blind so why can't I find
+      Dsus2  Csus2
+my way
 This could be heaven but I don't know where I am
 I am too freightened to come out from behind here
 My body is aching it feels like it's wearing me

@@ -12,10 +12,14 @@ song_tags:
 Intro:
 Am E   C F Dm C E
 
-       Am             E                             C
-In a crooked little town they were lost and never found
-         F              Dm              C            E
-Fallen leaves, fallen leaves, fallen leaves on the ground
+       Am             E
+In a crooked little town
+                           C
+they were lost and never found
+         F              Dm
+Fallen leaves, fallen leaves,
+          C            E
+fallen leaves on the ground
 
 Am E   C F Dm C E
 
@@ -23,24 +27,36 @@ Am                E C               E
    I hitched a ride  until the coast
 Am                E C               E
    To leave behind   all of my ghost
-Am               F         G            C               F Dm C E
-   Searching for something   I couldn't find at home
+Am               F         G
+   Searching for something
+           C               F Dm C E
+I couldn't find at home
 
 Am                  E C                     E
    Can't get no job,   can you spare a dime?
 Am                  E C                E
    Just one more hit   and I'll be fine
-Am            F        G            C          F      E7
-   I swear to God this   will be my one last time
+Am            F        G
+   I swear to God this
+           C          F      E7
+will be my one last time
 
-       Am             E                             C
-In a crooked little town they were lost and never found
-         F              Dm              C            E
-Fallen leaves, fallen leaves, fallen leaves on the ground
-       Am             E                                 C
-Run away before you drown or the streets will beat you down
-         F              Dm              C            E
-Fallen leaves, fallen leaves, fallen leaves on the ground
+       Am             E
+In a crooked little town
+                           C
+they were lost and never found
+         F              Dm
+Fallen leaves, fallen leaves,
+          C            E
+fallen leaves on the ground
+       Am             E
+Run away before you drown
+                              C
+or the streets will beat you down
+         F              Dm
+Fallen leaves, fallen leaves,
+          C            E
+fallen leaves on the ground
 
 Am   E C   E Am   E C   E
 
@@ -48,17 +64,27 @@ Am                  E C              E
    When it gets dark   in Pigeon Park
 Am                  E C                E
    Voice in my head    will soon be fed
-Am        F        G             C           F      E7
-   By the vultures   that circle round the dead
+Am        F        G
+   By the vultures
+            C           F      E7
+that circle round the dead
 
-       Am             E                             C
-In a crooked little town they were lost and never found
-         F              Dm              C            E
-Fallen leaves, fallen leaves, fallen leaves on the ground
-       Am             E                                 C
-Run away before you drown or the streets will beat you down
-         F              Dm              C            E
-Fallen leaves, fallen leaves, fallen leaves on the ground
+       Am             E
+In a crooked little town
+                           C
+they were lost and never found
+         F              Dm
+Fallen leaves, fallen leaves,
+          C            E
+fallen leaves on the ground
+       Am             E
+Run away before you drown
+                              C
+or the streets will beat you down
+         F              Dm
+Fallen leaves, fallen leaves,
+          C            E
+fallen leaves on the ground
 
 Am E   C Dm F   E
 
@@ -68,30 +94,48 @@ Dm         E            Am          C
    I never once thought    I'd ever be caught
 Dm            E         Am             C
    Staring at sidewalks    hiding my track marks
-Dm           E            Am             C           E       E7
-   I left my best friends    or did they just leave me?
+Dm           E            Am
+   I left my best friends
+            C           E       E7
+or did they just leave me?
 
 Am E   C F Dm C E
 
-       Am             E                             C
-In a crooked little town they were lost and never found
-         F              Dm              C            E
-Fallen leaves, fallen leaves, fallen leaves on the ground
+       Am             E
+In a crooked little town
+                           C
+they were lost and never found
+         F              Dm
+Fallen leaves, fallen leaves,
+          C            E
+fallen leaves on the ground
 
-       Am             E                             C
-In a crooked little town they were lost and never found
-         F              Dm              C            E
-Fallen leaves, fallen leaves, fallen leaves on the ground
-       Am             E                                 C
-Run away before you drown or the streets will beat you down
-         F              Dm              C            E
-Fallen leaves, fallen leaves, fallen leaves on the ground
+       Am             E
+In a crooked little town
+                           C
+they were lost and never found
+         F              Dm
+Fallen leaves, fallen leaves,
+          C            E
+fallen leaves on the ground
+       Am             E
+Run away before you drown
+                              C
+or the streets will beat you down
+         F              Dm
+Fallen leaves, fallen leaves,
+          C            E
+fallen leaves on the ground
 
        Am             E      C
 Run away before you drown
-         F              Dm              C            E
-Fallen leaves, fallen leaves, fallen leaves on the ground
+         F              Dm
+Fallen leaves, fallen leaves,
+          C            E
+fallen leaves on the ground
        Am             E      C
 Run away before you drown
-         F              Dm              C            E
-Fallen leaves, fallen leaves, fallen leaves on the ground
+         F              Dm
+Fallen leaves, fallen leaves,
+          C            E
+fallen leaves on the ground

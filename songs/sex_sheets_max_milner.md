@@ -16,20 +16,25 @@ Em C Am G B
                  Em
 He's saying the angel quietly sleeping beside me
             C
-Has been unfaithful, sleeping with people besides me
+Has been unfaithful,
+sleeping with people besides me
     Am
-At first I wanna doubt and pray he's made a mistake
+At first I wanna doubt
+and pray he's made a mistake
      B                      B
-But when I think about it all the pieces fall into place
+But when I think about it all
+the pieces fall into place
 
               Em
 Now that I'm aware, I'm noticing little things
 
 I'm a detective dusting for clues in my home
 C
-   She's too protective and scared of me using or even seeing her phone
+   She's too protective
+and scared of me using or even seeing her phone
 Am
-   She knew I'd check, she should've locked down her texts
+   She knew I'd check,
+she should've locked down her texts
         B                   B
 If your messages sin lots, put a PIN on your inbox
 
@@ -84,11 +89,13 @@ B                  B
 I didn't know then but I fucking know now
 
               Em
-She's says if I let her walk out of the door right now
+She's says if I
+let her walk out of the door right now
                          C
 I'd hate myself in the morning for this
              C
-I say "I'm still more than willing to take that risk
+I say "I'm still
+more than willing to take that risk
 Am
    But the punchline is, better listen this, bitch
           B              B
@@ -105,7 +112,8 @@ I said "I could look in your eyes 'n say I can fly
 
 But I'd still die if I jumped of the roof"
 Am
-   She doesn't get that I'm implying that she's lying
+   She doesn't get
+that I'm implying that she's lying
          B               B
 As an argument is born our relationship is dying
 

@@ -13,8 +13,10 @@ Intro:
 You said when you'd die that you'd walk
              Em
 with me every day
-    D                        A                     Em
-And I'd start to cry and say please don't talk that way
+    D                        A
+And I'd start to cry and say please
+               Em
+don't talk that way
          D                   A
 With the blink of an eye the Lord came
              Em

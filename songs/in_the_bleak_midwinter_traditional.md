@@ -16,15 +16,21 @@ C               Am      Dm               G
 In the bleak midwinter, frosty wind made moan,
 C                   Am    Dm    G       C
 Earth stood hard as iron, water like a stone;
-Dm                Am            C       Dm      G
-Snow had fallen, snow on snow, snow on snow on snow,
+Dm                Am
+Snow had fallen, snow on snow,
+ C       Dm      G
+snow on snow on snow,
 C               Am      Dm G  C
 In the bleak midwinter, long ago.
 
-C                       Am        Dm          G
-Our God, Heaven cannot hold him, nor earth sustain;
-C                       Am        Dm      G        C
-Heaven and earth shall flee away when he comes to reign.
+C                       Am
+Our God, Heaven cannot hold him,
+ Dm          G
+nor earth sustain;
+C                       Am
+Heaven and earth shall flee
+      Dm      G        C
+away when he comes to reign.
 Dm              Am        C      Dm       G
 In the bleak midwinter a stable place sufficed
      C          Am     Dm G   C

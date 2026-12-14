@@ -35,8 +35,10 @@ Narrow streets of cobblestone,
 'neath the halo of a street lamp,
                           F         C
 I turned my collar to the cold and damp
-        F                                         C
-When my eyes were stabbed by the flash of a neon light
+        F
+When my eyes were stabbed
+                        C
+by the flash of a neon light
                     C/B Am    C
 That split the night
                 G        Am

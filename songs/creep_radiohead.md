@@ -11,8 +11,10 @@ song_tags:
 Intro:
 G B C Cm
 
-                     G                              B
-When you were here before, couldn't look you in the eyes
+                     G
+When you were here before,
+                         B
+couldn't look you in the eyes
                     C                         Cm
 You're just like an angel, your skin makes me cry
                  G                      B

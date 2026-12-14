@@ -37,8 +37,10 @@ And tell you how it is I really feel for you
 I'm sending postcards from my heart
         G                              D
 With love for a postmark and then...
-                  Am          C
-You know that you make me feel like we've been caught
+                  Am
+You know that you make
+       C
+me feel like we've been caught
        G                             D
 Like kids in the school yard again
              Am          C
@@ -81,8 +83,10 @@ Want you to know you're always in my head
 I'm sending postcards from my heart
         G                              D
 With love for a postmark and then...
-                  Am          C
-You know that you make me feel like we've been caught
+                  Am
+You know that you make
+       C
+me feel like we've been caught
        G                             D
 Like kids in the school yard again
              Am          C
@@ -118,8 +122,10 @@ I hope that they will find you in the end
 I'm sending postcards from my heart
         G                              D
 With love for a postmark and then...
-                  Am          C
-You know that you make me feel like we've been caught
+                  Am
+You know that you make
+       C
+me feel like we've been caught
        G                             D
 Like kids in the school yard again
              Am          C

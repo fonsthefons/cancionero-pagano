@@ -35,8 +35,10 @@ You can't always get what you want
 You can't always get what you want
      G   Gadd9 G              C
 You can't always get what you want
-            A                  C                           G
-but if you try sometimes, you might find, you get what you need
+            A
+but if you try sometimes,
+     C                           G
+you might find, you get what you need
 
 | G Gadd9 G | C     | x2
 
@@ -55,8 +57,10 @@ You can't always get what you want
 You can't always get what you want
      G   Gadd9 G              C
 You can't always get what you want
-            A                  C                           G
-but if you try sometimes, you might find, you get what you need
+            A
+but if you try sometimes,
+     C                           G
+you might find, you get what you need
 
 | G Gadd9 G | C     | x2
 
@@ -84,8 +88,10 @@ You can't always get what you want
 You can't always get what you want
      G   Gadd9 G              C
 You can't always get what you want
-            A                  C                           G
-but if you try sometimes, you might find, you get what you need
+            A
+but if you try sometimes,
+     C                           G
+you might find, you get what you need
 
 | G Gadd9 G | C     |
 | D         | C     |
@@ -103,8 +109,10 @@ You can't always get what you want
 You can't always get what you want
      G   Gadd9 G              C
 You can't always get what you want
-            A                  C                           G
-but if you try sometimes, you might find, you get what you need
+            A
+but if you try sometimes,
+     C                           G
+you might find, you get what you need
 
    G    Gadd9 G             C
 I saw her today at the reception,
@@ -121,8 +129,10 @@ You can't always get what you want
 You can't always get what you want
      G   Gadd9 G              C
 You can't always get what you want
-            A                  C                           G
-but if you try sometimes, you might find, you get what you need
+            A
+but if you try sometimes,
+     C                           G
+you might find, you get what you need
 
 | G Gadd9 G | C     |
 
@@ -132,7 +142,9 @@ You can't always get what you want
 You can't always get what you want
      G   Gadd9 G              C
 You can't always get what you want
-            A                  C                           G
-but if you try sometimes, you might find, you get what you need
+            A
+but if you try sometimes,
+     C                           G
+you might find, you get what you need
 
 | G Gadd9 G | C     | x8

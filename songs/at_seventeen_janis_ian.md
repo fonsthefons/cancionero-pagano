@@ -174,7 +174,8 @@ E|--------------------|----------------------|
     Cm7               Fm7
 And murmured vague ob-scenities.
 
-    Dm7*                                        G7*
+    Dm7*
+G7*
 e|-----8----------x-----|-----x--------x-----|----------3--|--3--------|
 B|-----6-------6--x--6--|--6--x--6--6--x-----|--0-------3--|--3-----3--|
 G|-------------5--x--5--|--5--x--5--5--x-----|-----4----4--|--4--5-----|
@@ -227,8 +228,10 @@ E|-------------------|-----------------------|
 
 (with Chorus Riffs)
 
-   Eb6                           Dm7                 G7/B
-Re-member those who win the game, lose the love they sought to gain.
+   Eb6                           Dm7
+Re-member those who win the game,
+                   G7/B
+lose the love they sought to gain.
    Cm7           Fm7          Cm7        Fm7
 In debentures of quality, and dubious in-tegrity.
       Ab                   G7
@@ -326,7 +329,8 @@ D|--8--x--8-8-----10--|--x--10--x-----8--10--|
 A|----------------8---|--x--8---x--8---------|
 E|--------------------|----------------------|
 
-    Dm7*                                        G7*
+    Dm7*
+G7*
 e|-----8----------x-----|-----x--------x-----|----------3--|--3--------|
 B|-----6-------6--x--6--|--6--x--6--6--x-----|--0-------3--|--3-----3--|
 G|-------------5--x--5--|--5--x--5--5--x-----|-----4----4--|--4--5-----|
@@ -382,10 +386,14 @@ E|-------------------|-----------------------|
 
 (with Chorus Riffs):
 
-       Eb6                                Dm7                G7
-We all play the game and when we dare, to cheat ourselves at solitaire.
-   Cm7            Fm7              Cm7           Fm7
-In-venting lovers on the phone, re-penting other lives unknown.
+       Eb6
+We all play the game and when we dare,
+   Dm7                G7
+to cheat ourselves at solitaire.
+   Cm7            Fm7
+In-venting lovers on the phone,
+   Cm7           Fm7
+re-penting other lives unknown.
      Ab                  G7
 That call and say; "come dance with me",
     Cm7             Fm7
@@ -412,6 +420,9 @@ E|-------------------|--------------|----------------|
 CHORD DIAGRAMS:
 ---------------
 
-  Cadd9    C      Cmaj7    C6    D7sus4    Dm7     A/D    G7/B     Eb6
- EADGBE  EADGBE  EADGBE  EADGBE  EADGBE  EADGBE  EADGBE  EADGBE  EADGBE
- x3x030  x3x010  x3x000  x3x210  xx0213  xx0211  xx0220  x2x031  xx1313
+  Cadd9    C      Cmaj7    C6
+ EADGBE  EADGBE  EADGBE  EADGBE
+D7sus4    Dm7     A/D    G7/B     Eb6
+EADGBE  EADGBE  EADGBE  EADGBE  EADGBE
+ x3x030  x3x010  x3x000  x3x210
+xx0213  xx0211  xx0220  x2x031  xx1313

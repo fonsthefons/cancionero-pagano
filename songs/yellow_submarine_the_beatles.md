@@ -63,12 +63,17 @@ G D C G Em Am C D
 
 G     D      C       G
 As we live a life of ease (a life of ease)
-Em   Am                              C      D
-Everyone of us (every one of us) has all we need (has all we need)
-G      D                      C      G
-Sky of blue (sky of blue) and sea of green (sea of green)
+Em   Am                              C
+Everyone of us (every one of us) has all
+   D
+we need (has all we need)
+G      D                      C
+Sky of blue (sky of blue) and sea
+   G
+of green (sea of green)
 Em     Am                     C    D
-In our yellow (in our yellow) submarine (submarine - aha! )
+In our yellow (in our yellow) submarine
+(submarine - aha! )
 
 G                D
 We all live in a yellow submarine

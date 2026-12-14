@@ -25,7 +25,8 @@ I never told you that I want you,
             Cm                Gm
 I thought I had you out of my head,
     Cm
-But ever time she leaves me, refusing to believe me,
+But ever time she leaves me,
+refusing to believe me,
         D7
 You're always there.
 
@@ -62,8 +63,10 @@ But it's no use to pose the question,
 When the answers never sheen,
 Eb                            D
 And then I have to face up to the facts
-Eb                                Ebsus4        D#
-With saxophones and old trombones carrying me home to say
+Eb
+With saxophones
+                  Ebsus4        D#
+and old trombones carrying me home to say
 
 G#m                C#m
 Hello, Alone, it's you and me again,

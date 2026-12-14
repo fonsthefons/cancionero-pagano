@@ -45,10 +45,14 @@ It's looking like another storm
 If all desire
       D                     G
 Would leave this tired boy alone
-Cmaj7/G             G                        Am
-Hopes haunt me like ghosts, they point their fingers
-Cmaj7/G            G                     Am           D
-Grass grows in the cracks, wind makes me shiver . . . mmm
+Cmaj7/G             G
+Hopes haunt me like ghosts,
+                 Am
+they point their fingers
+Cmaj7/G            G
+Grass grows in the cracks,
+              Am           D
+wind makes me shiver . . . mmm
 
 G
 Angelyne, forgive me
@@ -88,8 +92,10 @@ D                    G
 Innocent and holding on
 Cmaj7/G              G                 Am
 Snowflakes make your bones ache in the winter
-Cmaj7/G            G                  Am         D
-Your face will not fade, it will just linger.... mmmm
+Cmaj7/G            G
+Your face will not fade,
+             Am         D
+it will just linger.... mmmm
 
 G
 Angelyne, forgive me
@@ -109,7 +115,8 @@ I could never fit into your plans
     Dsus4 D  G
 I'm nobody's man
 
-   G                   Am          D                G     C  G
+   G                   Am
+D                G     C  G
 e|--------------------------------------------------------------|
 B|-12b14r12-10----------------10---10b12r10-9-9-----------------|
 G|-------------9---------9-11-------------------6---------------|

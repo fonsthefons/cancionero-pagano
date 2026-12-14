@@ -44,12 +44,16 @@ y en el horizonte se pone el sol
 
 F                                   Bbm
 Déjame quererte, déjame que yo te quiera
-     Eb                                        Ab      C
-deja que pase el tiempo eternamente en la primavera
+     Eb
+deja que pase el tiempo
+                       Ab      C
+eternamente en la primavera
  F                                  Bbm
 déjame quererte, déjame que yo te quiera
-                    Eb                Db                   C
-deja que nuestros cuerpos se abracen bajo mantas de estrellas
+                    Eb
+deja que nuestros cuerpos
+            Db                   C
+se abracen bajo mantas de estrellas
 
          Fm
 La veo pasar, se sienta sola
@@ -83,9 +87,13 @@ y en el horizonte se pone el sol
 
 F                                   Bbm
 Déjame quererte, déjame que yo te quiera
-     Eb                                        Ab      C
-deja que pase el tiempo eternamente en la primavera
+     Eb
+deja que pase el tiempo
+                       Ab      C
+eternamente en la primavera
  F                                  Bbm
 déjame quererte, déjame que yo te quiera
-                    Eb                Db                   C
-deja que nuestros cuerpos se abracen bajo mantas de estrellas
+                    Eb
+deja que nuestros cuerpos
+            Db                   C
+se abracen bajo mantas de estrellas

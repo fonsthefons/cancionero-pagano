@@ -47,8 +47,10 @@ Am                 E     C G
 once thought I was saved
     D                      Am
 But all I wanna do is get off
-    G                             E          C     G
-and feel it for a minute like the real thing baby, I guess
+    G                             E
+and feel it for a minute like the real
+      C     G
+thing baby, I guess
 
 Am           E   C G
 I already forgot
@@ -86,8 +88,10 @@ like a ball and a chain
 
 D                     Am
 All I wanna do is get off
-    G                             E          C     G
-And feel it for a minute like the real thing baby, oh yes
+    G                             E
+And feel it for a minute like the real
+      C     G
+thing baby, oh yes
 Am           E   C G
 I already forgot
 Am                     E   C G

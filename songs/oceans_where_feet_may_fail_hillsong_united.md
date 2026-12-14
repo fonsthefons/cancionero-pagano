@@ -45,66 +45,95 @@ C             G           D
   And keep my eyes above the waves
             C                 G             D
 When oceans rise my soul will rest in Your embrace
-         C         D    Em       D/F# G     D     C
-For I am Yours and You are mine, oh
+         C         D    Em
+For I am Yours and You are mine,
+D/F# G     D     C
+oh
           Em      D/F# G     D     C
 And You are mine, oh
 
 Em     C     G     D     x2
 
 Em                          C
-   Spirit lead me where my trust is without borders
+   Spirit lead me where my trust
+is without borders
         G                      D
-Let me walk upon the water wherever You would call me
+Let me walk upon the water wherever
+You would call me
 Em                         C
    Take me deeper than my feet could ever wander
-        G                                  D
-And my faith will be made stronger in the presence of my Savior
+        G
+And my faith will be made stronger
+        D
+in the presence of my Savior
 
 Em                          C
-   Spirit lead me where my trust is without borders
+   Spirit lead me where my trust
+is without borders
         G                      D
-Let me walk upon the water wherever You would call me
+Let me walk upon the water wherever
+You would call me
 Em                         C
    Take me deeper than my feet could ever wander
-        G                                  D
-And my faith will be made stronger in the presence of my Savior
+        G
+And my faith will be made stronger
+        D
+in the presence of my Savior
 
 Em                          C
-   Spirit lead me where my trust is without borders
+   Spirit lead me where my trust
+is without borders
         G                      D
-Let me walk upon the water wherever You would call me
+Let me walk upon the water wherever
+You would call me
 Em                         C
    Take me deeper than my feet could ever wander
-        G                                  D
-And my faith will be made stronger in the presence of my Savior
+        G
+And my faith will be made stronger
+        D
+in the presence of my Savior
 
 C                          G
   Spirit lead me where my trust is without borders
         D                      Am
-Let me walk upon the water wherever You would call me
+Let me walk upon the water wherever
+You would call me
 C                         G
   Take me deeper than my feet could ever wander
-        D                                  Am
-And my faith will be made stronger in the presence of my Savior
+        D
+And my faith will be made stronger
+        Am
+in the presence of my Savior
 
-Em                 D/F#     G
-   Spirit lead me where my trust is without borders
+Em                 D/F#
+   Spirit lead me where
+    G
+my trust is without borders
         D                      Am
-Let me walk upon the water wherever You would call me
+Let me walk upon the water wherever
+You would call me
 Em                 D/F#    G
    Take me deeper than my feet could ever wander
-        D                                  Am
-And my faith will be made stronger in the presence of my Savior
+        D
+And my faith will be made stronger
+        Am
+in the presence of my Savior
 
-Em                 D/F#     G
-   Spirit lead me where my trust is without borders
+Em                 D/F#
+   Spirit lead me where
+    G
+my trust is without borders
         D                      Am
-Let me walk upon the water wherever You would call me
-Em                     D/F#    G
-   And take me deeper than my feet could ever wander
-        D                                  Am
-And my faith will be made stronger in the presence of my Savior
+Let me walk upon the water wherever
+You would call me
+Em                     D/F#
+   And take me deeper than
+    G
+my feet could ever wander
+        D
+And my faith will be made stronger
+        Am
+in the presence of my Savior
 
 Em     D/F# G      D      Am      x2
 

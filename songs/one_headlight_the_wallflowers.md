@@ -16,8 +16,10 @@ G                      D
 So long ago, I don't remember when
        F#7                          Bm     A
 That's when they say I lost my only friend
-          G                       D
-Well they said she died easy of a broken heart disease
+          G
+Well they said
+                   D
+she died easy of a broken heart disease
      F#7                           Bm    A
 As I listened through the cemetery trees
 
@@ -28,7 +30,8 @@ I seen the sun comin' up at the funeral at dawn
     F#7                      Bm  A
 The long broken arm of human law
        G                              D
-Now it always seemed such a waste she always had a pretty face
+Now it always seemed such a waste she always
+had a pretty face
   F#7                               Bm    A
 I wondered how she hung around this place
 
@@ -116,10 +119,13 @@ This place is always such a mess
 Sometimes I think I'd like to watch it burn
         G                              D
 I'm so alone, and I feel just like somebody else
-             F#7                             Bm   A
-Man, I ain't changed, but I know I ain't the same
+             F#7
+Man, I ain't changed,
+                       Bm   A
+but I know I ain't the same
      G                            D
-But somewhere here in between the city walls of dyin' dreams
+But somewhere here in between the city
+walls of dyin' dreams
   F#7                                Bm  A
 I think her death it must be killin' me
 

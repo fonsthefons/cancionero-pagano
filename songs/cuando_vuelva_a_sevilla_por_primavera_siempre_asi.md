@@ -31,5 +31,7 @@ VOZ 2: LLEVABA   EN LA MANO UNA GUITARRA
 
                    C             D7       Bm
 ESTRIB: Y CUANDO VUELVA    A SEVILLA EN PRIMAVERA
-                E7           Am   D7            G G7
-        VOLVERE A MIS VEINTE AÑOS RECORRIENDO SUS CALLEJAS
+                E7           Am
+        VOLVERE A MIS VEINTE AÑOS
+D7            G G7
+RECORRIENDO SUS CALLEJAS

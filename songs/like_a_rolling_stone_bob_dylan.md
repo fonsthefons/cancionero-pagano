@@ -15,16 +15,21 @@ Fmaj7/C  x33210
 Dm7      xx0211
 
 Intro:
-C  Fmaj7/C   C   Fmaj7/C   C   Fmaj7/C   C    Fmaj7/C
+C  Fmaj7/C   C   Fmaj7/C
+C   Fmaj7/C   C    Fmaj7/C
 
 C                    Dm7
 Once upon a time you dressed so fine
-    Em                    F            G
-You threw the bums a dime in your prime,   didn't you?
+    Em                    F
+You threw the bums a dime in
+          G
+your prime,   didn't you?
 C                      Dm7
   People'd call, say, "Beware doll,
-       Em                         F             G
-you're bound to fall" You thought they were all  a kiddin' you
+       Em                         F
+you're bound to fall" You thought they
+         G
+were all  a kiddin' you
 
 F             G
   You used to   laugh about
@@ -51,12 +56,16 @@ Like a rolling stone
 
 C  F  G
 
-           C            Dm7                   Em
-Aww, You've gone to the finest school all right, Miss Lonely
+           C            Dm7
+Aww, You've gone to the finest
+               Em
+school all right, Miss Lonely
         F                         G
 But you know you only used to get   juiced in it
-  C                        Dm7                    Em
-Nobody has ever taught you how to live out on the street
+  C                        Dm7
+Nobody has ever taught you how
+                   Em
+to live out on the street
                F                 G
 And now you're gonna have to get   used to it
 
@@ -89,15 +98,21 @@ C  F  G
 
         C              Dm7                    Em
 Aww, You never turned around to see the frowns
-                        F                        G
-On the jugglers and the clowns when they all did   tricks for you
+                        F
+On the jugglers and the clowns
+                  G
+when they all did   tricks for you
     C                        Dm7
 You never understood that it ain't no good
-    Em                  F               G
-You shouldn't let other people get your   kicks for you
+    Em                  F
+You shouldn't let other people
+         G
+get your   kicks for you
 
-F                                                G
-  You used to ride on the chrome horse with your   diplomat
+F
+  You used to ride on the chrome horse
+          G
+with your   diplomat
 F                               G
   Who carried on his shoulder a   Siamese cat
 
@@ -123,26 +138,36 @@ Like a rolling stone
 
 C  F  G
 
-   C                 Dm7                 Em
-Aww, Princess on the steeple and all the pretty people
-            F                            G
-They're all drinkin', thinkin' that they   got it made
+   C                 Dm7
+Aww, Princess on the steeple
+            Em
+and all the pretty people
+            F
+They're all drinkin',
+                   G
+thinkin' that they   got it made
 C                Dm7          Em
  Exchanging all precious gifts
                  F                      G
-But you'd better take your diamond ring, you'd better pawn it babe
+But you'd better take your diamond ring,
+you'd better pawn it babe
 
 F               G
   You used to be so amused
 F                    G
-  At Napoleon in rags and the language that he used
+  At Napoleon in rags
+and the language that he used
 
 F                  Em             Dm7         C
  Go to him now, he calls you, you can't refuse
-F                   Em              Dm7            C
- When you ain't got nothing, you got nothing to lose
-       Dm7                       F           G
- You're invisible now, you got no secrets to conceal
+F                   Em
+ When you ain't got nothing,
+       Dm7            C
+you got nothing to lose
+       Dm7
+ You're invisible now,
+          F           G
+you got no secrets to conceal
 
                 C  F  G
 How does it feel

@@ -92,15 +92,21 @@ up, up and away
 Oh, but it's right hard to remember that
    Bm
 on a day like today when you're
-G*                   A                         (F#5)
-all    argumentative   and you've got the face on.
+G*                   A
+all    argumentative
+                        (F#5)
+and you've got the face on.
 
 F#5                         G5
   And yeah, I'm sorry I was late
-                 F#5                              G5
-But I missed the train and then the traffic was a state
-               F#5                         G5
-And I can't be arsed to carry on in this debate that reoccurs
+                 F#5
+But I missed the train
+                           G5
+and then the traffic was a state
+               F#5
+And I can't be arsed
+                      G5
+to carry on in this debate that reoccurs
              F#5                               G5
 Oh, when you say I don't care, but of course I do
                 A5
@@ -119,6 +125,7 @@ up, up and away
              D               A
 Oh, but it's right hard to remember that
    Bm
-on a day like today when you're all  (Break - wait a bar)
+on a day like today
+when you're all  (Break - wait a bar)
 G*                A                         D
     argumentative   and you've got the face on.

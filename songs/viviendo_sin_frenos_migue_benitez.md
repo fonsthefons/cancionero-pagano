@@ -24,7 +24,8 @@ Re#maj7 : 001333
 LaM :577655
 
 Dm
-sin miedo a mirar pa lante empalmo, los dias con las
+sin miedo a mirar pa lante empalmo,
+los dias con las
 C
 noches,
 Ebmaj7

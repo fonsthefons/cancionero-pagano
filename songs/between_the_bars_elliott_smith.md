@@ -47,8 +47,10 @@ Em7               C
    Drink up baby, look at the stars
      G              D6/F#
 I'll kiss you again between the bars
-          Em7                        C
-Where I'm seeing you there with your hands in the air
+          Em7
+Where I'm seeing
+                    C
+you there with your hands in the air
 G          B7         C*
 Waiting to finally be caught
 

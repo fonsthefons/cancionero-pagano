@@ -22,8 +22,10 @@ C                             G/B
 C        G/B            Am7   G  Em
   I just never took the time
 
-D          D/E    D/F#  G              G/A    G/B   C
-  You were always on my mind (you were always on my mind)
+D          D/E    D/F#  G
+  You were always on my mind
+          G/A    G/B   C
+(you were always on my mind)
          D7           G     C  D
 You were always on my mind
 
@@ -40,15 +42,21 @@ C                   G/B
 C              G/B         Am7    G  Em
   Girl, I'm so sorry I was blind
 
-D          D/E    D/F#  G              G/A    G/B   C
-  You were always on my mind (you were always on my mind)
+D          D/E    D/F#  G
+  You were always on my mind
+          G/A    G/B   C
+(you were always on my mind)
          D7           G    C  D
 You were always on my mind
 
-G D/F#  Em  D  C                 G/B               Am    D7
-T e ll  me,    tell me that your sweet love hasn't die - ied
-G D/F#  Em  D         C                  G/B           Am7   D7        G
-G i ve  me,   give me one more chance to keep you satisfie - ied, satisfied
+G D/F#  Em  D
+T e ll  me,
+C                 G/B               Am    D7
+tell me that your sweet love hasn't die - ied
+G D/F#  Em  D         C                  G/B
+G i ve  me,   give me one more chance to keep
+         Am7   D7        G
+you satisfie - ied, satisfied
 
 (Over chords from 2nd half of verse)
    G    D/F#    Em  Em/D  A7
@@ -64,8 +72,10 @@ C                             G/B
 C        G/B            Am   G  Em
   I just never took the time
 
-D          D/E    D/F#  G              G/A    G/B   C
-  You were always on my mind (you were always on my mind)
+D          D/E    D/F#  G
+  You were always on my mind
+          G/A    G/B   C
+(you were always on my mind)
                       D
 You were always on my mind
 

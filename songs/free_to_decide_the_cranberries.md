@@ -11,7 +11,8 @@ song_tags:
 Intro:
 G
 
-    G                 C                 Am                Am
+    G
+C                 Am                Am
 E|--3-3-3--3-3-33--|--0-0-0--0-0-00--|--0-0-0--0-0-00--|--0-0-0--0-0-00--|
 B|--3-3-3--3-3-33--|--1-1-1--0-0-00--|--1-1-1--0-0-00--|--1-1-1--0-0-00--|
 G|--0-0-0--0-0-00--|--0-0-0--0-0-00--|--2-2-2--2-2-22--|--2-2-2--2-2-22--|
@@ -19,9 +20,11 @@ D|--0-0-0--0-0-00--|--2-2-2--0-0-00--|--2-2-2--0-0-00--|--2-2-2--0-0-00--|
 A|--2-2-2--0-0-00--|--3-3-3--3-3-33--|--0-0-0--0-0-00--|--0-0-0--0-0-00--|
 E|--3-3-3--3-3-33--|-----------------|-----------------|-----------------|
 
-Electic Guitar 1 (Dolores) - solo (mild distortion)
+Electic Guitar 1 (Dolores)
+- solo (mild distortion)
 
-    G                 C                 Am                Am
+    G
+C                 Am                Am
 E|-----------------|---------3-3-55--|--7-7-7--5-5-55--|--7-7-7--5-5-3---|
 B|-------------33--|--5-5-5----------|-----------------|-----------------|
 G|--4-4-4--5-5-----|-----------------|-----------------|-----------------|
@@ -29,9 +32,11 @@ D|-----------------|-----------------|-----------------|-----------------|
 A|-----------------|-----------------|-----------------|-----------------|
 E|-----------------|-----------------|-----------------|-----------------|
 
-Electric Guitar 2 (Noel) - verse and solo (clean), chorus (distortion)
+Electric Guitar 2 (Noel) - verse and solo (clean),
+chorus (distortion)
 
-    G                 C                 Am                Am
+    G
+C                 Am                Am
 E|--3-3-3--3-3-33--|--0-0-0--0-0-00--|--5-5-5--5-5-55--|--5-5-5--5-5-55--|
 B|--3-3-3--3-3-33--|--0-0-0--0-0-00--|--5-5-5--5-5-55--|--5-5-5--5-5-55--|
 G|--4-4-4--4-4-44--|--7-7-7--7-7-77--|--5-5-5--5-5-55--|--5-5-5--5-5-55--|
@@ -55,10 +60,14 @@ Intro:
 It's not worth anything more than this at all
      G                     C                Am
 I'll live as I choose or I will not live at all
-     G                 C/G          Am
-So return to where you come from, return to where you dwell
-           G                C              Am
-Because harassment's not my forte, but you do it very well
+     G                 C/G
+So return to where you come from,
+  Am
+return to where you dwell
+           G                C
+Because harassment's not my forte,
+        Am
+but you do it very well
 
         G       C/G         Am
 But I'm free to decide, I'm free to decide,

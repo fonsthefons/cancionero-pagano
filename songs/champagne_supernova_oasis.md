@@ -24,10 +24,12 @@ A*       (577655)
 D        (xx0232)
 F        (133211)
 
-(Tab for the chord progression used throughout each verse and the first
+(Tab for the chord progression used
+throughout each verse and the first
 chorus)
 
-    Asus2          Asus2/G        Asus2/F#       Asus2/E
+    Asus2          Asus2/G
+Asus2/F#       Asus2/E
 e|----0-0---0-0-0----0-0---0-0-0----0-0---0-0-0----0-0---0-0-0--|
 B|----0-0---0-0-0----0-0---0-0-0----0-0---0-0-0----0-0---0-0-0--|
 G|----2-2---2-2-2----2-2---2-2-2----2-2---2-2-2----2-2---2-2-2--|
@@ -35,7 +37,8 @@ D|----2-2---2-2-2----2-2---2-2-2----2-2---2-2-2----2-2---2-2-2--|
 A|--0-----0-----------------------------------------------------|
 E|-----------------3-----3--------2-----2--------0-----0--------|
 
-(NOTE: Use this rhythm and chord progression when playing all verses and
+(NOTE: Use this rhythm and chord progression
+when playing all verses and
 the first chorus)
 
 Asus2
@@ -62,8 +65,10 @@ in a champagne supernova in the sky
 Someday you will find me
                    Asus2/G
 caught beneath the landslide
-     Asus2/F#               Asus2/E
-In a champagne supernova, a champagne supernova in the
+     Asus2/F#
+In a champagne supernova,
+  Asus2/E
+a champagne supernova in the
 Asus2     Asus2/G     Asus2/F#     Asus2/E
 sky
 
@@ -94,10 +99,14 @@ Caught beneath the landslide
      D/F#                   E
 In a champagne supernova, a champagne supernova
 
-       G*                                                 A*
-'Cause people believe that they're gonna get away for the summer
-    G*                              D
-But you and I, we live and die, the world's still spinning round
+       G*
+'Cause people believe
+                                    A*
+that they're gonna get away for the summer
+    G*
+But you and I, we live and die,
+    D
+the world's still spinning round
               E
 We don't know why............why, why, why, why
 
@@ -132,10 +141,14 @@ Caught beneath the landslide
      D/F#                   E
 In a champagne supernova, a champagne supernova
 
-       G*                                                 A*
-'Cause people believe that they're gonna get away for the summer
-    G*                              D
-But you and I, we live and die, the world's still spinning round
+       G*
+'Cause people believe
+                                    A*
+that they're gonna get away for the summer
+    G*
+But you and I, we live and die,
+    D
+the world's still spinning round
               E
 We don't know why............why, why, why, why
 

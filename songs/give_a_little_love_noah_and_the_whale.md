@@ -27,12 +27,16 @@ And my love is my whole being
          D             G
 And I've shared what I could
 
-           C                           Em           D            G
-But if you give a little love, you can get a little love of your own
+           C
+But if you give a little love,
+        Em           D            G
+you can get a little love of your own
                 C
 Don't break his heart
-            C                           Em           D            G
-Yeah if you give a little love, you can get a little love of your own
+            C
+Yeah if you give a little love,
+        Em           D            G
+you can get a little love of your own
                 C
 Don't break his heart
 
@@ -51,20 +55,28 @@ And my love surrounds you like an ether
 G  G*              Em
 In everything that you do
 
-           C                           Em           D            G
-But if you give a little love, you can get a little love of your own
+           C
+But if you give a little love,
+        Em           D            G
+you can get a little love of your own
                 C
 Don't break his heart
-            C                           Em           D            G
-Yeah if you give a little love, you can get a little love of your own
+            C
+Yeah if you give a little love,
+        Em           D            G
+you can get a little love of your own
                 C
 Don't break his heart
-            C                           Em           D            G
-Yeah if you give a little love, you can get a little love of your own
+            C
+Yeah if you give a little love,
+        Em           D            G
+you can get a little love of your own
                 C
 Don't break his heart
-            C                           Em           D            G
-Yeah if you give a little love, you can get a little love of your own
+            C
+Yeah if you give a little love,
+        Em           D            G
+you can get a little love of your own
                 C
 Don't break his heart
 
@@ -78,5 +90,7 @@ I will always be the sun and moon to you
 And if you share (with your heart)
           C
 Yeah, you give (with your heart)
-         G                               D
-What you share with the world is what it keeps of you
+         G
+What you share
+                          D
+with the world is what it keeps of you

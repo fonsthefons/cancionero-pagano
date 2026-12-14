@@ -15,16 +15,20 @@ G                  C                    Am
 So at my show on Monday I was told that someday
                  Bm     D      G
 You'd be on your way to better things
-                    C                         Am
-It's not about your make up or how you try to shape up
+                    C
+It's not about your make
+                     Am
+up or how you try to shape up
           Bm       D    G      C
 To these ties and paper dreams.
 
 Am                 Bm D
 Paper dreams honey.
 
-G                    C                         Am
-So now you pour your heart out telling me your far out
+G                    C
+So now you pour your heart
+                    Am
+out telling me your far out
                     Bm        D         G
 You're not about to lie down for your cause
               C

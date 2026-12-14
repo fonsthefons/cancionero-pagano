@@ -24,8 +24,10 @@ F          C                E7      Am
 You just remember what your old pal said
      D7           G         C    A7
 Boy, you've got a friend in me
-      D7           G        | C E7 | Am Ab7 | C G |
-Yeah, you've got a friend in me
+      D7           G
+Yeah, you've got a friend
+  | C E7 | Am Ab7 | C G |
+in me
 
 C            Gaug      C   C7
 You've got a friend in me
@@ -43,7 +45,8 @@ D7             G       | C C7 |
  You've got a friend in me
 
 F                           B
- Some other folks might be a little bit smarter than I am
+ Some other folks might be a
+little bit smarter than I am
 C           B7       C
  Bigger and stronger too, maybe ...
 B                      B7

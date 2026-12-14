@@ -15,12 +15,16 @@ C
 Baby when I met you there was peace unknown
 C
 I set out to get you with a fine tooth comb.
-      F                                      C     F C
-I was soft inside, there was something goin' on
+      F
+I was soft inside,
+                          C     F C
+there was something goin' on
 C
 You do something to me that I can't explain
-C                                          F
-  Hold me closer and I feel no pain, ev'ry beat of my heart
+C
+  Hold me closer and I feel no pain,
+      F
+ev'ry beat of my heart
                         C
 We got something goin' on
 

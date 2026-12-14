@@ -12,32 +12,50 @@ song_tags:
 Intro:
 G
 
-G             Em             D                         C         G
- Almost Heaven; West Virginia, Blue Ridge Mountains, Shenandoah River.
-G                   Em                     D
- Life is old there, older than the trees, younger than the mountains,
+G             Em             D
+ Almost Heaven; West Virginia,
+                        C         G
+Blue Ridge Mountains, Shenandoah River.
+G                   Em
+ Life is old there, older than the trees,
+ D
+younger than the mountains,
   C              G
 Growin' like a breeze.
 
-         G              D            Em         C
-Country Roads, take me home, to the place, I belong,
-         G               D             C             G
-West Virginia, mountain mama, take me home, country roads.
+         G              D
+Country Roads, take me home,
+        Em         C
+to the place, I belong,
+         G               D
+West Virginia, mountain mama,
+         C             G
+take me home, country roads.
 
-G               Em                 D                 C              G
- All my memories gather 'round her, miner's lady, stranger to blue water.
-G                 Em                  D
- Dark and dusty, painted on the sky, misty taste of moonshine,
+G               Em                 D
+ All my memories gather 'round her,
+                 C              G
+miner's lady, stranger to blue water.
+G                 Em
+ Dark and dusty, painted on the sky,
+ D
+misty taste of moonshine,
   C            G
 Teardrop in my eye.
 
-         G              D            Em         C
-Country Roads, take me home, to the place, I belong,
-         G               D             C             G
-West Virginia, mountain mama, take me home, country roads.
+         G              D
+Country Roads, take me home,
+        Em         C
+to the place, I belong,
+         G               D
+West Virginia, mountain mama,
+         C             G
+take me home, country roads.
 
-Em             D            G
-   I hear her voice in the morning hour she calls me,
+Em             D
+   I hear her voice
+        G
+in the morning hour she calls me,
     C        G             D
 The radio reminds me of my home far away.
     Em                F            C
@@ -45,13 +63,23 @@ And driving down the road I get a feeling
        G                     D                 D7
 That I should have been home yesterday, yesterday.
 
-N.C.     G              D            Em         C
-Country Roads, take me home, to the place, I belong,
-         G               D             C             G
-West Virginia, mountain mama, take me home, country roads.
-         G              D            Em         C
-Country Roads, take me home, to the place, I belong,
-         G               D             C             G
-West Virginia, mountain mama, take me home, country roads.
-         D                  G              D                  G
-Take me home, down country roads; take me home, down country roads
+N.C.     G              D
+Country Roads, take me home,
+        Em         C
+to the place, I belong,
+         G               D
+West Virginia, mountain mama,
+         C             G
+take me home, country roads.
+         G              D
+Country Roads, take me home,
+        Em         C
+to the place, I belong,
+         G               D
+West Virginia, mountain mama,
+         C             G
+take me home, country roads.
+         D                  G
+Take me home, down country roads;
+         D                  G
+take me home, down country roads

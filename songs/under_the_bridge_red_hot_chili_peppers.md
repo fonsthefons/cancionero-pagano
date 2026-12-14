@@ -30,14 +30,18 @@ She sees my good deeds and she kisses me win-dy
 E       B          C#m       A     Emaj7
 I never worry, now that is a lie
 
-      F#m                  E    B*     F#m
-Well, I don't ever want to feel like I did that day
+      F#m                  E
+Well, I don't ever want to feel
+B*     F#m
+like I did that day
 F#m                    E     B*      F#m
 Take me to the place I love, take me all the way
 F#m                  E    B*     F#m
 I don't ever want to feel like I did that day
-F#m                    E     B*      F#m       E  B    C#m    G#m A  E  B   C#m  A
-Take me to the place I love, take me all the way, yeah, yeah, yeah
+F#m                    E     B*      F#m       E
+Take me to the place I love, take me all the way,
+B    C#m    G#m A  E  B   C#m  A
+yeah, yeah, yeah
 
      E         B                  C#m    G#m A
 It's hard to believe that there's nobody out there
@@ -48,14 +52,20 @@ At least I have her love, the city she loves me
 E         B       C#m       A     Emaj7
 Lonely as I am, together we cry
 
-      F#m                  E    B*     F#m
-Well, I don't ever want to feel like I did that day
+      F#m                  E
+Well, I don't ever want to feel
+B*     F#m
+like I did that day
 F#m                    E     B*      F#m
 Take me to the place I love, take me all the way
-      F#m                  E    B*     F#m
-Well, I don't ever want to feel like I did that day
-F#m                    E     B*      F#m       A  Am    G     Fmaj7
-Take me to the place I love, take me all the way, yeah, yeah, yeah
+      F#m                  E
+Well, I don't ever want to feel
+B*     F#m
+like I did that day
+F#m                    E
+Take me to the place I love,
+B*      F#m       A  Am    G     Fmaj7
+take me all the way, yeah, yeah, yeah
 
 A   Am         G    Fmaj7
 Ohh no, no no, yeah yeah

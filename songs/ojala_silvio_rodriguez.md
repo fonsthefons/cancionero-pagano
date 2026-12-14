@@ -21,15 +21,18 @@ A|--------------------------------------------------------------------|
 E|--------------------------------------------------------------------|
 
 Dm
-   Ojala que las hojas no te toquen el cuerpo cuando caigas
+   Ojala que las hojas no te
+toquen el cuerpo cuando caigas
 C                                          Dm
   para que no las puedas convertir en cristal
 Em                A
    Ojala que la lluvia deje de ser
  D          A/C#             Bm        Bm/A
 milagro que baja por tu por tu cuerpo
-A                G       F#            Bm  Bm/A  E7  E7sus4 E7
-   ojala que la luna pueda salir sin ti
+A                G       F#
+   ojala que la luna pueda
+            Bm  Bm/A  E7  E7sus4 E7
+salir sin ti
 Dm      Dm7      Bbmaj7      A          Dm
    Ojala que la tierra no te bese los pasos
 
@@ -51,13 +54,18 @@ F               G                        Dm
   Ojala que no pueda tocarte ni en canciones
 
 Dm
-Ojala que la aurora no de gritos que caigan en mi espalda
+Ojala que la aurora no de gritos
+que caigan en mi espalda
 C                                        Dm
 Ojala que tu nombre se le olvide esta voz
-Em           A                   D       A/C#        Bm  Bm/A
-Ojala las paredes no retengan tu ruido de camino cansado
-A                G       F#         Bm  Bm/A  E7  E7sus4 E7
-Ojala que el deseo se vaya tras de ti
+Em           A                   D
+Ojala las paredes no retengan tu ruido
+  A/C#        Bm  Bm/A
+de camino cansado
+A                G       F#
+Ojala que el deseo se vaya
+         Bm  Bm/A  E7  E7sus4 E7
+tras de ti
 Dm      Dm7      Bbmaj7      A          Dm
 a tu viejo gobierno de difuntos y flores
 

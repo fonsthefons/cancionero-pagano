@@ -12,8 +12,10 @@ song_tags:
 Intro:
 Bm          C   Bm               C     D D   C C
 
-    G              Bm                C               D
-The silicon chip inside her head gets switched to overload,
+    G              Bm
+The silicon chip inside
+             C               D
+her head gets switched to overload,
     G                    Bm
 And nobody's gonna go to school today, she's gonna
 C                 D
@@ -22,8 +24,10 @@ Make them stay at home,
 And daddy doesn't understand it,
           G            G/F#     C
 He always said she was good as gold.
-           C                         C
-And he can see no reasons, cos there are no reasons,
+           C
+And he can see no reasons,
+          C
+cos there are no reasons,
      C                         D    D7
 What reasons do you need to be shown?
 
@@ -42,8 +46,10 @@ The whole day down.
 The Telex machine is kept so clean,
        C                  D
 And it types to a waiting world,
-           G                          Bm
-And Mother feels so shocked; Father's world is rocked,
+           G
+And Mother feels so shocked;
+         Bm
+Father's world is rocked,
           C                      D
 And their thoughts turn to their own little girl.
 C                        D
@@ -63,8 +69,10 @@ Tell me why I don't like Mondays,
 Tell me why I don't like Mondays,
         C                  D
 I wanna shoot, Oo-oo-oo-oo-ooh,
-(N.C.)        Bsus4   Bm     Bsus4   Bm            G     Gsus4 G
-The whole day down,   down,  down,    shoot it all down...
+(N.C.)        Bsus4   Bm
+The whole day down,   down,
+Bsus4   Bm            G     Gsus4 G
+down,    shoot it all down...
 
 Bsus4  Bm  Bsus4  Bm  C  D
 
@@ -80,17 +88,23 @@ She wants to play with her toys a while.
 And school's out early and soon we'll be learning
         C               D   D  D
 And the lesson today is how to die.
-             C                          Dsus4
-And then the bullhorn crackles, and the captain tackles,
+             C
+And then the bullhorn crackles,
+        Dsus4
+and the captain tackles,
          G                C/G   G   C
 With the problems and the how's and why's
-           C                         C
-And he can see no reasons, cos there are no reasons
+           C
+And he can see no reasons,
+          C
+cos there are no reasons
      C                     D         D7
 What reason do you need to die, die? Ooohh
 
-    G              Bm                C               D
-The silicon chip inside her head gets switched to overload,
+    G              Bm
+The silicon chip inside
+             C               D
+her head gets switched to overload,
     G                    Bm
 And nobody's gonna go to school today, she's gonna
 C                 D
@@ -99,8 +113,10 @@ Make them stay at home,
 And daddy doesn't understand it,
           G            G/F#     C
 He always said she was good as gold.
-           C                         C
-And he can see no reasons, cos there are no reasons,
+           C
+And he can see no reasons,
+          C
+cos there are no reasons,
      C                         D    D7
 What reasons do you need to be shown?
 
@@ -108,10 +124,14 @@ What reasons do you need to be shown?
 Tell me why I don't like Mondays,
         C/E              D
 Tell me why I don't like Mondays,
-        G               G/F#                     C/E               D
-Tell me why I don't like, I don't like, (tell me why) I don't like Mondays
-        G                Bm                      C                 D
-Tell me why, I don't like, I don't like (tell me why) I don't like Mondays,
+        G               G/F#
+Tell me why I don't like, I don't like,
+         C/E               D
+(tell me why) I don't like Mondays
+        G                Bm
+Tell me why, I don't like,
+                      C                 D
+I don't like (tell me why) I don't like Mondays,
         G                Bm
 Tell me why I don't like Mondays,
           C                  D

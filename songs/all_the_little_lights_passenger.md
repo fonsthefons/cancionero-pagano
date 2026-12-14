@@ -40,8 +40,9 @@ We're born with millions
 Of little lights shining in the dark
          Am          G
 And they show us the way
-               C              G                 F
-One lights up, every time you feel love in your heart
+One lights up,
+C              G                 F
+every time you feel love in your heart
     Am           G
 One dies when it moves away
 
@@ -75,8 +76,9 @@ We're born with millions
 Of little lights shining in the dark
          Am          G
 And they show us the way
-               C              G                 F
-One lights up, every time you feel love in your heart
+One lights up,
+C              G                 F
+every time you feel love in your heart
     Am           G
 One dies when it moves away
 

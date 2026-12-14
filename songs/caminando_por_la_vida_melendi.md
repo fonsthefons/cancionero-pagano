@@ -29,16 +29,20 @@ como ayer estaba borracho
 C                   Bb
 fui tirando migas de pan
 
-F                    C                         Dm
-Voy camiando por la vida, sin pausa, pero sin prisas
+F                    C
+Voy camiando por la vida,
+                     Dm
+sin pausa, pero sin prisas
                      Bb                       F
 procurando no hacer ruido, vestio con una sonrisa,
                   C
 sin complejo ni temores,
                    Dm
 canto rumbas de colores
-                        Bb                             F         C
-y el llorar no me hace daño siempre y cuando tu no llores aaaeeeyyy
+                        Bb
+y el llorar no me hace daño
+                           F         C
+siempre y cuando tu no llores aaaeeeyyy
                           Dm         Bb
 siempre y cuando tu no llores aaaeeeyyy
 
@@ -60,16 +64,20 @@ No necesito dinero,
 C                Bb
 voy sobrao en el amor.
 
-F                    C                         Dm
-Voy camiando por la vida, sin pausa, pero sin prisas
+F                    C
+Voy camiando por la vida,
+                     Dm
+sin pausa, pero sin prisas
                      Bb                       F
 procurando no hacer ruido, vestio con una sonrisa,
                   C
 sin complejo ni temores,
                    Dm
 canto rumbas de colores
-                        Bb                             F         C
-y el llorar no me hace daño siempre y cuando tu no llores aaaeeeyyy
+                        Bb
+y el llorar no me hace daño
+                           F         C
+siempre y cuando tu no llores aaaeeeyyy
                           Dm         Bb
 siempre y cuando tu no llores aaaeeeyyy
 
@@ -91,15 +99,19 @@ que no dicen nada
                           Bb
 del corazón que me las propone
 
-F                    C                         Dm
-Voy camiando por la vida, sin pausa, pero sin prisas
+F                    C
+Voy camiando por la vida,
+                     Dm
+sin pausa, pero sin prisas
                      Bb                       F
 procurando no hacer ruido, vestio con una sonrisa,
                   C
 sin complejo ni temores,
                    Dm
 canto rumbas de colores
-                        Bb                             F         C
-y el llorar no me hace daño siempre y cuando tu no llores aaaeeeyyy
+                        Bb
+y el llorar no me hace daño
+                           F         C
+siempre y cuando tu no llores aaaeeeyyy
                           Dm         Bb
 siempre y cuando tu no llores aaaeeeyyy

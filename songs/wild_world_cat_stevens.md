@@ -52,8 +52,10 @@ Am                D7               G
  But if you wanna leave, take good care
                 Cmaj7                   F
 Hope you make a lot of nice friends out there
-           Dm                           E     G   G7
-But just remember there's a lot of bad, and beware
+           Dm
+But just remember
+                      E     G   G7
+there's a lot of bad, and beware
 
 C    G                  F
  Oh, baby, baby, it's a wild world
@@ -72,8 +74,10 @@ Am                D7               G
  But if you wanna leave, take good care
                 Cmaj7                   F
 Hope you make a lot of nice friends out there
-           Dm                           E     G   G7
-But just remember there's a lot of bad, and beware
+           Dm
+But just remember
+                      E     G   G7
+there's a lot of bad, and beware
 
 C    G                  F
  Oh, baby, baby, it's a wild world

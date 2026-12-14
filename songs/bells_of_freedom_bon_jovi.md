@@ -11,8 +11,10 @@ song_tags:
 Intro:
 Bm
 
-       Bm          G             D              A
-I have walked all alone on these streets I call home
+       Bm          G
+I have walked all alone
+         D              A
+on these streets I call home
            Bm               G
 Streets of hope, streets of fear
             D        A                 Bm     Bm/A
@@ -20,13 +22,16 @@ Through the sidewalk cracks, time disappears
 
       Bm         G             D        A
 I was lost on my knees, on the eve of defeat
-     Bm              G                D      A                 Bm
-As I choked back the tears, there's a silent scream no one could hear
+     Bm              G
+As I choked back the tears,
+          D      A                 Bm
+there's a silent scream no one could hear
 
 G                A
 So far away from everything, you know it's true
 G                     A
-Something inside that makes you do what you got to do
+Something inside that makes
+you do what you got to do
 
           D                A
 Ring them bells, ring them loud
@@ -34,22 +39,29 @@ Ring them bells, ring them loud
 Let them ring here and now
            D       A                 Bm      G
 Just reach out and ring the bells of freedom
-          D                A                Bm         G
-When your world's crashing down like you've lost every round
+          D                A
+When your world's crashing down
+            Bm         G
+like you've lost every round
            D
 Stand your ground
     A                 G
 And ring the bells of freedom
 
-       Bm           G                   D             A
-Up the steps of the church, through the fields in the dirt
-       Bm          G             D         A                      Bm
-In the dark I have seen that the sun still shines for the one who believed
+       Bm           G
+Up the steps of the church,
+            D             A
+through the fields in the dirt
+       Bm          G             D
+In the dark I have seen that the sun
+      A                      Bm
+still shines for the one who believed
 
 G               A
 So far away, so full of doubt, you needed proof
 G                        A
-Just close your eyes and hear the sound inside of you
+Just close your eyes and hear
+the sound inside of you
 
           D                A
 Ring them bells, ring them loud
@@ -57,8 +69,10 @@ Ring them bells, ring them loud
 Let them ring here and now
            D       A                 Bm      G
 Just reach out and ring the bells of freedom
-          D                    A                Bm         G
-When your world comes crashing down like you've lost every round
+          D                    A
+When your world comes crashing down
+            Bm         G
+like you've lost every round
            D
 Stand your ground
     A                 G
@@ -73,8 +87,10 @@ Ring them bells, ring them loud
 Let 'em ring here and now
            D       A                 Bm
 Just reach out and ring the bells of freedom, yeah
-          D                    A                Bm         G
-When your world comes crashing down like you've lost every round
+          D                    A
+When your world comes crashing down
+            Bm         G
+like you've lost every round
            D
 Stand your ground
     A                 G

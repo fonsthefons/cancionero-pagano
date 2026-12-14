@@ -12,11 +12,13 @@ Intro:
 A
 
 A
-Y otra vez vuelvo a huir con un "lo siento" (lo siento)
+Y otra vez vuelvo a huir con
+un "lo siento" (lo siento)
 C#m
 Últimamente acumulo mierda en los huesos (huesos)
 F#m
-Hay un chaval que conocía que se ha muerto (que se ha muerto)
+Hay un chaval que conocía
+que se ha muerto (que se ha muerto)
 D
 Hemos ido a su funeral aquí en mi espejo (¡eh!)
 A
@@ -31,8 +33,10 @@ D            E       A             F#m
 Veo las caras de los que me querían (uh-uh)
 D            E       A             F#m
 Cogiendo polvo aquí en la estantería (uh-uh)
-D            E       A             F#m
-Cariño, vuelve, no iba en serio lo que decía (uh-uh)
+D            E
+Cariño, vuelve,
+     A             F#m
+no iba en serio lo que decía (uh-uh)
 D            E       A             E
 Y me arrepiento de cada actitud suicida
 E
@@ -68,8 +72,10 @@ D            E       A             F#m
 Veo las caras de los que me querían (uh-uh)
 D            E       A             F#m
 Cogiendo polvo aquí en la estantería (uh-uh)
-D            E       A             F#m
-Cariño, vuelve, no iba en serio lo que decía (uh-uh)
+D            E
+Cariño, vuelve,
+     A             F#m
+no iba en serio lo que decía (uh-uh)
 D            E       A             E
 Y me arrepiento de cada actitud suicida
 E
@@ -99,8 +105,10 @@ D            E       A             F#m
 Veo las caras de los que me querían (uh-uh)
 D            E       A             F#m
 Cogiendo polvo aquí en la estantería (uh-uh)
-D            E       A             F#m
-Cariño, vuelve, no iba en serio lo que decía (uh-uh)
+D            E
+Cariño, vuelve,
+     A             F#m
+no iba en serio lo que decía (uh-uh)
 D            E       A             E
 Y me arrepiento de cada actitud suicida
 E

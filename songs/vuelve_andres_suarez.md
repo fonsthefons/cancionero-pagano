@@ -27,8 +27,10 @@ G                                   C9
  Mañana hay una fiesta y me ha invitado
     D9/F#            Em
  El ron a hacerme daño,
-  Em7                 C9                     D9
- A hablarle a otras mujeres del cielo de tus labios.
+  Em7                 C9
+ A hablarle a otras mujeres
+                 D9
+del cielo de tus labios.
 
                 G       D9/F#       Em
  Ahora que vivo solo me crecen tus enanos,

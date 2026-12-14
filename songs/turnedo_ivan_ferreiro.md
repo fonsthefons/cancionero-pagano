@@ -14,13 +14,15 @@ A
 A
 Desde aquí desde mi casa veo la playa vacía
   D
-ya lo estaba hace unos días ahora está llena de lluvia
+ya lo estaba hace unos días
+ahora está llena de lluvia
   A
 y tu ahí sigues sin paraguas sin tu ropa paseando
   D
 como una tarde de julio pero con frio y tronando
  E
-¿se puede saber qué esperas?¿qué te mire y que te seque?
+¿se puede saber qué esperas?¿qué te mire
+y que te seque?
  D
 que te vea y que me quede tomando la luna juntos
  B                              C#
@@ -31,7 +33,8 @@ o baje algún platillo volante
 A
 y la playa llora y llora y desde mi casa grito
 D
-que aunque pienso en abrazarte que aunque pienso en ir contigo
+que aunque pienso en abrazarte
+que aunque pienso en ir contigo
 E
 el doctor me recomienda que no me quite mi abrigo
   D                           B
@@ -42,7 +45,8 @@ pues el tipo soy yo mismo estudié mientras dormías
 y aun repaso las lecciones una a una cada día
 
 A
-yo no puedo aconsejarte ya es muy duro lo que llevo
+yo no puedo aconsejarte
+ya es muy duro lo que llevo
 D                                      A
 dejemos que corra el aire y digámonos adiós
 
@@ -51,11 +55,14 @@ aunque siga suspirando por algo que no era cierto
 D
 me lo dicen en los bares es algo que llevas dentro
 E
-que no dejas que te quieran solo quieres que te abracen
+que no dejas que te quieran
+solo quieres que te abracen
 D
 y publicas que no tuve ni valor para quedarme
-B                              C#
-yo rompí todas tus fotos tu no dejas de llamarme...
+B
+yo rompí todas tus fotos
+      C#
+tu no dejas de llamarme...
 
  D                               E
 ¿quién no tiene el valor para marcharse?

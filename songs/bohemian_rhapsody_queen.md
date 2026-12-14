@@ -11,19 +11,27 @@ song_tags:
 Intro:
 Gm7                    C7      Gm7  C7    Gm7  C7
 Is this the real life? Is this just fan - ta - sy?
-F7          Cm7    F7          Bb        Cm7  Bb  F7   Bb
-Caught in a land - slide, no escape from re - a - li - ty.
+F7          Cm7    F7
+Caught in a land - slide,
+     Bb        Cm7  Bb  F7   Bb
+no escape from re - a - li - ty.
 Gm7                  Bb7                 Eb
 Open your eyes, look up to the skies and see.
-Cm7                   F7
-I'm just a poor boy, I need no sympathy, because I'm
+Cm7
+I'm just a poor boy,
+ F7
+I need no sympathy, because I'm
 B    Bb    A    Bb  B      Bb    A      Bb
 easy come, easy go, little high, little low.
-Eb          Bb/D       C#dim7         F7/C             Bb
-Any way the wind blows doesn't really matter to me, to me.
+Eb          Bb/D       C#dim7
+Any way the wind blows doesn't
+       F7/C             Bb
+really matter to me, to me.
 
-Bb           Gm                  Cm
-Mama,   just killed a man, put a gun against his head,
+Bb           Gm
+Mama,   just killed a man,
+      Cm
+put a gun against his head,
           Cm7               F7
 pulled my trigger, now he's dead.
 Bb               Gm              Cm
@@ -31,19 +39,29 @@ Mama,   life had just begun, but now I've gone and
 Eb/Cb     Eb/Bb  Am7b5   Abmaj7  Eb/G
 thrown it all    away.
 
-Eb    Bb/D  Cm          Fm           Eaug Ab/Eb  Dm7b5
-Mama, ooh_______ didn't mean to make you  cry.
-   Bb7                            Eb            Bb/D      Cm
-If I'm not back again this time tomorrow, carry on, carry on
-      Abm            Eb          Ab  Eb  Ebdim  Fm7  Bb
-as if nothing really matters.
+Eb    Bb/D  Cm          Fm
+Mama, ooh_______ didn't mean
+        Eaug Ab/Eb  Dm7b5
+to make you  cry.
+   Bb7                            Eb
+If I'm not back again this time tomorrow,
+      Bb/D      Cm
+carry on, carry on
+      Abm
+as if nothing really
+Eb          Ab  Eb  Ebdim  Fm7  Bb
+matters.
 
-Bb             Gm                   Cm
-Too late,   my time has come, sends shivers down my spine,
+Bb             Gm
+Too late,   my time has come,
+      Cm
+sends shivers down my spine,
        Cm7            F7
 body's aching all the time.
-Bb                      Gm               Cm
-Goodbye everybody, I've got to go, gotta leave you all
+Bb
+Goodbye everybody,
+     Gm               Cm
+I've got to go, gotta leave you all
   Eb/Cb    Eb/Bb Am7b5     Abmaj7  Eb/G
 Behind and fa - ace the truth.
 
@@ -58,12 +76,18 @@ Db Db/C Db/Cb Db/Bb
 
 A     D A     Adim   A     D    A    Adim
       I see a little silhouetto of a man.
-A     D      A     D      A        Adim   A  D  A
-Scaramouche, Scaramouche, will you do the Fandango?
-Db/Ab           Ab7        C/G        E7          A
-Thunderbolt and lightning, very, very fright'ning me.
+A     D      A     D
+Scaramouche, Scaramouche,
+A        Adim   A  D  A
+will you do the Fandango?
+Db/Ab           Ab7
+Thunderbolt and lightning,
+C/G        E7          A
+very, very fright'ning me.
 N.C.
-Gallileo, Gallileo, Gallileo, Gallileo - Gallileo Figaro, Magnifico-oh-oh-oh-oh...
+Gallileo, Gallileo, Gallileo,
+Gallileo - Gallileo Figaro,
+Magnifico-oh-oh-oh-oh...
 
 B   Bb     A    Bb   B    Bb   A     Bb
 I'm just a poor boy, no - body loves me.
@@ -73,45 +97,65 @@ Ab            Eb/G           F7       Bb
 Spare him his life from this monstrosity.
 Ab  Eb/G  F#dim  Fm7
 
-B    Bb    A    Bb  B        Bb     A    Bb    Eb    Bb
-Easy come, easy go, will you let me go?  Bis - mil - lah!
-Eb  Bb      Eb/Bb  Bb7  Eb/Bb Bb    Eb
-No, we will not    let  you   go. - Let him go!  Bismillah!
+B    Bb    A    Bb
+Easy come, easy go,
+B        Bb     A    Bb    Eb    Bb
+will you let me go?  Bis - mil - lah!
+Eb  Bb      Eb/Bb  Bb7  Eb/Bb Bb
+No, we will not    let  you   go.
+  Eb
+- Let him go!  Bismillah!
 Eb
-We will not let you go. - Let him go!  Bismillah!  We will not let you go. - Let me go.
+We will not let you go. - Let him go!
+Bismillah!  We will not let you go. - Let me go.
 Eb
-Will not let you go. - Let me go.  Will not let you go. - Let me go.
+Will not let you go. - Let me go.
+Will not let you go. - Let me go.
 
 F#7
 Oh-oh-oh-oh...
 
-Bm  A7  D   Db7 Gb7 Bb7 Eb  N.C.
-No, no, no, no, no, no, no. Oh, mamma mia, mamma mia,
-Eb    Ab/Eb  Eb  Ddim  Cm7  Bb7    Eb  Ab        D7         Gm       Bb7
-Mamma mi  -  a,  let   me   go.  Beelzebub has a devil put aside for me,
+Bm  A7  D   Db7 Gb7 Bb7 Eb
+No, no, no, no, no, no, no.
+N.C.
+Oh, mamma mia, mamma mia,
+Eb    Ab/Eb  Eb  Ddim  Cm7  Bb7
+Mamma mi  -  a,  let   me   go.
+  Eb  Ab        D7         Gm       Bb7
+Beelzebub has a devil put aside for me,
 Bb7
 for me, for meeeeee!
 
 | Eb  | Eb  | Eb  | F   |
 
-Bb                                   Eb         Bb     Db
-   So you think you can stone me and spit in my eye.
-Bb                                  Eb7         Ab
-   So you think you can love me and leave me to die.
+Bb                                   Eb
+   So you think you can stone me and spit
+      Bb     Db
+in my eye.
+Bb
+   So you think you can love me
+    Eb7         Ab
+and leave me to die.
 Fm     Bb     Fm                      Bb
 Oh,    baby,     can't do this to me, baby.
-Fm             Bb   Fm             Bb          Eb
-Just gotta get out, just gotta get right outta here.
+Fm             Bb
+Just gotta get out,
+Fm             Bb          Eb
+just gotta get right outta here.
 
 | (Eb) | Eb  | Eb  | F  |
 | Gb Ab A | B7  | Ab7 | Bb7 ...
 
-Eb    Bb/D    Cm   Bdim7 Cm    Bdim7 Cm   Bb7  Eb  D   Gm   Ab   Eb
-Ooh______________  Ooh   yeah, ooh   yeah
+Eb    Bb/D    Cm   Bdim7 Cm
+Ooh______________  Ooh   yeah,
+Bdim7 Cm   Bb7  Eb  D   Gm   Ab   Eb
+ooh   yeah
 Cm             Gm       Cm         Gm
 Nothing really matters, anyone can see.
-Cm             Abm      Ab/Bb                     Eb
-Nothing really matters, nothing really matters to me.
+Cm             Abm
+Nothing really matters,
+Ab/Bb                     Eb
+nothing really matters to me.
 
 Eb  Ab  Eb  Ebdim7
 Bb/D  Bbm/Db  C7  C7-9  C7  F

@@ -22,8 +22,10 @@ ponte aquí unos litros, que esto del beber,
 F        G         F        G     C
  es como el rascar, todo es empezar.
 
-           G            F    G                    C
-Siempre bebemos más cerveza de la que podemos tragar,
+           G            F
+Siempre bebemos más cerveza
+ G                    C
+de la que podemos tragar,
       G          F             G
 vaya puta borrachera, hemos cogido,
 C              G            F
@@ -39,8 +41,10 @@ Nos reímos solos,
 nos reímos con ganas,
         F        G
 no nos da la gana,
-Em/B         C            D            Em
-de ponernos serios, de ponernos, de ponernos serios...
+Em/B         C            D
+de ponernos serios, de ponernos,
+      Em
+de ponernos serios...
 
 F       G
   Nos reímos solos,
@@ -48,22 +52,30 @@ F         G
   nos reímos con ganas,
 F        G
   no nos da la gana,
-Em/B         C            D            Em
-de ponernos serios, de ponernos, de ponernos serios...
+Em/B         C            D
+de ponernos serios, de ponernos,
+      Em
+de ponernos serios...
 
 N.C.                                           Am
 Juntamos dos mesas, porque tan' apunto de llegar,
-              Em   F                    G              C
-otros tres colegas, que tienen otra historia que contar,
-                  G   F             G            Am
-pero ese es otro tema, que con el tiempo ya saldrá.
+              Em   F
+otros tres colegas,
+                    G              C
+que tienen otra historia que contar,
+                  G   F
+pero ese es otro tema,
+             G            Am
+que con el tiempo ya saldrá.
                     Em  F      G
 Ahora tengo un problema, esto del beber,
 F         G         F          G         C
  conlleva a evacuar, vuelvo en un plis-plas.
 
-           G            F    G                    C
-Siempre bebemos más cerveza de la que podemos pagar,
+           G            F
+Siempre bebemos más cerveza
+ G                    C
+de la que podemos pagar,
       G          F             G
 vaya puta borrachera, hemos cogido,
 C              G            F
@@ -79,8 +91,10 @@ Nos reímos solos,
 nos reímos con ganas,
         F        G
 no nos da la gana,
-Em/B         C            D            Em
-de ponernos serios, de ponernos, de ponernos serios...
+Em/B         C            D
+de ponernos serios, de ponernos,
+      Em
+de ponernos serios...
 
 F       G
   Nos reímos solos,
@@ -88,11 +102,15 @@ F         G
   nos reímos con ganas,
 F        G
   no nos da la gana,
-Em/B         C            D            Em
-de ponernos serios, de ponernos, de ponernos serios...
+Em/B         C            D
+de ponernos serios, de ponernos,
+      Em
+de ponernos serios...
 
-C           G            F    G                    C
- Siempre bebemos más cerveza de la que podemos tragar,
+C           G            F
+ Siempre bebemos más cerveza
+ G                    C
+de la que podemos tragar,
       G          F             G
 vaya puta borrachera, hemos cogido,
 C              G            F
@@ -108,8 +126,10 @@ Nos reímos solos,
 nos reímos con ganas,
         F        G
 no nos da la gana,
-Em/B         C            D            Em
-de ponernos serios, de ponernos, de ponernos serios...
+Em/B         C            D
+de ponernos serios, de ponernos,
+      Em
+de ponernos serios...
 
 F       G
   Nos reímos solos,
@@ -117,8 +137,10 @@ F         G
   nos reímos con ganas,
 F        G
   no nos da la gana,
-Em/B         C            D            Em
-de ponernos serios, de ponernos, de ponernos serios...
+Em/B         C            D
+de ponernos serios, de ponernos,
+      Em
+de ponernos serios...
 
 C  G  F  G
 Lololololo ... (x4)

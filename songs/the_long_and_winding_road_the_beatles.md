@@ -63,10 +63,14 @@ Many ways I've tried
 And still they lead me back
         D       D7       G   Gmaj7
 To the long and winding road
-G*     F#m       Bm           Em         A          D  D7
-   You left me standing here     a long, long time ago
-G*       F#m         Bm         Em         A        D
-   Don't leave me waiting here,    lead me to your door
+G*     F#m       Bm           Em
+   You left me standing here     a long,
+A          D  D7
+long time ago
+G*       F#m         Bm         Em
+   Don't leave me waiting here,
+        A        D
+lead me to your door
 
 D  G  F#m  Em A
 D  G  F#m  Em A
@@ -75,9 +79,13 @@ D  G  F#m  Em A
 But still they lead me back
         D       D7       G   Gmaj7
 To the long and winding road
-G*     F#m         Bm         Em         Asus4 A     D  D7
-   You left me standing here     a long, long  time ago
-G*       F#m        Bm         Em         A     D
-   Don't keep me waiting here,    lead me to your door
+G*     F#m         Bm         Em
+   You left me standing here     a long,
+Asus4 A     D  D7
+long  time ago
+G*       F#m        Bm         Em
+   Don't keep me waiting here,
+        A     D
+lead me to your door
 Gsus2/A               D
        Yeah yeah yeah yeah

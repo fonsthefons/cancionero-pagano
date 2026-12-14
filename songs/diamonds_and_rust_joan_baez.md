@@ -110,8 +110,10 @@ You who are so good with words
                       Em   Em  Em/F# Em
 And at keeping things vague
 
-Em                                        Em  Em/F# Em
-Because I need some of that vagueness now
+Em
+Because I need some of
+                   Em  Em/F# Em
+that vagueness now
                        C
 It's all come back too clearly
                 G

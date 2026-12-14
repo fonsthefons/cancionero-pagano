@@ -18,8 +18,10 @@ Pinta Malasaña ha dejado preciosa la ciudad.
 Y mañana tendré peña haciendo cola en el portal.
          F#m      G         A           D
 De los ojos, vaya drama. Que me cuesta respirar.
-        F#m         G        A         G      A
-Que ha ganado Pepe Almeida y quitan Madrid Central.
+        F#m         G
+Que ha ganado Pepe Almeida
+  A         G      A
+y quitan Madrid Central.
 
 G            A         D         Bm
 Moríos modernos. Banalizando la ansiedad.
@@ -32,8 +34,10 @@ Y me siento un criminal
 
 D            F#m
 Chema ha decidido
-          G      A           D         F#m
-Que era una idea genial mear al lado de un patrulla
+          G      A
+Que era una idea genial
+     D         F#m
+mear al lado de un patrulla
       G          A
 Y ahora le toca limpiar
        D        F#m

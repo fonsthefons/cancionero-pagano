@@ -28,10 +28,14 @@ C                      F
 Tiene que haber un lugar
                       C
 Donde podamos deshacernos
-                      F                          Am
-Y no tengamos que apretar el corazón pa' sostenerlo
-                         G                      C
-Quizá no existe aquello que nos prometen al otro lado
+                      F
+Y no tengamos que apretar
+                       Am
+el corazón pa' sostenerlo
+                         G
+Quizá no existe aquello que
+                    C
+nos prometen al otro lado
 
              F
 Y no sé si llego

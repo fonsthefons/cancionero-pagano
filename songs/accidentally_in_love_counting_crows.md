@@ -25,10 +25,14 @@ Can't stop thinking 'bout it
 
 G                         C
   How much longer will it take to cure this?
-G                          C                       Em
-  Just to cure it 'cause I can't ignore it if it's love (love)
-               A                             D
-Makes me wanna turn around and face me but I don't know
+G                          C
+  Just to cure it 'cause I can't
+                  Em
+ignore it if it's love (love)
+               A
+Makes me wanna turn
+                         D
+around and face me but I don't know
               C
 Nothing 'bout love            Ahhhh
 
@@ -47,8 +51,10 @@ C                 D     Em  A  C
 
 G                 C
   So I said I'm a snowball running
-G                        C                            Em
-  Running down into the spring that's coming all this love
+G                        C
+  Running down into the spring
+                       Em
+that's coming all this love
               A                      C
 Melting under blue skies belting out sunlight
            G

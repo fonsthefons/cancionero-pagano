@@ -39,8 +39,10 @@ Then will the work be done
 
 Dm            Dm/C#
 Help them to learn (help them to learn)
-Dm/C     G/B              C         C/B
- Songs of joy instead of burn, baby, burn (burn, baby burn)
+Dm/C     G/B              C
+ Songs of joy instead of burn,
+     C/B
+baby, burn (burn, baby burn)
 C/A     Fdim7           Am        G       F
  Let us show them how to play the pipes of peace
 Am       G        Fmaj7 G/F Am/G G
@@ -52,8 +54,10 @@ Am G F C Em Am G F Em
   Help me to learn
  Dm/C     G/B              C         C/B
   Songs of joy instead of burn, baby, burn
-C/A         Fdim7           Am                    G       F
-  Won't you show me how to play (how to play) the pipes of peace(pipes of peace)
+C/A         Fdim7           Am
+  Won't you show me how to play
+                  G       F
+(how to play) the pipes of peace(pipes of peace)
   Am       G        Fmaj7 G/F Am/G G
   Play the pipes of pe_____________ace
 Fmaj7 G/F F/G G
@@ -70,10 +74,14 @@ Is it the only one? (What are we going to do?)
 
 Dm           Dm/C#
 Help them to see (help them to see)
-Dm/C      G/B              C           C/B
- That the people here are like you and me (you and me)
-C/A     Fdim7            Am                     G        F
- Let us show them how to play (how to play) the pipes of peace (pipes of peace)
+Dm/C      G/B              C
+ That the people here are like
+        C/B
+you and me (you and me)
+C/A     Fdim7            Am
+ Let us show them how to play
+                  G        F
+(how to play) the pipes of peace (pipes of peace)
 Am        G        Fmaj7 G/F Am/G G
  Play the pipes of pe_____________ace
 Fmaj7 G/F F/G G
@@ -85,5 +93,7 @@ A             E/G#      F#m7 A/B
   In love our problems disapper
 E           F#m7    Gdim    E/G#
   But all in all we soon discover
-A               E/G#  G6     B7sus4 B7 C   G/B Am E
-  That one and one is all we long   to hear
+A               E/G#  G6
+  That one and one is all
+   B7sus4 B7 C   G/B Am E
+we long   to hear

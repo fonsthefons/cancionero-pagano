@@ -39,8 +39,10 @@ You're beautiful, it's true.
 I saw your face in a crowded  place,
       Cadd9      D/F#    Em7
 And I don't know what to do.
-            Cadd9 D/F#    G     G/F#    Em7     Cadd9
-'Cause I'll never be with you.
+            Cadd9 D/F#
+'Cause I'll never be
+     G     G/F#    Em7     Cadd9
+with you.
 
            G
 Yeah, she caught my eye,
@@ -52,8 +54,10 @@ Cadd9
   Fucking high,
     G                       G/F#
 And I don't think that I'll see her again,
-    Em7                          Cadd9
-But we shared a moment that will last till the end.
+    Em7
+But we shared a moment
+          Cadd9
+that will last till the end.
 
 Cadd9      D/F#   G
 You're beautiful. You're beautiful.
@@ -66,8 +70,10 @@ And I don't know what to do.
             Cadd9 D/F#    G
 'Cause I'll never be with you.
 
-Cadd9  Em7     Cadd9   Em7   Cadd9   Em7    D/F#  Cadd9  D/F#
- La la la la, la la la la, la la la la, la
+Cadd9  Em7     Cadd9   Em7
+ La la la la, la la la la,
+  Cadd9   Em7    D/F#  Cadd9  D/F#
+la la la la, la
 
 Cadd9      D/F#   G
 You're beautiful. You're beautiful.
@@ -75,8 +81,10 @@ Cadd9        D/F#      G
 You're beautiful, it's true.
       Cadd9      D/F#         G        D/F# Em7
 There must be an angel with a smile on her  face,
-         Cadd9                    D/F#          G D/F# Em7
-When she thought up that I should be with you.
+         Cadd9                    D/F#
+When she thought up that I should be
+           G D/F# Em7
+with you.
          Cadd9   D/F#     Em7
 But it's time to face the truth,
        Cadd9 D/F#     G

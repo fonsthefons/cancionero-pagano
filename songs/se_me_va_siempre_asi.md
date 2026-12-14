@@ -11,17 +11,27 @@ song_tags:
 Intro:
 G
 
-      G                     E7                          Am
-Se me va, ese amor que ido amasando con mis manos se me va,
-      D7          Am                   D7                 G
-se me va, lo que tanto tiempo y yo he querido tanto se me va.
-       G                          E7                        Am
-No hay razon, que yo pierda en un momento lo que tanto me costo,
-       D7            Am          D7                         G
-no hay razon, que se vaya de mis manos y en un soplo tanto amor.
+      G                     E7
+Se me va, ese amor que ido amasando
+                    Am
+con mis manos se me va,
+      D7          Am
+se me va, lo que tanto
+                D7                 G
+tiempo y yo he querido tanto se me va.
+       G                          E7
+No hay razon, que yo pierda en un momento
+                  Am
+lo que tanto me costo,
+       D7            Am
+no hay razon, que se vaya
+       D7                         G
+de mis manos y en un soplo tanto amor.
 
-        G                                         E7
-Y se me va, como el agua que se escurre entre mis manos,
+        G
+Y se me va, como el agua
+                         E7
+que se escurre entre mis manos,
        Am           D7                  G
 y se me va, como el aire que no puede sujetarlo,
           E7                       Am

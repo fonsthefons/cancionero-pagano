@@ -31,8 +31,10 @@ Y el destino decidirá, lo que el futuro me espera
 Si mis sueños se cumplirán
                         F                   G
 Y a Dios le estoy pidiendo que se haga realidad
-                          F   G           F       E
-Pues me paso el día durmiendo, para encontrar la felicidad
+                          F   G
+Pues me paso el día durmiendo,
+           F       E
+para encontrar la felicidad
 
 Am
 Poder besarla cada mañana,
@@ -60,12 +62,18 @@ Al despertar del sueño todo se había ido
 
 E                   F
 Ya encontré la que será mi futura esposa
-             G                                  C
-La madre de mis tres hijos, sevillana guapa y hermosa
-                         F                      G
-Al bailar parece que vuelan, sus pies son de oro puro
-                     F              G     F         E
-Cásate conmigo flamenca, que amor eterno yo a ti te juro
+             G
+La madre de mis tres hijos,
+                    C
+sevillana guapa y hermosa
+                         F
+Al bailar parece que vuelan,
+                   G
+sus pies son de oro puro
+                     F
+Cásate conmigo flamenca,
+           G     F         E
+que amor eterno yo a ti te juro
 
 Am
 Poder besarla cada mañana,

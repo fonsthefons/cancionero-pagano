@@ -17,8 +17,10 @@ Desnudame, juega conmigo a ser
 la perdicion que todo hombre quisiera poseer
    Dm                Gm
 y olvidate, de todo lo que fui
-   C                  F           C            Gm
-y quiereme por lo que pueda llegar a ser en tu vida
+   C                  F
+y quiereme por lo que pueda
+      C            Gm
+llegar a ser en tu vida
              C             Bb-C          Dm
 tan loca y absurda como la mia, como la mia
 
@@ -49,7 +51,11 @@ No busques más, que yo te voy a dar
 todo el calor que no te daba la barra del bar
    Dm                Gm
 donde te vi, yo por primera vez
-   C                  F           C            Gm
-donde aprendi que se podia llorar tambien de alegria
-             C              Bb-C              Dm
-soñando tu boca... junto a la mia, junto a la mia...
+   C                  F
+donde aprendi que se podia
+       C            Gm
+llorar tambien de alegria
+             C
+soñando tu boca...
+         Bb-C              Dm
+junto a la mia, junto a la mia...

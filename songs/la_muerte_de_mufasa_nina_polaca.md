@@ -29,12 +29,16 @@ Asumiré la muerte de Mufasa,
 
  C                     Am
 Y en el ranking de malvados
-               F               G           C
-he superado a Franco y ya he entrado en la Champions.
+               F
+he superado a Franco
+          G           C
+y ya he entrado en la Champions.
     C                 Am
 Si Bambi quiere su revancha,
-                        F               G             C
-yo le conseguiré algún hacha, y sacaré el cuello a pasear.
+                        F
+yo le conseguiré algún hacha,
+          G             C
+y sacaré el cuello a pasear.
 
          F         G
 Y esperaré aquí sentado

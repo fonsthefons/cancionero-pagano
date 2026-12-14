@@ -11,7 +11,8 @@ song_tags:
 Intro:
 D
 
-    D   E   F     F#       F       A     G#      F#    F
+    D   E   F     F#
+F       A     G#      F#    F
 e --5-5-7-7--8--8--9--9--9--8--8---12-12-11-11----9--9--8--8--
 B --7-7-9-9-10-10-11-11-11-10-10---14-14-13-13---11-11-10-10--
 G --7-7-9-9-10-10-11-11-11-10-10---14-14-13-13---11-11-10-10--
@@ -45,8 +46,10 @@ D                   F#           G
 los perros y los patos, los mineros y el gitano
    A                          A/G#/G
 que cantaba blues muy americano
-D                 F#           G                   G/A
-Cortadillo y Rinconete, el carpintero de la esquina
+D                 F#
+Cortadillo y Rinconete,
+       G                   G/A
+el carpintero de la esquina
 D                F#        G
 el vecino de arriba spiderman en la cornisa
       A                          G
@@ -71,8 +74,10 @@ D                F#            G
 Zappa y Tío Borrico, el que se rasca la nariz
    A                                        A/G#/G
 los que se afeitan la barba antes de ducharse.
-D                 F#             G              G/A
-Las monjas de un convento, el que planta algodón
+D                 F#
+Las monjas de un convento,
+      G              G/A
+el que planta algodón
 D                F#        G
 los que se ríen cuando llega el ascensor
       A                              G
@@ -91,14 +96,19 @@ con un lápiz entre mis dedos
          Em               F#
 con pensamientos que yo no freno.
 
-D                F#               G                 G/A
-Los mosquitos de las algas, el bajista de Los Ramones
+D                F#
+Los mosquitos de las algas,
+      G                 G/A
+el bajista de Los Ramones
 D                   F#           G
-la vieja de la parada, los piquetes, los romanos y los extintores,
+la vieja de la parada, los piquetes,
+los romanos y los extintores,
    A                              A/G#/G
 el flamenco, chiquete y el rock&amp;roll
-D                 F#           G                 G/A
-El sexo y las drogas, el perejil y las garrapatas
+D                 F#
+El sexo y las drogas,
+         G                 G/A
+el perejil y las garrapatas
 D                F#        G
 la pantera rosa, un pistolero y Escarlata
       A                            G
@@ -121,8 +131,10 @@ Bm       A          G
 No me va a cambiar la sensación
 Bm        A        G
 de reírme ó llorar cuando quiera
-Bm      A     G                      Em         F#
-sólo soy uno más entre todos los peatones de la tierra
+Bm      A     G
+sólo soy uno más
+                    Em         F#
+entre todos los peatones de la tierra
             D       F#          G
 (Uno más...)Solo quiero ser uno mas
             D       F#          G

@@ -17,8 +17,10 @@ Si sigo jugando palmo                            --3----0--
 B me planto                                     --2----2--
        A (Asus2-LA-LAsus2)                     --2----0--
 soy un mierda                                    --0----0--
-   Bm                                           Em7 Asus2
-si te miento no me engaño,
+   Bm
+si te miento no me
+                             Em7 Asus2
+engaño,
         Em7
 si te olvido
         A (Asus2-A -Asus2 )

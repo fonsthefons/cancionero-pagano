@@ -11,15 +11,21 @@ song_tags:
 Intro:
 D Bm D 2x
 
-D   Bm                 D       Bm            D        Bm
-Anna  you come and ask me girl    to set you free girl
-                     D         Bm            Em      A7
-You say he loves you more than me, so I will set you free
+D   Bm                 D
+Anna  you come and ask me
+     Bm            D        Bm
+girl    to set you free girl
+                     D         Bm
+You say he loves you more than me,
+          Em      A7
+so I will set you free
         D     Bm            D   Bm
 Go with him  (Anna) Go with him
 
-D  Bm                D      Bm               D        Bm
-Anna girl before you go now    I want you to know now
+D  Bm                D      Bm
+Anna girl before you go now
+              D        Bm
+I want you to know now
              D        Bm            Em        A7
 That I still love you so, but if he loves you more
          D
@@ -29,15 +35,19 @@ G
 All of my life I've been searching for a girl
    D                      D7
 To love me like I love you
-G                             Gm
-But every girl I've ever had, breaks my heart and leave me sad
+G
+But every girl I've ever had,
+Gm
+breaks my heart and leave me sad
 E7                       E        A7
 What am I  what am I  supposed to do  oh...
 
 D  Bm              D         Bm
 Anna just one more thing girl
-                   D       Bm             Em      A7
-You give back your ring to me, and I will set you free
+                   D       Bm
+You give back your ring to me,
+           Em      A7
+and I will set you free
         D
 Go with him
 
@@ -45,15 +55,19 @@ G
 All of my life I've been searching for a girl
    D                      D7
 To love me like I love you
-G                             Gm
-But every girl I've ever had, breaks my heart and leave me sad
+G
+But every girl I've ever had,
+Gm
+breaks my heart and leave me sad
 E7                     E        A7
 What am I what am I supposed to do oh...
 
 D  Bm               D         Bm
 Anna  just one more thing girl
-                   D       Bm            Em      A7
-You give back your ring to me and I will set you free
+                   D
+You give back your ring
+   Bm            Em      A7
+to me and I will set you free
         D
 Go with him
 

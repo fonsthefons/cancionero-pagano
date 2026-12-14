@@ -11,7 +11,8 @@ song_tags:
 Intro:
 G6
 
-      G6    G6/C   G6/B  Dsus2 Dsus2/A   Em     Am   D7sus2 D7sus2/A
+      G6    G6/C   G6/B  Dsus2
+Dsus2/A   Em     Am   D7sus2 D7sus2/A
 e|----0------0------0------0------0------0------0------0-------0----------------------------|
 B|----3------3------3------3------3------0------1------1-------1----------------------------|
 G|----0------0------0------2------2------0------2------2-------2----------------------------|
@@ -27,18 +28,24 @@ G6 G6/C G6/B Dsus2 Dsus2/A (x4)
 There's a few too many years on this hotel
      G6           G6/C  G6/B    Dsus2 Dsus2/A
 She used to be a beauty you can tell
-      Em                                Dsus2 Dsus2/A
-The lights down in the lobby they don't shine
-            Em                        Dsus2 Dsus2/A
-They just flicker while the elevator whines
+      Em
+The lights down in the lobby
+           Dsus2 Dsus2/A
+they don't shine
+            Em
+They just flicker
+                    Dsus2 Dsus2/A
+while the elevator whines
           G6           G6/C  G6/B  Dsus2 Dsus2/A
 And the couple in the corner of the bar
         G6                G6/C    G6/B  Dsus2
 Have traveled light and clearly traveled far
              Em                           Dsus2
 She's got nothing left to learn about his heart
-             Em                           Dsus2 Dsus2/A
-They're sitting there a thousand miles apart
+             Em
+They're sitting
+                          Dsus2 Dsus2/A
+there a thousand miles apart
 
  Am                         Dsus2
 Baby let's not ever get that way
@@ -46,8 +53,10 @@ Baby let's not ever get that way
 I'll say whatever words I need to say
        G6                 G6/C  G6/B      Dsus2
 I'll throw rocks at your window from the street
-           G6                  G6/C   G6/B   D7sus2
-And we'll call ourselves the flagship of the fleet
+           G6
+And we'll call
+                G6/C   G6/B   D7sus2
+ourselves the flagship of the fleet
 
            G6           G6/C   G6/B    Dsus2
 There's a lady shining shoes up by the door
@@ -57,14 +66,18 @@ And cowboy boots for seven dollars more
 And I remember how you loved to see them shine
       Em                            Dsus2 Dsus2/A
 So I run upstairs and get a pair of mine
-                 G6           G6/C  G6/B     Dsus2 Dsus2/A
-And there's a painting on the wall beside the bed
+                 G6
+And there's a painting
+       G6/C  G6/B     Dsus2 Dsus2/A
+on the wall beside the bed
         G6     G6/C    G6/B  Dsus2
 The watercolor sky at Hilton Head
         Em                           Dsus2
 Then I see you in that summer when we met
-          Em                           Dsus2 Dsus2/A
-And that boy you left in tears in his Corvette
+          Em
+And that boy you left in
+              Dsus2 Dsus2/A
+tears in his Corvette
 
  Am                         Dsus2
 Baby let's not ever get that way
@@ -72,8 +85,10 @@ Baby let's not ever get that way
 I'll drive you to the ocean every day
        G6             G6/C  G6/B  Dsus2 Dsus2/A
 We'll stay up in the presidential suite
-     G6                  G6/C   G6/B   D7sus2 D7sus2/A Dsus2
-And call ourselves the flagship of the fleet
+     G6                  G6/C
+And call ourselves the flagship
+G6/B   D7sus2 D7sus2/A Dsus2
+of the fleet
 
 G6 G6/C G6/B Dsus2 Dsus2/A (x2)
 G6 G6/C G6/B Dsus2 (x2)
@@ -93,8 +108,10 @@ Baby let's not live to see it fade
 I'll cancel all the plans I've ever made
        G6              G6/C    G6/B Dsus2 Dsus2/A
 I'll drive and you can ride in the back seat
-     G6                        G6/C   G6/B   D7sus2
-And we'll call ourselves the flagship of the fleet
+     G6
+And we'll call ourselves
+      G6/C   G6/B   D7sus2
+the flagship of the fleet
 
 G6 G6/C G6/B Dsus2 Dsus2/A (x2)
 G6 G6/C G6/B Dsus2 (x2)

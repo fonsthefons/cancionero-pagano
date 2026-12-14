@@ -79,9 +79,11 @@ D|-5-5-5-7s9-9----5--------7--------7s9-7----9s5-5-7---|
 A|-----------------------------------------------------|
 E|-----------------------------------------------------|
 
----------------------------{I hear intro, you can play that or verse tab}
+---------------------------{I hear intro,
+you can play that or verse tab}
 Oh, I just want to hold you
----------------------------{I hear intro, you can play that or verse tab}
+---------------------------{I hear intro,
+you can play that or verse tab}
 I just want to hold you
                      G
 Oh yeah, Am I in too deep?

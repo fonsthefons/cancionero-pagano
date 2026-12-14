@@ -19,8 +19,10 @@ G     Dsus4  Cadd9
 I can fake a smile
 G     Dsus4   Cadd9
 I can force a laugh
-G               Dsus4            Cadd9
-I can dance and play the part if that's what you ask
+G               Dsus4
+I can dance and play
+            Cadd9
+the part if that's what you ask
 G        Dsus4 Cadd9
 Give you all I am
 
@@ -50,8 +52,10 @@ G     Dsus4   Cadd9
 I can turn it on
 G    Dsus4  Cadd9
 Be a good machine
-G              Dsus4               Cadd9
-I can hold the weight of worlds if that's what you need
+G              Dsus4
+I can hold the weight
+             Cadd9
+of worlds if that's what you need
 G       Dsus4 Cadd9
 Be your every-thing
 

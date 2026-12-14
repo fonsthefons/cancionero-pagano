@@ -12,14 +12,20 @@ song_tags:
 Intro:
 G C D C
 
-           G          C                D               C
-Oh well in five years time we could be walking round a zoo
+           G          C
+Oh well in five years time
+            D               C
+we could be walking round a zoo
          G           C         D      C
 With the sun shining down over me and you
-                G           C             D         C
-And there'll be love in the bodies of the elephants too
-                G           C             D           C
-And I'll put my hands over your eyes, but you'll peep through
+                G
+And there'll be love
+       C             D         C
+in the bodies of the elephants too
+                G           C
+And I'll put my hands over your eyes,
+    D           C
+but you'll peep through
 
                 G       C
 And there'll be sun sun sun
@@ -38,8 +44,10 @@ And sun sun sun
 D          C
 So what the heck
 
-                G               C   D            C
-Cause I'll be laughing at all your silly little jokes
+                G
+Cause I'll be laughing
+         C   D            C
+at all your silly little jokes
                G               C     D        C
 And we'll be laughing about how we used to smoke
             G              C
@@ -66,14 +74,22 @@ It was fun fun fun
           C
 Oh it was fun
 
-           G               C                        D             C
-Oh well I look at you and say it's the happiest that I've ever been
-            G             C             D          C
-And I'll say I no longer feel I have to be James Dean
-                G           C        D            C
-And she'll say yah well I feel all pretty happy too
-          G            C                   D                 C
-And I'm always pretty happy when I'm just kicking back with you
+           G               C
+Oh well I look at you and say
+                      D             C
+it's the happiest that I've ever been
+            G             C
+And I'll say I no longer feel
+          D          C
+I have to be James Dean
+                G           C
+And she'll say yah well I feel
+      D            C
+all pretty happy too
+          G            C
+And I'm always pretty happy
+               D                 C
+when I'm just kicking back with you
 
                 G          C      D
 And there'll be love love love
@@ -92,14 +108,20 @@ And love love love
           C
 All over mine
 
-          G               C           D           C
-Although maybe all these moments are just in my head
+          G               C
+Although maybe all these moments
+     D           C
+are just in my head
            G            C           D          C
 I'll be thinking about them as I'm lying in bed
-            G       C               D            C
-And all that I believe might never really come true
-            G         C                  D           C
-But in my mind I'm having a pretty good time with you
+            G       C
+And all that I believe
+             D            C
+might never really come true
+            G         C
+But in my mind I'm having
+               D           C
+a pretty good time with you
 
        G         C     D
 Oh in five years time

@@ -16,23 +16,33 @@ D/B  x20032
 Come gather 'round people wherever you roam
       G            Am      C              D
 And admit that the waters around you have grown
-      G            Em             C               G
-And accept it that soon you'll be drenched to the bone
+      G            Em
+And accept it that soon
+          C               G
+you'll be drenched to the bone
         G       Am           D
 If your time to you is worth savin'
-         D            D/C                D/B          D/A
-Then you better start swimmin' or you'll sink like a stone,
+         D            D/C
+Then you better start swimmin'
+          D/B          D/A
+or you'll sink like a stone,
         G           C     D   G
 For the times, they are a-changin'
 
 G  Em  C  G
 
-     G           Em                C              G
-Come writers and critics who prophesize with your pen
-    G              Am              C           D
-And keep your eyes wide the chance won't come again
-    G               Em           C                G
-And don't speak too soon for the wheel's still in spin
+     G           Em
+Come writers and critics
+          C              G
+who prophesize with your pen
+    G              Am
+And keep your eyes wide
+           C           D
+the chance won't come again
+    G               Em
+And don't speak too soon
+        C                G
+for the wheel's still in spin
             G          Am            D
 And there's no tellin' who that it's namin'
          D       D/C      D/B      D/A
@@ -45,14 +55,18 @@ D  C   G  D
 
      G         Em          C               G
 Come senators, congressmen please heed the call
-      G            Am             C            D
-Don't stand in the doorway, don't block up the hall
+      G            Am
+Don't stand in the doorway,
+      C            D
+don't block up the hall
     G            Em           C          G
 For he that gets hurt will be he who has stalled
           G         Am            D
 There's a battle outside and it's ragin'
-         D             D/C        D/B          D/A
-It'll soon shake your windows and rattle your walls
+         D             D/C
+It'll soon shake your windows
+    D/B          D/A
+and rattle your walls
         G          C     D   G
 For the times they are a-changin'
 
@@ -62,12 +76,16 @@ G  D  C  D  G
 Come mothers and fathers throughout the land
     G          Am            C          D
 And don't criticize what you can't understand
-     G             Em              C            G
-Your sons and your daughters are beyond your command
+     G             Em
+Your sons and your daughters
+      C            G
+are beyond your command
      G           Am      D
 Your old road is rapidly agin'
-         D             D/C           D/B             D/A
-Please get out of the new one if you can't lend your hand
+         D             D/C
+Please get out of the new
+           D/B             D/A
+one if you can't lend your hand
         G          C     D   G
 For the times they are a-changin'
 

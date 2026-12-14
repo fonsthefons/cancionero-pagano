@@ -34,13 +34,16 @@ It's the heart afraid of breaking
 D              E         A
 That never learns to dance
   A
-It's the dream afraid of waking that never takes the chance
+It's the dream afraid of waking
+that never takes the chance
   A                               E
 It's the one who won't be taken
   D                  E
 Who cannot seem to give
-  A                     E                D      E   A
-And the soul afraid of dying that never learns to live
+  A                     E
+And the soul afraid of dying
+            D      E   A
+that never learns to live
 
          A                      E
 When the night has been too lonely
@@ -51,8 +54,10 @@ And you think that love is only
          D     E          A
 For the lucky and the strong
 
- A                      D                           E
-Just remember in the winter far beneath the bitter snows
+ A                      D
+Just remember in the winter
+                        E
+far beneath the bitter snows
           A
 Lies the seed
                E

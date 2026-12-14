@@ -40,9 +40,11 @@ I - I can remember (I remember)
 D               G
 Standing by the wall (By the wall)
         D            G
-And the guards shot above our heads (Over our heads)
+And the guards shot above
+our heads (Over our heads)
        D                              G
-And we kissed as though nothing would fall (Nothing could fall)
+And we kissed as though nothing would fall
+(Nothing could fall)
 
         C                D
 And the shame was on the other side

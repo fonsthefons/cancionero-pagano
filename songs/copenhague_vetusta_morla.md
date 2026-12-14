@@ -18,25 +18,32 @@ A|---------------4--2--0--2--|
 E|---0--2--4--5-----------2--|
 
 (Bm)                                    A
-     El corria, nunca le enseñaron a andar, se fue tras luces palidas.
+     El corria, nunca le enseñaron a andar,
+se fue tras luces palidas.
 Bm                                       A
      Ella huia de espejismos y horas de mas.
 
 (Bajo de entrada)
-(Bm)                                     A
-     Aeropuertos. Unos vienen, otros se van, igual que Alicia sin ciudad.
+(Bm)
+     Aeropuertos. Unos vienen,
+          A
+otros se van, igual que Alicia sin ciudad.
 Bm                                         A
    El valor para marcharse, el miedo a llegar.
 
-F#m           D                 A                 E           F#m
-    Llueve en el canal, la corriente enseña el camino hacia el mar.
+F#m           D
+    Llueve en el canal,
+        A                 E           F#m
+la corriente enseña el camino hacia el mar.
          D
 Todos duermen ya.
 
    D             A         E
 Dejarse llevar suena demasiado bien.
-   D            A       E          D            A
-Jugar al azar, nunca saber donde puedes terminar...
+   D
+Jugar al azar,
+ A       E          D            A
+nunca saber donde puedes terminar...
 E          Bm       A    E
     o empezar.
 
@@ -44,19 +51,26 @@ Bm     A
 (Bajo de entrada)
 
 (Bm)                                         A
-       Un instante mientras los turistas se van. Un tren de madrugada
-       Bm                                       A
-consiguio trazar la frontera entre siempre o jamas.
+       Un instante mientras los turistas se van.
+Un tren de madrugada
+       Bm
+consiguio trazar la frontera
+                   A
+entre siempre o jamas.
 
-F#m           D                 A                 E            F#m
-    Llueve en el canal, la corriente enseña el camino hacia el mar.
+F#m           D
+    Llueve en el canal,
+        A                 E            F#m
+la corriente enseña el camino hacia el mar.
          D
 Todos duermen ya.
 
    D             A         E
 Dejarse llevar suena demasiado bien.
-   D            A       E          D            A
-Jugar al azar, nunca saber donde puedes terminar...
+   D
+Jugar al azar,
+ A       E          D            A
+nunca saber donde puedes terminar...
 E          Bm       A    E    F#m
     o empezar...      o empezar
 
@@ -73,8 +87,10 @@ en otro tiempo y en otra ciudad.
 
    D             A         E
 Dejarse llevar suena demasiado bien.
-   D            A       E          D            A
-Jugar al azar, nunca saber donde puedes terminar...
+   D
+Jugar al azar,
+ A       E          D            A
+nunca saber donde puedes terminar...
 E          Bm       A
     o empezar.   (terminar)
 E          Bm       A

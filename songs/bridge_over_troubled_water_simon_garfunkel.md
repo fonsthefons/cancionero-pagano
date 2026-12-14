@@ -16,8 +16,10 @@ C    F     C    F
 
            C        F         C
 When you're weary,     feeling small
-F      Bb    F    C       F           C         F   C   F
-  When tears are in your eyes, I will dry them all
+F      Bb    F    C       F
+  When tears are in your eyes,
+       C         F   C   F
+I will dry them all
 C     G/B Am   G7                      C    Cmaj7
   I'm on your side, oh, when times get rough
 C7                 F     D   G

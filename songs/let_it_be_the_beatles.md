@@ -12,13 +12,17 @@ Intro:
 C G Am F C G
 F C Dm C
 
-       C              G                 Am          F
-When I find myself in times of trouble, Mother Mary comes to me
+       C              G
+When I find myself in times of trouble,
+Am          F
+Mother Mary comes to me
 C                 G              F C Dm C
 Speaking words of wisdom, let it be
 
-    C             G                Am                F
-And in my hour of darkness, she is standing right in front of me
+    C             G
+And in my hour of darkness,
+       Am                F
+she is standing right in front of me
 C                 G              F C Dm C
 Speaking words of wisdom, let it be
 
@@ -27,13 +31,17 @@ Let it be, let it be, let it be, let it be
 C                G              F C Dm C
 Whisper words of wisdom, let it be
 
-    C               G               Am            F
-And when the broken hearted people, living in the world agree
+    C               G
+And when the broken hearted people,
+Am            F
+living in the world agree
 C                G              F C Dm C
 There will be an answer, let it be
 
-    C                  G                Am                  F
-For though they may be parted, there is still a chance that they will see
+    C                  G
+For though they may be parted,
+         Am                  F
+there is still a chance that they will see
 C                G              F C Dm C
 There will be an answer, let it be
 
@@ -54,13 +62,17 @@ Let it be, let it be, let it be, let it be
 C                G              F C Dm C
 Whisper words of wisdom, let it be
 
-    C                 G                Am                 F
-And when the night is cloudy, there is still a light that shines on me
+    C                 G
+And when the night is cloudy,
+         Am                 F
+there is still a light that shines on me
 C                 G            F C Dm C
 Shine on till tomorrow, let it be
 
-  C              G               Am          F
-I wake up to the sound of music, Mother Mary comes to me
+  C              G
+I wake up to the sound of music,
+Am          F
+Mother Mary comes to me
 C                 G              F C Dm C
 Speaking words of wisdom, let it be
 
@@ -71,5 +83,7 @@ There will be an answer, let it be
 
 C      Am         G          F          C
 Let it be, let it be, let it be, let it be
-C                G              F C Dm C   F Em Dm C
-Whisper words of wisdom, let it be
+C                G
+Whisper words of wisdom,
+       F C Dm C   F Em Dm C
+let it be

@@ -12,12 +12,16 @@ Intro:
 Bm  A  G
 Bm  A  G
 
-            Bm                A                    G
-There was a time, I used to look into my father's eyes
+            Bm
+There was a time,
+            A                    G
+I used to look into my father's eyes
             Bm             A                  G
 In a happy home, I was a king I had a gold throne
-                 A              Bm                 G
-Those days are gone, now the memories are on the wall
+                 A
+Those days are gone,
+           Bm                 G
+now the memories are on the wall
             A               Bm                 G
 I hear the songs from the places where I was born
 
@@ -40,10 +44,14 @@ Yeah!          Ooh ooh ooh ooooh!
           Bm                      G
 Don't you worry, don't you worry now
 
-            Bm              A                     G
-There was a time, I met a girl of a different kind
-            Bm                   A                      G
-We ruled the world, thought I'll never lose her out of sight
+            Bm
+There was a time,
+          A                     G
+I met a girl of a different kind
+            Bm
+We ruled the world,
+             A                      G
+thought I'll never lose her out of sight
             A                Bm              G
 We were so young, I think of her now and then
                 A    Bm                   G
