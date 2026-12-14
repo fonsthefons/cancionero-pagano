@@ -11,12 +11,6 @@ song_tags:
 Intro:
   Bm        Em7    A   Asus2 A     Asus2
 
-   Bm                                           --0----0--
-Si sigo jugando palmo                            --3----0--
-      Em7                                       --0----2--
-B me planto                                     --2----2--
-       A (Asus2-LA-LAsus2)                     --2----0--
-soy un mierda                                    --0----0--
    Bm
 si te miento no me
                              Em7 Asus2
