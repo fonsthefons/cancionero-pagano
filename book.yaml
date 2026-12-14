@@ -9,4 +9,5 @@ sites: [ultimate_guitar]
 language_tags: true
 record_added: true
 strict_tags: true
+size_hints: true
 url: https://fonsthefons.github.io/cancionero-pagano/
