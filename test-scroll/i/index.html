@@ -1,0 +1,2687 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<!-- No maximum-scale / user-scalable: pinch-zoom must always work. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Cancionero Pagano</title>
+<!-- Home-screen app (hosted site only; see sw.js). Opened as a file these are simply unused. -->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Pagano">
+<meta name="theme-color" content="#397380">
+<style>
+/* ============================= */
+/* THEME                         */
+/* ============================= */
+
+body {
+    --paper: #f4f1ea;
+    --page: #fffdf8;
+    --surface: #ffffff;
+    --ink: #2b2b2b;
+    --muted: #666;
+    --accent: #397380;
+    --accent-light: #2f8ea4;
+    --done: #2e7d32;
+    --chord: #1a8f8f;
+    --button-bg: #fffaf1;
+    --button-ink: #5f63a8;
+    --button-active: #ece6d8;
+    --border: #d6d0c4;
+    --shadow: rgba(0, 0, 0, 0.15);
+
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    /* Must stay monospace: chords are aligned to letters by column. */
+    --mono: Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+    --topbar-height: 56px;
+    --gutter: 12px;
+    --song-padding: 16px;
+    --col-gap: 1.5rem;
+    --max-lyrics-size: 15px;
+    --text-scale: 1; /* set by the A− / A+ setting */
+}
+
+/* Dark palette: chosen in settings, or following the system when "Auto". */
+body[data-theme="dark"] {
+    --paper: #18181a;
+    --page: #222225;
+    --surface: #2a2a2e;
+    --ink: #e8e4dc;
+    --muted: #a3a3a3;
+    --accent: #8cc4cf;
+    --accent-light: #7fb8d0;
+    --done: #81c784;
+    --chord: #5ed6cc;
+    --button-bg: #2c2c31;
+    --button-ink: #c3c5f0;
+    --button-active: #3a3a40;
+    --border: #45454b;
+    --shadow: rgba(0, 0, 0, 0.5);
+    color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+    body[data-theme="auto"] {
+        --paper: #18181a;
+        --page: #222225;
+        --surface: #2a2a2e;
+        --ink: #e8e4dc;
+        --muted: #a3a3a3;
+        --accent: #8cc4cf;
+        --accent-light: #7fb8d0;
+    --done: #81c784;
+        --chord: #5ed6cc;
+        --button-bg: #2c2c31;
+        --button-ink: #c3c5f0;
+        --button-active: #3a3a40;
+        --border: #45454b;
+        --shadow: rgba(0, 0, 0, 0.5);
+    }
+}
+
+@media (min-width: 700px) {
+    body {
+        --gutter: 20px;
+        --song-padding: 32px 40px;
+    }
+}
+
+/* ============================= */
+/* PAGE                          */
+/* ============================= */
+
+html {
+    /* Stop iOS from enlarging text on rotation (would break the fit). */
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+body {
+    margin: 0;
+    padding: 0 var(--gutter) var(--gutter);
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif);
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* Jumping to a song or section must not hide it under the top bar. */
+[id] {
+    scroll-margin-top: calc(var(--topbar-height) + 8px);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font-family: var(--sans);
+    font-size: 0.9rem;
+    min-height: 36px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--button-bg);
+    color: var(--button-ink);
+    cursor: pointer;
+    touch-action: manipulation; /* no double-tap zoom delay; pinch still works */
+}
+
+button:active {
+    background: var(--button-active);
+}
+
+/* Hover effects only where there is a real mouse; on touch they "stick". */
+@media (hover: hover) {
+    a:hover {
+        text-decoration: underline;
+    }
+
+    button:hover {
+        background: var(--button-active);
+    }
+}
+
+/* Comfortable tap targets on touch screens. */
+@media (pointer: coarse) {
+    button {
+        min-height: 44px;
+        min-width: 44px;
+    }
+}
+
+.icon-button {
+    font-size: 1.25rem;
+    line-height: 1;
+    padding: 6px 10px;
+}
+
+/* ============================= */
+/* TOP BAR & SEARCH              */
+/* ============================= */
+
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: var(--topbar-height);
+    margin: 0 calc(-1 * var(--gutter));
+    padding: 0 var(--gutter);
+    background: var(--paper);
+    border-bottom: 1px solid var(--border);
+}
+
+.topbar-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: bold;
+    font-size: 1.15rem;
+    white-space: nowrap;
+}
+
+/* book.yaml logo: any SVG, 22px high, its own width */
+.logo-mark {
+    width: auto;
+    height: 22px;
+    flex-shrink: 0;
+}
+
+/* Narrow screens: room for search + autoscroll; only the logo stays. */
+@media (max-width: 560px) {
+    .topbar-title span {
+        display: none;
+    }
+}
+
+.autoscroll {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-shrink: 0;
+}
+
+.autoscroll button {
+    min-width: 40px;
+    padding: 6px 8px;
+    font-size: 1rem;
+}
+
+.autoscroll [aria-pressed="true"] {
+    background: var(--button-active);
+    border-color: var(--chord);
+}
+
+.autoscroll-speed {
+    min-width: 1.4em;
+    text-align: center;
+    font-family: var(--sans);
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: var(--muted);
+}
+
+.search {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    max-width: 480px;
+    margin-left: auto;
+}
+
+/* The results list spans the screen width, not just the narrowed box. */
+@media (max-width: 560px) {
+    .topbar .search {
+        position: static;
+    }
+
+    .topbar .search-results {
+        left: var(--gutter);
+        right: var(--gutter);
+        top: calc(var(--topbar-height) - 2px);
+        width: auto;
+    }
+}
+
+.search input {
+    width: 100%;
+    box-sizing: border-box;
+    height: 40px;
+    padding: 0 12px;
+    /* 16px or more: iOS zooms the page when focusing smaller inputs. */
+    font-size: 16px;
+    font-family: var(--sans);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface);
+    color: var(--ink);
+}
+
+.search-results {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    width: min(100vw - 2 * var(--gutter), 480px);
+    max-height: 70vh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: 0 8px 24px var(--shadow);
+}
+
+.search-result {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 0;
+    border-bottom: 1px solid var(--border);
+    border-radius: 0;
+    background: none;
+    color: var(--ink);
+    font: inherit;
+    text-align: left;
+}
+
+/* The lyric line a song was found by, under its title. */
+.search-snippet {
+    display: block;
+    margin-top: 3px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 0.85em;
+    font-style: italic;
+    color: var(--muted);
+}
+
+.search-empty {
+    padding: 12px 14px;
+    color: var(--muted);
+}
+
+/* ============================= */
+/* MENU DRAWER                   */
+/* ============================= */
+
+.backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    background: rgba(0, 0, 0, 0.35);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s, visibility 0.25s;
+}
+
+.drawer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    z-index: 201;
+    width: min(320px, 85vw);
+    box-sizing: border-box;
+    padding: 0 16px 24px;
+    overflow-y: auto;
+    overscroll-behavior: contain; /* scrolling the menu never scrolls the page */
+    background: var(--surface);
+    box-shadow: 2px 0 16px var(--shadow);
+    transform: translateX(-105%);
+    visibility: hidden;
+    transition: transform 0.25s ease, visibility 0.25s;
+}
+
+body.drawer-open .backdrop {
+    opacity: 1;
+    visibility: visible;
+}
+
+body.drawer-open .drawer {
+    transform: none;
+    visibility: visible;
+}
+
+body.drawer-open {
+    overflow: hidden;
+}
+
+.drawer-header {
+    position: sticky;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: var(--topbar-height);
+    background: var(--surface);
+    font-family: var(--sans);
+}
+
+/* ---- Sing Session (first in the menu) ---- */
+
+.session {
+    padding-bottom: 12px;
+    margin-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+}
+
+.session summary {
+    cursor: pointer;
+    list-style-position: inside;
+    padding: 6px 0;
+}
+
+.session summary h2 {
+    display: inline;
+    font-size: 1.2rem;
+    color: var(--accent);
+}
+
+.session-count {
+    color: var(--muted);
+    font-size: 1rem;
+}
+
+.session-empty {
+    color: var(--muted);
+    font-family: var(--sans);
+    font-size: 0.9rem;
+    margin: 6px 0 10px;
+}
+
+.session-list {
+    margin: 4px 0 10px;
+    padding: 0;
+    list-style: none;
+    counter-reset: session;
+}
+
+.session-list li {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 0;
+    counter-increment: session;
+}
+
+.session-list li::before {
+    content: counter(session) ".";
+    min-width: 1.6em;
+    color: var(--muted);
+    font-family: var(--sans);
+    font-size: 0.85rem;
+}
+
+.session-list a {
+    flex: 1;
+    min-width: 0;
+    padding: 8px 0;
+    overflow-wrap: anywhere; /* long titles wrap instead of being cut */
+}
+
+.session-list button {
+    flex-shrink: 0;
+    min-width: 40px;
+    min-height: 40px;
+    padding: 4px;
+}
+
+.session-list li {
+    position: relative;
+    background: var(--surface);
+    border-radius: 8px;
+}
+
+/* Drag handle: a drag that starts here reorders instead of scrolling the menu. */
+.session-handle {
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    cursor: grab;
+    font-size: 1.2rem;
+    line-height: 1;
+    color: var(--muted);
+}
+
+/* While sorting: neighbours glide aside; the dragged row lifts and follows. */
+.session-list.sorting li {
+    transition: transform 0.15s ease;
+}
+
+/* Positions are only correct again after the drop, so hide them meanwhile. */
+.session-list.sorting li::before {
+    visibility: hidden;
+}
+
+.session-list.sorting li.dragging {
+    transition: none;
+    z-index: 1;
+    box-shadow: 0 6px 18px var(--shadow);
+    outline: 1px solid var(--border);
+}
+
+.session-list.sorting,
+.session-list.sorting .session-handle {
+    cursor: grabbing;
+}
+
+/* Results show inline in the menu instead of floating. */
+.session-search .search-results {
+    position: static;
+    width: auto;
+    max-height: 45vh;
+    margin-top: 6px;
+    box-shadow: none;
+}
+
+.session-clear {
+    margin-top: 10px;
+}
+
+.session-clear[hidden],
+.session-empty[hidden] {
+    display: none;
+}
+
+.nav,
+.nav-subtags,
+.song-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav > li {
+    border-bottom: 1px solid var(--border);
+}
+
+.nav a {
+    display: block;
+    padding: 9px 0;
+}
+
+.nav-subtags {
+    padding-left: 1em;
+}
+
+.nav-tag {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: var(--accent);
+}
+
+.nav-subtag {
+    color: var(--accent-light);
+}
+
+.settings h2 {
+    font-size: 1.2rem;
+    margin: 24px 0 8px;
+}
+
+.setting {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+    font-family: var(--sans);
+}
+
+.setting[hidden] {
+    display: none;
+}
+
+.stepper {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.text-scale-value,
+.song-scale-value {
+    min-width: 64px;
+}
+
+/* ============================= */
+/* INDEX                         */
+/* ============================= */
+
+.index h1 {
+    margin: 20px 0 8px;
+}
+
+/* Logo and name from the songbook cover, above the contents */
+.cover {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 28px 0 8px;
+}
+
+.cover .logo {
+    width: 88px;
+    height: auto;
+}
+
+.cover-title {
+    margin: 14px 0 0;
+    font-family: var(--sans);
+    font-weight: bold;
+    font-size: 1.1rem;
+    line-height: 1.25;
+    text-align: center;
+}
+
+.tag-index,
+.subtag-index {
+    margin-bottom: 8px;
+}
+
+.index summary {
+    cursor: pointer;
+    list-style-position: inside; /* keep the ▼ marker inside the page margin */
+    padding: 4px 0;
+}
+
+.index summary > h2,
+.index summary > h3,
+.index summary > h4,
+.index summary > h5,
+.index summary > h6 {
+    display: inline;
+    margin: 0;
+}
+
+/* Liturgia de las Horas goes deeper than tags: keep its headings readable */
+.index summary > h4,
+.index summary > h5,
+.index summary > h6 {
+    font-size: 1rem;
+}
+
+.horas-session {
+    margin-left: 8px;
+    padding: 2px 8px;
+    min-height: 0;
+    font-size: 0.8rem;
+    line-height: 1.2;
+    vertical-align: middle;
+}
+
+@media (pointer: coarse) {
+    .horas-session {
+        min-height: 36px;
+        padding: 6px 10px;
+    }
+}
+
+.subtag-index {
+    padding-left: 1em;
+}
+
+.song-list {
+    padding-left: 1em;
+}
+
+.song-list a {
+    display: block;
+    padding: 5px 0;
+}
+
+/* Progress checkboxes (book.yaml progress: true, web/js/progress.js) */
+.song-list li:has(> .done-box) {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+}
+
+.song-list li:has(> .done-box) > a {
+    flex: 1;
+}
+
+.done-box {
+    flex: none;
+    width: 1.2em;
+    height: 1.2em;
+    margin: 0;
+    accent-color: var(--done);
+}
+
+.index li.done > a,
+.index details.done > summary {
+    color: var(--done);
+}
+
+.done-toggle {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    margin-top: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+@media print {
+    .done-box,
+    .done-toggle {
+        display: none !important;
+    }
+}
+
+/* ============================= */
+/* SONG                          */
+/* ============================= */
+
+.song {
+    /* Lyrics size themselves from this box's width (cqi units below). */
+    container-type: inline-size;
+    /* Big books (hundreds of songs) crashed phones: every A+ tap laid out
+       every song. Off-screen songs are now skipped until scrolled near;
+       "auto" remembers each song's real height once it has been shown. */
+    content-visibility: auto;
+    contain-intrinsic-size: auto 900px;
+    --cols: 1;
+    margin: 24px 0;
+    padding: var(--song-padding);
+    background: var(--page);
+    border-radius: 4px;
+}
+
+/* book.yaml size_hints: a skipped song's height from the build's --lines and
+   --verses, with the font size worked out as in .lyrics below. 900px is off by
+   ~450px a song on phones and Safari jumped a screen as songs rendered. No
+   "auto": a remembered height goes stale after A+ or 2 columns. --head: title,
+   buttons and padding (measured median). 100cqi: the song list's width. */
+.songs:has(> .sized) {
+    container-type: inline-size;
+}
+
+.song.sized {
+    --head: 240px;
+    --pad-x: 16px;
+    contain-intrinsic-height: calc(var(--head)
+        + min((100cqi - 2 * var(--pad-x) - (var(--cols) - 1) * var(--col-gap)) / ((var(--chars) + 1) * 0.6) / var(--cols), var(--max-lyrics-size))
+        * var(--text-scale) * var(--song-scale, 1) * (1.3 * var(--lines) + 2.2 * var(--verses)) / var(--cols));
+}
+
+@media (min-width: 700px) {
+    .song.sized {
+        --head: 130px;
+        --pad-x: 40px;
+    }
+}
+
+.song h3 {
+    margin: 0 0 6px;
+    font-size: 1.2rem;
+}
+
+.song-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    margin: 0 0 10px;
+    color: var(--muted);
+    font-style: italic;
+    font-size: 0.9rem;
+}
+
+.song-meta a {
+    color: var(--accent);
+    text-decoration: underline;
+    font-style: normal;
+}
+
+/* Tag pills (book.yaml tag_pills): each tag's colour is a .k<n> rule added by
+   the build. Dark text on a pastel works in both themes. */
+.pills {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 4px 6px;
+    margin: -4px 0 10px;
+}
+
+/* a tag with its subtags: a column, the subtags under it */
+.pills span {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+}
+
+.pills span i + i {
+    margin-left: 6px;
+}
+
+.pills i {
+    font-style: normal;
+    font-size: 0.75rem;
+    line-height: 1.5;
+    padding: 0 7px;
+    border-radius: 9px;
+    color: #333;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap; /* never run off the edge on narrow screens */
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.transpose-value {
+    min-width: 48px;
+    font-weight: bold;
+    font-family: monospace;
+}
+
+/* ============================= */
+/* LYRICS                        */
+/* ============================= */
+
+/*
+ * Chord alignment: each chord sits over an exact letter because both lines
+ * use the same monospace font, size and spacing, and spaces are kept as
+ * written (white-space: pre). Nothing here may wrap lines, add letter-spacing
+ * or mix fonts inside a line.
+ *
+ * Size: the font is chosen so the song's widest line (--chars, set by the
+ * build) fills the available width, capped at --max-lyrics-size, then
+ * multiplied by the user's book-wide text size (--text-scale) and the song's
+ * own size (--song-scale, set on .song by display.js). A monospace character is
+ * ~0.6em wide. With 2 columns each line gets half the width.
+ */
+.lyrics {
+    --fit: calc((100cqi - (var(--cols) - 1) * var(--col-gap)) / ((var(--chars) + 1) * 0.6));
+    font-family: var(--mono);
+    font-size: calc(min(var(--fit) / var(--cols), var(--max-lyrics-size)) * var(--text-scale) * var(--song-scale, 1));
+    line-height: 1.3;
+    column-count: var(--cols);
+    column-gap: var(--col-gap);
+    /* If the text is made bigger than the screen, scroll the song sideways,
+       never the whole page. */
+    overflow-x: auto;
+}
+
+/* A plain lyric under a chord line is the .line-pair's own text. */
+.chord-line,
+.lyric-line,
+.line-pair {
+    white-space: pre;
+}
+
+/* A chord line holds only chords and separators (|, (x2), -): the line is
+   styled as chords and the separators are set back to plain text. */
+.chord,
+.chord-line {
+    font-weight: bold;
+    color: var(--chord);
+}
+
+.sep {
+    font-weight: normal;
+    color: var(--ink);
+}
+
+/* A psalm line sung to the semitono's flexa (formula.js). Not text, so
+   transpose.js leaves it alone. */
+.chord-line.flexa::after {
+    content: " (FLEXA)";
+    color: #c62828;
+}
+
+/* Two psalm lines sung to one bar of a semitono de 4 (formula.js): a red bracket on the
+   left (the pair moves right with its chords, which also sets it apart). */
+.bar-shared {
+    border-left: 2px solid #c62828;
+    padding-left: 6px;
+}
+
+/* Choruses (lines between `**` lines in the song file). Bold monospace keeps
+   the same character width, so chords stay on their letters. */
+.lyric-line.bold,
+.line-pair.bold {
+    font-weight: bold;
+}
+
+.verse {
+    margin-bottom: 2.2em;
+}
+
+/* Staff and guitar tab (melody.js): both SVGs scale to the song's width with
+   the same viewBox width, so each fret stays under its note. */
+.melody {
+    /* Drawing replaces its content: never the browser's scroll anchor, else a
+       jump to a song lands off when songs above are drawn. */
+    overflow-anchor: none;
+    max-width: 32rem;
+    margin-bottom: 1.1em;
+    color: var(--ink);
+    break-inside: avoid;
+}
+
+/* Until drawn (near the screen), hold the usual staff + tab size (viewBox about
+   380 x 90 + 72), so drawing doesn't move what's on screen. */
+.melody:empty {
+    aspect-ratio: 380 / 162;
+}
+
+.melody svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.melody .abcjs-chord {
+    fill: var(--chord);
+    font-weight: bold;
+}
+
+.melody-tab line {
+    stroke: currentColor;
+    stroke-width: 0.6;
+}
+
+/* Each fret blanks the tab line behind it. */
+.melody-tab text {
+    font: bold 12px var(--sans);
+    fill: currentColor;
+    text-anchor: middle;
+    dominant-baseline: central;
+    paint-order: stroke;
+    stroke: var(--page);
+    stroke-width: 4px;
+}
+
+.melody-tab .melody-tab-label {
+    font-size: 9px;
+}
+
+/* Play / pause (melody.js), in the song's controls; a psalm shows it once it has
+   a fórmula. */
+.song:not(:has(.melody)) .melody-play {
+    display: none;
+}
+
+.melody .melody-playing {
+    fill: var(--chord);
+}
+
+/* Psalm fórmulas (formula.js): the chosen semitono above the psalm, set apart. */
+.formula-pick {
+    margin-bottom: 12px;
+}
+
+.syllables-toggle {
+    margin: 0 0 12px 6px;
+}
+
+/* On/off buttons (Chords, Columns, Sílabas): a slider before the label, from aria-pressed. */
+.switch::before {
+    content: "";
+    display: inline-block;
+    width: 30px;
+    height: 18px;
+    margin-right: 6px;
+    border-radius: 9px;
+    vertical-align: middle;
+    background: radial-gradient(circle at 9px 50%, #fff 6px, transparent 7px), var(--border);
+}
+
+.switch[aria-pressed="true"]::before {
+    background: radial-gradient(circle at 21px 50%, #fff 6px, transparent 7px), var(--chord);
+}
+
+/* Still being tuned: a small tag on the button says so. */
+.syllables-toggle::after {
+    content: "experimental";
+    margin-left: 6px;
+    padding: 0 5px;
+    border: 1px solid currentColor;
+    border-radius: 8px;
+    font-size: 0.7em;
+    font-weight: normal;
+    opacity: 0.7;
+    vertical-align: middle;
+}
+
+/* "Sílabas" on (formula.js): a line under each syllable where the melody changes note, 3px
+   short so syllables in a row stay apart; two lines = two notes on that syllable. Drawn in
+   the span's bottom padding, below the letters, without moving them. */
+.show-syllables .syl {
+    padding-bottom: 3px;
+    background: linear-gradient(currentColor, currentColor) left bottom / calc(100% - 3px) 2px no-repeat;
+}
+
+.show-syllables .syl2 {
+    padding-bottom: 7px;
+    background:
+        linear-gradient(currentColor, currentColor) left bottom / calc(100% - 3px) 2px no-repeat,
+        linear-gradient(currentColor, currentColor) left calc(100% - 4px) / calc(100% - 3px) 2px no-repeat;
+}
+
+.psalm-formula:not(:empty) {
+    margin-bottom: 1.2em;
+    padding-bottom: 0.6em;
+    border-bottom: 1px solid var(--border);
+}
+
+.formula-dialog {
+    box-sizing: border-box;
+    width: min(26rem, calc(100vw - 32px));
+    max-height: calc(100dvh - 32px);
+    padding: 16px;
+}
+
+.formula-dialog[open] {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.formula-dialog input {
+    font: inherit;
+    padding: 8px;
+}
+
+.formula-options {
+    overflow-y: auto;
+    min-height: 0;
+}
+
+.formula-options h4 {
+    margin: 0.8em 0 0.3em;
+}
+
+.formula-options button {
+    display: block;
+    width: 100%;
+    margin: 2px 0;
+    text-align: left;
+}
+
+.formula-options button[aria-pressed="true"] {
+    font-weight: bold;
+}
+
+/* Fits this psalm (green) / not recommended for it (red): formula.js formulaFit */
+.formula-options button.formula-good {
+    outline: 2px solid #2e7d32;
+    outline-offset: -2px;
+}
+
+.formula-options button.formula-bad {
+    outline: 2px solid #c62828;
+    outline-offset: -2px;
+}
+
+.formula-options [hidden] {
+    display: none;
+}
+
+/* Never split a verse or a chord+lyric pair across columns/pages */
+.verse,
+.line-pair {
+    break-inside: avoid;
+}
+
+/* ============================= */
+/* DISPLAY SETTINGS              */
+/* body[data-X] is the book-wide */
+/* value; .song[data-X] overrides */
+/* it for one song.              */
+/* ============================= */
+
+body[data-chords="hide"] .song:not([data-chords="show"]) .chord-line,
+.song[data-chords="hide"] .chord-line {
+    display: none;
+}
+
+body[data-columns="2"] .song:not([data-columns="1"]),
+.song[data-columns="2"] {
+    --cols: 2;
+}
+
+/* ============================= */
+/* PRINT DIALOG                  */
+/* ============================= */
+
+.print-dialog {
+    padding: 24px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    color: var(--ink);
+    font-family: var(--sans);
+}
+
+.print-dialog label {
+    display: block;
+    margin: 0.75rem 0;
+}
+
+.dialog-buttons {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+    margin-top: 1rem;
+}
+
+/* ============================= */
+/* TUTORIAL TOUR (tutorial.js)   */
+/* ============================= */
+
+.tour {
+    --tour-red: #e53935; /* vivid in both themes */
+    position: fixed;
+    inset: 0;
+    z-index: 300; /* above the menu */
+    font-family: var(--sans);
+}
+
+/* The box around the step's controls; its huge shadow dims everything else. */
+.tour-spot {
+    position: absolute;
+    border: 3px solid var(--tour-red);
+    border-radius: 8px;
+    box-shadow: 0 0 0 100vmax rgba(0, 0, 0, 0.6);
+    pointer-events: none;
+}
+
+.tour-chip {
+    position: absolute;
+    padding: 4px 8px;
+    border-radius: 6px;
+    background: var(--tour-red);
+    color: white;
+    font-size: 0.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.tour-chip[hidden] {
+    display: none;
+}
+
+.tour-chip::after {
+    content: "";
+    position: absolute;
+    left: var(--arrow-x);
+    margin-left: -6px;
+    border: 6px solid transparent;
+}
+
+.tour-chip[data-side="below"]::after {
+    bottom: 100%;
+    border-bottom-color: var(--tour-red);
+}
+
+.tour-chip[data-side="above"]::after {
+    top: 100%;
+    border-top-color: var(--tour-red);
+}
+
+.tour-card {
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+    box-sizing: border-box;
+    max-width: 26rem;
+    max-height: calc(100vh - 24px);
+    overflow-y: auto;
+    margin: 0 auto;
+    padding: 14px 16px;
+    border: 3px solid var(--tour-red);
+    border-radius: 10px;
+    background: var(--surface);
+    color: var(--ink);
+    box-shadow: 0 4px 16px var(--shadow);
+    font-size: 0.9rem;
+}
+
+.tour-card.top,
+.tour-card.beside {
+    top: 12px;
+    bottom: auto;
+}
+
+/* Wide screens with the menu open: right of the menu (320px wide there). */
+.tour-card.beside {
+    left: 344px;
+    right: auto;
+    width: 26rem;
+    margin: 0;
+}
+
+.tour-card h3 {
+    margin: 0;
+    color: var(--tour-red);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.tour-card h4 {
+    margin: 0.2rem 0 0.4rem;
+    font-size: 1.05rem;
+}
+
+.tour-card p,
+.tour-card ul {
+    margin: 0 0 0.4rem;
+    line-height: 1.35;
+}
+
+.tour-card ul {
+    padding-left: 1.1rem;
+}
+
+.tour-card li + li {
+    margin-top: 0.2rem;
+}
+
+.tour-card [hidden] {
+    display: none;
+}
+
+/* The menu is long; hide its song list so Session and Settings fit on one screen. */
+body.tour-on .drawer .nav {
+    display: none;
+}
+
+@media print {
+    .tour {
+        display: none;
+    }
+}
+
+/* ============================= */
+/* SESSION SLIDES (slides.js)    */
+/* ============================= */
+
+/* Only ever shown on paper. slides.js measures in its own off-screen .slide,
+   so the slide look lives out here (not in @media print) to match the print. */
+.slides {
+    display: none;
+}
+
+.slide {
+    width: 11in;
+    height: 8.5in;
+    padding: 0.4in;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    overflow: hidden;
+    background: white;
+    color: black;
+    font-family: system-ui, sans-serif;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+/* Auto margins centre the text like justify-content: center, but an overflow
+   stays measurable (it grows downwards instead of out of both ends). */
+.slide > :first-child {
+    margin-top: auto;
+}
+
+.slide > :last-child {
+    margin-bottom: auto;
+}
+
+.slide-verse + .slide-verse {
+    margin-top: 0.6em;
+}
+
+.slide-line.bold {
+    font-weight: 800;
+}
+
+/* ============================= */
+/* PRINT                         */
+/* ============================= */
+
+@media print {
+    body[data-slides] > :not(.slides) {
+        display: none !important;
+    }
+
+    .slides {
+        display: block;
+    }
+
+    .slide {
+        break-after: page;
+    }
+
+    @page {
+        size: A4;
+        margin: 15mm;
+    }
+
+    .topbar,
+    .backdrop,
+    .drawer,
+    .controls,
+    .formula-pick,
+    .syllables-toggle,
+    .horas-session,
+    .print-dialog {
+        display: none !important;
+    }
+
+    body {
+        --paper: white;
+        --page: white;
+        --ink: black;
+        --text-scale: 1;
+        --max-lyrics-size: 11pt;
+        padding: 0;
+    }
+
+    .song {
+        --song-scale: 1 !important; /* beats the inline per-song size */
+    }
+
+    /* Every song starts at the top of a new page; a long song simply
+       continues onto the following pages. */
+    .song {
+        margin: 0;
+        padding: 0;
+        break-before: page;
+        content-visibility: visible;
+    }
+
+    /* Never leave a title (or its meta line) alone at the bottom of a page. */
+    .song h3,
+    .song-meta {
+        break-after: avoid;
+    }
+
+    /* The print dialog choices win over on-screen settings */
+    body[data-print-columns="1"] .song {
+        --cols: 1 !important;
+    }
+
+    body[data-print-columns="2"] .song {
+        --cols: 2 !important;
+    }
+
+    /* Index always fully unfolded on paper (print.js also opens the sections;
+       this covers browsers that support ::details-content). No ▼ markers. */
+    .index details::details-content {
+        content-visibility: visible;
+        display: block;
+    }
+
+    .index summary {
+        list-style: none;
+    }
+
+    .index summary::-webkit-details-marker {
+        display: none;
+    }
+
+    body[data-print-session] .index,
+    body[data-print-session] .song:not(.print-pick) {
+        display: none !important;
+    }
+
+    body[data-print-chords="hide"] .chord-line {
+        display: none !important;
+    }
+
+    body[data-print-chords="show"] .chord-line {
+        display: block !important;
+    }
+}
+.k0{background:hsl(0 70% 70%)}
+.k1{background:hsl(30 70% 70%)}
+</style>
+</head>
+<body data-chords="show" data-columns="1" data-theme="auto" data-notation="letters">
+
+<!-- Top bar: always visible -->
+<header class="topbar">
+  <button class="icon-button" data-action="open-drawer" aria-label="Menu" aria-controls="drawer">☰</button>
+  <a class="topbar-title" href="#index" aria-label="Cancionero Pagano: contenido">
+    <span>Cancionero Pagano</span>
+  </a>
+  <div class="search">
+    <input type="search" placeholder="Search songs..." aria-label="Search songs" autocomplete="off">
+    <div class="search-results" hidden></div>
+  </div>
+  <div class="autoscroll" role="group" aria-label="Autoscroll">
+    <button data-action="toggle-autoscroll" aria-pressed="false" aria-label="Start autoscroll">▶</button>
+    <button data-action="autoscroll-slower" aria-label="Slower">−</button>
+    <span class="autoscroll-speed" aria-label="Autoscroll speed">3</span>
+    <button data-action="autoscroll-faster" aria-label="Faster">+</button>
+  </div>
+</header>
+
+<!-- Menu drawer: table of contents + settings -->
+<div class="backdrop" data-action="close-drawer"></div>
+<aside id="drawer" class="drawer" aria-label="Menu">
+  <div class="drawer-header">
+    <strong>Menu</strong>
+    <button class="icon-button" data-action="close-drawer" aria-label="Close menu">✕</button>
+  </div>
+
+  <!-- Sing Session: a saved, ordered list of songs to play -->
+  <details class="session" id="session" open>
+    <summary><h2>Sing Session <span class="session-count"></span></h2></summary>
+    <p class="session-empty">Add songs to the session: search below, or tap “+ Session” on any song.</p>
+    <ol class="session-list"></ol>
+    <div class="search session-search" data-search="session-add">
+      <input type="search" placeholder="Add a song..." aria-label="Add a song to the session" autocomplete="off">
+      <div class="search-results" hidden></div>
+    </div>
+    <button class="session-clear" data-action="session-share">Share session</button>
+    <button class="session-clear" data-action="print-session">Print session</button>
+    <button class="session-clear" data-action="session-slides">Create session PPT</button>
+    <button class="session-clear" data-action="session-clear">Clear session</button>
+  </details>
+
+  <ul class="nav">
+<li><a class="nav-tag" href="#index">Contenido</a></li>
+<li><a class="nav-tag" href="#all-songs">All Songs</a></li>
+<li><a class="nav-tag" href="#tag-english">English</a></li>
+<li><a class="nav-tag" href="#tag-spanish">Español</a></li>
+</ul>
+
+  <section class="settings" id="settings">
+    <h2>Settings</h2>
+    <div class="setting">
+      <span>Text size</span>
+      <div class="stepper">
+        <button data-action="text-smaller" aria-label="Smaller text">A−</button>
+        <button class="text-scale-value" data-action="text-reset" aria-label="Reset text size">100%</button>
+        <button data-action="text-bigger" aria-label="Bigger text">A+</button>
+      </div>
+    </div>
+    <div class="setting">
+      <span>Chords</span>
+      <button data-action="toggle-all-chords">Hide all chords</button>
+    </div>
+
+    <div class="setting">
+      <span>Columns</span>
+      <button data-action="toggle-all-columns">2 columns</button>
+    </div>
+    <div class="setting">
+      <span>Song changes (transpose, chords, columns)</span>
+      <button data-action="reset-songs">Reset all</button>
+    </div>
+    <div class="setting">
+      <span>Theme</span>
+      <button data-action="cycle-theme">Auto</button>
+    </div>
+    <div class="setting" data-requires="wake-lock" hidden>
+      <span>Keep screen on</span>
+      <button data-action="toggle-wake-lock" aria-pressed="false">Off</button>
+    </div>
+    <div class="setting">
+      <span>Print / PDF</span>
+      <button data-action="open-print">Print</button>
+    </div>
+    <div class="setting">
+      <span>Tutorial</span>
+      <button data-action="start-tutorial">Ver tutorial</button>
+    </div>
+  </section>
+</aside>
+
+<!-- Index of songs by tag; every section can be folded -->
+<section id="index" class="index">
+  <h1>Contenido</h1>
+  <details class="tag-index" id="tag-english" open><summary><h2>English</h2></summary>
+<ul class="song-list">
+<li><a href="#song-5_years_time_noah_and_the_whale">1. 5 Years Time - Noah and the Whale</a></li>
+<li><a href="#song-7_years_lukas_graham">2. 7 Years - Lukas Graham</a></li>
+<li><a href="#song-21_guns_green_day">4. 21 Guns - Green Day</a></li>
+<li><a href="#song-25_minutes_michael_learns_to_rock">5. 25 Minutes - Michael Learns to Rock</a></li>
+<li><a href="#song-1973_james_blunt">6. 1973 - James Blunt</a></li>
+<li><a href="#song-a_hard_days_night_the_beatles">7. A Hard Day&#x27;s Night - The Beatles</a></li>
+<li><a href="#song-a_million_dreams_the_greatest_showman">9. A Million Dreams - The Greatest Showman</a></li>
+<li><a href="#song-accidentally_in_love_counting_crows">10. Accidentally In Love - Counting Crows</a></li>
+<li><a href="#song-across_the_universe_the_beatles">11. Across The Universe - The Beatles</a></li>
+<li><a href="#song-all_out_of_love_air_supply">13. All Out Of Love - Air Supply</a></li>
+<li><a href="#song-all_star_smash_mouth">14. All Star - Smash Mouth</a></li>
+<li><a href="#song-all_the_little_lights_passenger">15. All The Little Lights - Passenger</a></li>
+<li><a href="#song-always_on_my_mind_elvis_presley">17. Always On My Mind - Elvis Presley</a></li>
+<li><a href="#song-american_idiot_green_day">18. American Idiot - Green Day</a></li>
+<li><a href="#song-american_pie_don_mclean">19. American Pie - Don McLean</a></li>
+<li><a href="#song-amsterdam_coldplay">20. Amsterdam - Coldplay</a></li>
+<li><a href="#song-an_olive_grove_facing_the_sea_snow_patrol">21. An Olive Grove Facing The Sea - Snow Patrol</a></li>
+<li><a href="#song-and_i_love_you_so_don_mclean">22. And I Love You So - Don McLean</a></li>
+<li><a href="#song-and_so_it_goes_billy_joel">23. And So It Goes - Billy Joel</a></li>
+<li><a href="#song-angelyne_the_jayhawks">24. Angelyne - The Jayhawks</a></li>
+<li><a href="#song-angie_the_rolling_stones">25. Angie - The Rolling Stones</a></li>
+<li><a href="#song-anna_go_to_him_the_beatles">26. Anna (Go To Him) - The Beatles</a></li>
+<li><a href="#song-at_seventeen_janis_ian">28. At Seventeen - Janis Ian</a></li>
+<li><a href="#song-audition_the_fools_who_dream_la_la_land">29. Audition (The Fools Who Dream) - La La Land</a></li>
+<li><a href="#song-back_to_december_taylor_swift">30. Back To December - Taylor Swift</a></li>
+<li><a href="#song-bad_day_daniel_powter">31. Bad Day - Daniel Powter</a></li>
+<li><a href="#song-bad_moon_rising_creedence_clearwater_revival">32. Bad Moon Rising - Creedence Clearwater Revival</a></li>
+<li><a href="#song-be_mine_r_e_m">33. Be Mine - R.E.M.</a></li>
+<li><a href="#song-be_who_you_are_the_kooks">34. Be Who You Are - The Kooks</a></li>
+<li><a href="#song-beelzeboss_tenacious_d">35. Beelzeboss - Tenacious D</a></li>
+<li><a href="#song-bells_of_freedom_bon_jovi">36. Bells Of Freedom - Bon Jovi</a></li>
+<li><a href="#song-between_the_bars_elliott_smith">37. Between The Bars - Elliott Smith</a></li>
+<li><a href="#song-blowin_in_the_wind_bob_dylan">38. Blowin&#x27; In The Wind - Bob Dylan</a></li>
+<li><a href="#song-blue_island_bee_gees">39. Blue Island - Bee Gees</a></li>
+<li><a href="#song-bob_dylans_dream_bob_dylan">40. Bob Dylan&#x27;s Dream - Bob Dylan</a></li>
+<li><a href="#song-bohemian_rhapsody_queen">41. Bohemian Rhapsody - Queen</a></li>
+<li><a href="#song-bonfire_heart_james_blunt">42. Bonfire Heart - James Blunt</a></li>
+<li><a href="#song-breakfast_at_tiffanys_deep_blue_something">43. Breakfast At Tiffany&#x27;s - Deep Blue Something</a></li>
+<li><a href="#song-bridge_over_troubled_water_simon_garfunkel">44. Bridge Over Troubled Water - Simon &amp; Garfunkel</a></li>
+<li><a href="#song-broken_strings_james_morrison">45. Broken Strings - James Morrison</a></li>
+<li><a href="#song-brothers_in_arms_dire_straits">46. Brothers In Arms - Dire Straits</a></li>
+<li><a href="#song-californication_red_hot_chili_peppers">47. Californication - Red Hot Chili Peppers</a></li>
+<li><a href="#song-cant_help_falling_in_love_elvis_presley">51. Can&#x27;t Help Falling In Love - Elvis Presley</a></li>
+<li><a href="#song-carry_you_home_james_blunt">52. Carry You Home - James Blunt</a></li>
+<li><a href="#song-cecilia_simon_garfunkel">53. Cecilia - Simon &amp; Garfunkel</a></li>
+<li><a href="#song-champagne_supernova_oasis">54. Champagne Supernova - Oasis</a></li>
+<li><a href="#song-chasing_cars_snow_patrol">55. Chasing Cars - Snow Patrol</a></li>
+<li><a href="#song-cinderella_steven_curtis_chapman">57. Cinderella - Steven Curtis Chapman</a></li>
+<li><a href="#song-crazy_gnarls_barkley">64. Crazy - Gnarls Barkley</a></li>
+<li><a href="#song-creep_radiohead">65. Creep - Radiohead</a></li>
+<li><a href="#song-dani_california_red_hot_chili_peppers">69. Dani California - Red Hot Chili Peppers</a></li>
+<li><a href="#song-desperate_guy_the_fratellis">72. Desperate Guy - The Fratellis</a></li>
+<li><a href="#song-diamonds_and_rust_joan_baez">74. Diamonds And Rust - Joan Baez</a></li>
+<li><a href="#song-do_you_want_to_know_a_secret_the_beatles">75. Do You Want To Know A Secret - The Beatles</a></li>
+<li><a href="#song-donna_donna_joan_baez">76. Donna Donna - Joan Baez</a></li>
+<li><a href="#song-dont_cry_guns_n_roses">77. Don&#x27;t Cry - Guns N&#x27; Roses</a></li>
+<li><a href="#song-dont_let_me_down_the_hollies">78. Don&#x27;t Let Me Down - The Hollies</a></li>
+<li><a href="#song-dont_think_twice_its_all_right_bob_dylan">79. Don&#x27;t Think Twice It&#x27;s All Right - Bob Dylan</a></li>
+<li><a href="#song-dont_you_worry_child_swedish_house_mafia">80. Don&#x27;t You Worry Child - Swedish House Mafia</a></li>
+<li><a href="#song-down_jason_walker">81. Down - Jason Walker</a></li>
+<li><a href="#song-downtown_train_rod_stewart">82. Downtown Train - Rod Stewart</a></li>
+<li><a href="#song-dream_catch_me_newton_faulkner">83. Dream Catch Me - Newton Faulkner</a></li>
+<li><a href="#song-dreaming_alone_against_the_current">84. Dreaming Alone - Against The Current</a></li>
+<li><a href="#song-dreams_fleetwood_mac">85. Dreams - Fleetwood Mac</a></li>
+<li><a href="#song-dust_in_the_wind_kansas">87. Dust In The Wind - Kansas</a></li>
+<li><a href="#song-empty_chairs_at_empty_tables_les_miserables">95. Empty Chairs At Empty Tables - Les Misérables</a></li>
+<li><a href="#song-everybody_hurts_r_e_m">97. Everybody Hurts - R.E.M.</a></li>
+<li><a href="#song-fallen_leaves_billy_talent">98. Fallen Leaves - Billy Talent</a></li>
+<li><a href="#song-father_and_son_cat_stevens">99. Father And Son - Cat Stevens</a></li>
+<li><a href="#song-feel_robbie_williams">100. Feel - Robbie Williams</a></li>
+<li><a href="#song-first_day_of_my_life_bright_eyes">102. First Day Of My Life - Bright Eyes</a></li>
+<li><a href="#song-fix_you_coldplay">103. Fix You - Coldplay</a></li>
+<li><a href="#song-flagship_jason_isbell">105. Flagship - Jason Isbell</a></li>
+<li><a href="#song-for_emily_whenever_i_may_find_her_simon_garfunkel">106. For Emily Whenever I May Find Her - Simon &amp; Garfunkel</a></li>
+<li><a href="#song-for_reasons_unknown_the_killers">107. For Reasons Unknown - The Killers</a></li>
+<li><a href="#song-free_to_decide_the_cranberries">108. Free To Decide - The Cranberries</a></li>
+<li><a href="#song-get_off_the_dandy_warhols">110. Get Off - The Dandy Warhols</a></li>
+<li><a href="#song-girl_from_the_north_country_bob_dylan">111. Girl From The North Country - Bob Dylan</a></li>
+<li><a href="#song-give_a_little_love_noah_and_the_whale">112. Give A Little Love - Noah and the Whale</a></li>
+<li><a href="#song-golden_leaves_passenger">113. Golden Leaves - Passenger</a></li>
+<li><a href="#song-goodbye_my_lover_james_blunt">114. Goodbye My Lover - James Blunt</a></li>
+<li><a href="#song-goodbye_yellow_brick_road_elton_john">115. Goodbye Yellow Brick Road - Elton John</a></li>
+<li><a href="#song-grace_kelly_mika">116. Grace Kelly - Mika</a></li>
+<li><a href="#song-guaranteed_eddie_vedder">118. Guaranteed - Eddie Vedder</a></li>
+<li><a href="#song-hallelujah_jeff_buckley">119. Hallelujah - Jeff Buckley</a></li>
+<li><a href="#song-hallelujah_leonard_cohen">120. Hallelujah - Leonard Cohen</a></li>
+<li><a href="#song-hallelujah_rufus_wainwright">121. Hallelujah - Rufus Wainwright</a></li>
+<li><a href="#song-have_you_ever_seen_the_rain_creedence_clearwater_revival">123. Have You Ever Seen The Rain - Creedence Clearwater Revival</a></li>
+<li><a href="#song-heart_of_gold_neil_young">124. Heart Of Gold - Neil Young</a></li>
+<li><a href="#song-heartbeat_scouting_for_girls">125. Heartbeat - Scouting for Girls</a></li>
+<li><a href="#song-heaven_gotthard">126. Heaven - Gotthard</a></li>
+<li><a href="#song-hello_lionel_richie">127. Hello - Lionel Richie</a></li>
+<li><a href="#song-hello_alone_charlie_winston">128. Hello Alone - Charlie Winston</a></li>
+<li><a href="#song-here_comes_the_sun_the_beatles">130. Here Comes The Sun - The Beatles</a></li>
+<li><a href="#song-here_i_am_lord_dan_schutte">131. Here I Am Lord - Dan Schutte</a></li>
+<li><a href="#song-hero_enrique_iglesias">132. Hero - Enrique Iglesias</a></li>
+<li><a href="#song-heroes_david_bowie">133. Heroes - David Bowie</a></li>
+<li><a href="#song-hey_jude_the_beatles">134. Hey Jude - The Beatles</a></li>
+<li><a href="#song-hey_soul_sister_train">135. Hey Soul Sister - Train</a></li>
+<li><a href="#song-hey_there_delilah_plain_white_ts">136. Hey There Delilah - Plain White T&#x27;s</a></li>
+<li><a href="#song-highway_to_hell_ac_dc">137. Highway To Hell - AC/DC</a></li>
+<li><a href="#song-holiday_bee_gees">139. Holiday - Bee Gees</a></li>
+<li><a href="#song-honesty_billy_joel">140. Honesty - Billy Joel</a></li>
+<li><a href="#song-hopeless_wanderer_mumford_sons">141. Hopeless Wanderer - Mumford &amp; Sons</a></li>
+<li><a href="#song-house_of_the_rising_sun_the_animals">142. House Of The Rising Sun - The Animals</a></li>
+<li><a href="#song-how_can_i_tell_you_cat_stevens">143. How Can I Tell You - Cat Stevens</a></li>
+<li><a href="#song-how_to_forget_jason_isbell">144. How To Forget - Jason Isbell</a></li>
+<li><a href="#song-how_to_save_a_life_the_fray">145. How To Save A Life - The Fray</a></li>
+<li><a href="#song-human_christina_perri">147. Human - Christina Perri</a></li>
+<li><a href="#song-human_the_killers">148. Human - The Killers</a></li>
+<li><a href="#song-hurricane_bob_dylan">149. Hurricane - Bob Dylan</a></li>
+<li><a href="#song-hurt_johnny_cash">150. Hurt - Johnny Cash</a></li>
+<li><a href="#song-i_believe_in_you_michael_buble">151. I Believe In You - Michael Bublé</a></li>
+<li><a href="#song-i_cant_get_no_satisfaction_the_rolling_stones">152. (I Can&#x27;t Get No) Satisfaction - The Rolling Stones</a></li>
+<li><a href="#song-i_dont_like_mondays_the_boomtown_rats">153. I Don&#x27;t Like Mondays - The Boomtown Rats</a></li>
+<li><a href="#song-i_guess_thats_why_they_call_it_the_blues_elton_john">154. I Guess That&#x27;s Why They Call It The Blues - Elton John</a></li>
+<li><a href="#song-i_hate_passenger">155. I Hate - Passenger</a></li>
+<li><a href="#song-i_hope_that_i_dont_fall_in_love_with_you_tom_waits">156. I Hope That I Don&#x27;t Fall In Love With You - Tom Waits</a></li>
+<li><a href="#song-i_me_mine_the_beatles">157. I Me Mine - The Beatles</a></li>
+<li><a href="#song-i_need_you_to_turn_to_elton_john">158. I Need You To Turn To - Elton John</a></li>
+<li><a href="#song-i_started_a_joke_bee_gees">159. I Started A Joke - Bee Gees</a></li>
+<li><a href="#song-i_told_you_so_ocean_colour_scene">160. I Told You So - Ocean Colour Scene</a></li>
+<li><a href="#song-i_want_you_bob_dylan">161. I Want You - Bob Dylan</a></li>
+<li><a href="#song-i_will_follow_you_into_the_dark_death_cab_for_cutie">162. I Will Follow You Into The Dark - Death Cab for Cutie</a></li>
+<li><a href="#song-if_i_fell_the_beatles">163. If I Fell - The Beatles</a></li>
+<li><a href="#song-if_time_is_all_i_have_james_blunt">164. If Time Is All I Have - James Blunt</a></li>
+<li><a href="#song-ill_be_there_for_you_the_rembrandts">165. I&#x27;ll Be There For You - The Rembrandts</a></li>
+<li><a href="#song-im_yours_jason_mraz">166. I&#x27;m Yours - Jason Mraz</a></li>
+<li><a href="#song-im_yours_the_script">167. I&#x27;m Yours - The Script</a></li>
+<li><a href="#song-imagine_john_lennon">168. Imagine - John Lennon</a></li>
+<li><a href="#song-impossible_james_arthur">169. Impossible - James Arthur</a></li>
+<li><a href="#song-in_my_life_the_beatles">170. In My Life - The Beatles</a></li>
+<li><a href="#song-in_the_bleak_midwinter_traditional">171. In The Bleak Midwinter - Traditional</a></li>
+<li><a href="#song-in_the_end_passenger">172. In The End - Passenger</a></li>
+<li><a href="#song-iris_goo_goo_dolls">173. Iris - Goo Goo Dolls</a></li>
+<li><a href="#song-is_your_love_in_vain_bob_dylan">174. Is Your Love In Vain? - Bob Dylan</a></li>
+<li><a href="#song-islands_in_the_stream_bee_gees">175. Islands In The Stream - Bee Gees</a></li>
+<li><a href="#song-islands_in_the_stream_kenny_rogers">176. Islands In The Stream - Kenny Rogers</a></li>
+<li><a href="#song-it_aint_me_babe_bob_dylan">177. It Ain&#x27;t Me Babe - Bob Dylan</a></li>
+<li><a href="#song-its_a_beautiful_day_michael_buble">178. It&#x27;s A Beautiful Day - Michael Bublé</a></li>
+<li><a href="#song-ive_just_seen_a_face_the_beatles">179. I&#x27;ve Just Seen A Face - The Beatles</a></li>
+<li><a href="#song-jenny_dont_be_hasty_paolo_nutini">181. Jenny Don&#x27;t Be Hasty - Paolo Nutini</a></li>
+<li><a href="#song-kiss_me_sixpence_none_the_richer">182. Kiss Me - Sixpence None The Richer</a></li>
+<li><a href="#song-knockin_on_heavens_door_bob_dylan">183. Knockin&#x27; On Heaven&#x27;s Door - Bob Dylan</a></li>
+<li><a href="#song-layla_eric_clapton">192. Layla - Eric Clapton</a></li>
+<li><a href="#song-lemon_tree_fools_garden">193. Lemon Tree - Fool&#x27;s Garden</a></li>
+<li><a href="#song-let_it_be_the_beatles">194. Let It Be - The Beatles</a></li>
+<li><a href="#song-lifes_for_the_living_passenger">195. Life&#x27;s For The Living - Passenger</a></li>
+<li><a href="#song-like_a_rolling_stone_bob_dylan">196. Like A Rolling Stone - Bob Dylan</a></li>
+<li><a href="#song-little_drummer_boy_traditional">197. Little Drummer Boy - Traditional</a></li>
+<li><a href="#song-lord_i_need_you_matt_maher">200. Lord I Need You - Matt Maher</a></li>
+<li><a href="#song-love_is_easy_mcfly">204. Love Is Easy - McFly</a></li>
+<li><a href="#song-lucky_jason_mraz">206. Lucky - Jason Mraz</a></li>
+<li><a href="#song-mad_world_gary_jules">208. Mad World - Gary Jules</a></li>
+<li><a href="#song-mandy_barry_manilow">209. Mandy - Barry Manilow</a></li>
+<li><a href="#song-mardy_bum_arctic_monkeys">211. Mardy Bum - Arctic Monkeys</a></li>
+<li><a href="#song-mess_is_mine_vance_joy">215. Mess Is Mine - Vance Joy</a></li>
+<li><a href="#song-michelle_the_beatles">218. Michelle - The Beatles</a></li>
+<li><a href="#song-mine_taylor_swift">219. Mine - Taylor Swift</a></li>
+<li><a href="#song-miss_misery_elliott_smith">221. Miss Misery - Elliott Smith</a></li>
+<li><a href="#song-moon_river_audrey_hepburn">223. Moon River - Audrey Hepburn</a></li>
+<li><a href="#song-more_than_words_extreme">224. More Than Words - Extreme</a></li>
+<li><a href="#song-morning_dew_grateful_dead">225. Morning Dew - Grateful Dead</a></li>
+<li><a href="#song-mr_brightside_the_killers">226. Mr. Brightside - The Killers</a></li>
+<li><a href="#song-mr_tambourine_man_bob_dylan">227. Mr. Tambourine Man - Bob Dylan</a></li>
+<li><a href="#song-nans_song_robbie_williams">231. Nan&#x27;s Song - Robbie Williams</a></li>
+<li><a href="#song-never_going_back_again_fleetwood_mac">232. Never Going Back Again - Fleetwood Mac</a></li>
+<li><a href="#song-nights_on_broadway_bee_gees">233. Nights On Broadway - Bee Gees</a></li>
+<li><a href="#song-no_woman_no_cry_bob_marley">235. No Woman No Cry - Bob Marley</a></li>
+<li><a href="#song-nothing_else_matters_metallica">238. Nothing Else Matters - Metallica</a></li>
+<li><a href="#song-november_rain_guns_n_roses">239. November Rain - Guns N&#x27; Roses</a></li>
+<li><a href="#song-o_come_all_ye_faithful_george_strait">241. O Come All Ye Faithful - George Strait</a></li>
+<li><a href="#song-oceans_where_feet_may_fail_hillsong_united">242. Oceans (Where Feet May Fail) - Hillsong United</a></li>
+<li><a href="#song-one_blood_terence_jay">244. One Blood - Terence Jay</a></li>
+<li><a href="#song-one_headlight_the_wallflowers">245. One Headlight - The Wallflowers</a></li>
+<li><a href="#song-one_more_cup_of_coffee_bob_dylan">246. One More Cup Of Coffee - Bob Dylan</a></li>
+<li><a href="#song-over_the_rainbow_israel_kamakawiwo_ole">247. Over The Rainbow - Israel Kamakawiwoʻole</a></li>
+<li><a href="#song-patience_guns_n_roses">251. Patience - Guns N&#x27; Roses</a></li>
+<li><a href="#song-patience_take_that">252. Patience - Take That</a></li>
+<li><a href="#song-penny_lane_the_beatles">253. Penny Lane - The Beatles</a></li>
+<li><a href="#song-perhaps_love_john_denver">254. Perhaps Love - John Denver</a></li>
+<li><a href="#song-piano_man_billy_joel">255. Piano Man - Billy Joel</a></li>
+<li><a href="#song-pieces_sum_41">256. Pieces - Sum 41</a></li>
+<li><a href="#song-pipes_of_peace_paul_mccartney">258. Pipes Of Peace - Paul McCartney</a></li>
+<li><a href="#song-pompeii_bastille">260. Pompeii - Bastille</a></li>
+<li><a href="#song-possibility_days_counting_crows">262. Possibility Days - Counting Crows</a></li>
+<li><a href="#song-postcards_james_blunt">263. Postcards - James Blunt</a></li>
+<li><a href="#song-red_flag_billy_talent">264. Red Flag - Billy Talent</a></li>
+<li><a href="#song-relax_take_it_easy_mika">265. Relax, Take It Easy - Mika</a></li>
+<li><a href="#song-rivers_and_roads_the_head_and_the_heart">267. Rivers And Roads - The Head and the Heart</a></li>
+<li><a href="#song-romeo_and_juliet_dire_straits">268. Romeo And Juliet - Dire Straits</a></li>
+<li><a href="#song-rose_westlife">270. Rose - Westlife</a></li>
+<li><a href="#song-sacrifice_elton_john">271. Sacrifice - Elton John</a></li>
+<li><a href="#song-same_mistake_james_blunt">274. Same Mistake - James Blunt</a></li>
+<li><a href="#song-say_yes_elliott_smith">277. Say Yes - Elliott Smith</a></li>
+<li><a href="#song-scare_away_the_dark_passenger">278. Scare Away The Dark - Passenger</a></li>
+<li><a href="#song-seaside_the_kooks">280. Seaside - The Kooks</a></li>
+<li><a href="#song-sex_sheets_max_milner">282. Sex Sheets - Max Milner</a></li>
+<li><a href="#song-she_moves_in_her_own_way_the_kooks">283. She Moves In Her Own Way - The Kooks</a></li>
+<li><a href="#song-shes_always_a_woman_billy_joel">284. She&#x27;s Always A Woman - Billy Joel</a></li>
+<li><a href="#song-silent_night_traditional">288. Silent Night - Traditional</a></li>
+<li><a href="#song-simple_twist_of_fate_bob_dylan">289. Simple Twist Of Fate - Bob Dylan</a></li>
+<li><a href="#song-skinny_love_bon_iver">290. Skinny Love - Bon Iver</a></li>
+<li><a href="#song-sleep_on_the_floor_the_lumineers">291. Sleep On The Floor - The Lumineers</a></li>
+<li><a href="#song-smells_like_teen_spirit_nirvana">292. Smells Like Teen Spirit - Nirvana</a></li>
+<li><a href="#song-somebody_that_i_used_to_know_gotye">294. Somebody That I Used To Know - Gotye</a></li>
+<li><a href="#song-somewhere_only_we_know_lily_allen">295. Somewhere Only We Know - Lily Allen</a></li>
+<li><a href="#song-space_oddity_david_bowie">297. Space Oddity - David Bowie</a></li>
+<li><a href="#song-spirit_bird_xavier_rudd">298. Spirit Bird - Xavier Rudd</a></li>
+<li><a href="#song-stand_by_me_ben_e_king">299. Stand By Me - Ben E. King</a></li>
+<li><a href="#song-star_mile_joshua_radin">300. Star Mile - Joshua Radin</a></li>
+<li><a href="#song-stars_les_miserables">301. Stars - Les Misérables</a></li>
+<li><a href="#song-stolen_dance_milky_chance">302. Stolen Dance - Milky Chance</a></li>
+<li><a href="#song-summer_nights_grease">303. Summer Nights - Grease</a></li>
+<li><a href="#song-sun_on_sunday_james_blunt">304. Sun On Sunday - James Blunt</a></li>
+<li><a href="#song-surfin_usa_the_beach_boys">305. Surfin&#x27; USA - The Beach Boys</a></li>
+<li><a href="#song-sweet_caroline_neil_diamond">306. Sweet Caroline - Neil Diamond</a></li>
+<li><a href="#song-sweet_child_o_mine_guns_n_roses">307. Sweet Child O&#x27; Mine - Guns N&#x27; Roses</a></li>
+<li><a href="#song-sweetheart_bee_gees">308. Sweetheart - Bee Gees</a></li>
+<li><a href="#song-table_for_one_passenger">310. Table For One - Passenger</a></li>
+<li><a href="#song-take_me_home_country_roads_john_denver">311. Take Me Home, Country Roads - John Denver</a></li>
+<li><a href="#song-take_me_to_church_hozier">312. Take Me To Church - Hozier</a></li>
+<li><a href="#song-tea_and_sympathy_janis_ian">315. Tea And Sympathy - Janis Ian</a></li>
+<li><a href="#song-teardrops_on_my_guitar_taylor_swift">316. Teardrops On My Guitar - Taylor Swift</a></li>
+<li><a href="#song-tears_and_rain_james_blunt">317. Tears And Rain - James Blunt</a></li>
+<li><a href="#song-tears_in_heaven_eric_clapton">318. Tears In Heaven - Eric Clapton</a></li>
+<li><a href="#song-thatll_be_the_day_buddy_holly">319. That&#x27;ll Be The Day - Buddy Holly</a></li>
+<li><a href="#song-the_boxer_simon_garfunkel">320. The Boxer - Simon &amp; Garfunkel</a></li>
+<li><a href="#song-the_funeral_band_of_horses">321. The Funeral - Band of Horses</a></li>
+<li><a href="#song-the_last_resort_eagles">322. The Last Resort - Eagles</a></li>
+<li><a href="#song-the_long_and_winding_road_the_beatles">323. The Long And Winding Road - The Beatles</a></li>
+<li><a href="#song-the_man_who_sold_the_world_nirvana">324. The Man Who Sold The World - Nirvana</a></li>
+<li><a href="#song-the_passenger_iggy_pop">325. The Passenger - Iggy Pop</a></li>
+<li><a href="#song-the_perfect_fan_backstreet_boys">326. The Perfect Fan - Backstreet Boys</a></li>
+<li><a href="#song-the_river_bruce_springsteen">327. The River - Bruce Springsteen</a></li>
+<li><a href="#song-the_sound_of_silence_simon_garfunkel">328. The Sound Of Silence - Simon &amp; Garfunkel</a></li>
+<li><a href="#song-the_times_they_are_a_changin_bob_dylan">329. The Times They Are A-Changin&#x27; - Bob Dylan</a></li>
+<li><a href="#song-the_weight_the_band">330. The Weight - The Band</a></li>
+<li><a href="#song-these_are_the_words_james_blunt">331. These Are The Words - James Blunt</a></li>
+<li><a href="#song-these_streets_paolo_nutini">332. These Streets - Paolo Nutini</a></li>
+<li><a href="#song-they_remind_me_too_much_of_you_elvis_presley">333. They Remind Me Too Much Of You - Elvis Presley</a></li>
+<li><a href="#song-things_dont_always_turn_out_that_way_the_calling">334. Things Don&#x27;t Always Turn Out That Way - The Calling</a></li>
+<li><a href="#song-this_years_love_david_gray">335. This Year&#x27;s Love - David Gray</a></li>
+<li><a href="#song-tie_a_yellow_ribbon_round_the_ole_oak_tree_tony_orlando_dawn">336. Tie A Yellow Ribbon Round The Ole Oak Tree - Tony Orlando &amp; Dawn</a></li>
+<li><a href="#song-total_eclipse_of_the_heart_bonnie_tyler">339. Total Eclipse Of The Heart - Bonnie Tyler</a></li>
+<li><a href="#song-treat_you_better_shawn_mendes">340. Treat You Better - Shawn Mendes</a></li>
+<li><a href="#song-try_p_nk">341. Try - P!nk</a></li>
+<li><a href="#song-trying_not_to_love_you_nickelback">342. Trying Not To Love You - Nickelback</a></li>
+<li><a href="#song-twist_and_shout_the_beatles">345. Twist And Shout - The Beatles</a></li>
+<li><a href="#song-two_of_us_the_beatles">346. Two Of Us - The Beatles</a></li>
+<li><a href="#song-under_the_bridge_red_hot_chili_peppers">349. Under The Bridge - Red Hot Chili Peppers</a></li>
+<li><a href="#song-under_the_sea_the_little_mermaid">350. Under The Sea - The Little Mermaid</a></li>
+<li><a href="#song-undisclosed_desires_muse">351. Undisclosed Desires - Muse</a></li>
+<li><a href="#song-unintended_muse">352. Unintended - Muse</a></li>
+<li><a href="#song-vincent_don_mclean">354. Vincent - Don McLean</a></li>
+<li><a href="#song-viva_la_vida_coldplay">355. Viva La Vida - Coldplay</a></li>
+<li><a href="#song-waterloo_sunset_the_kinks">359. Waterloo Sunset - The Kinks</a></li>
+<li><a href="#song-we_are_the_world_usa_for_africa">360. We Are The World - USA for Africa</a></li>
+<li><a href="#song-we_three_kings_traditional">361. We Three Kings - Traditional</a></li>
+<li><a href="#song-we_will_rock_you_queen">362. We Will Rock You - Queen</a></li>
+<li><a href="#song-what_a_wonderful_world_louis_armstrong">363. What A Wonderful World - Louis Armstrong</a></li>
+<li><a href="#song-what_about_now_westlife">364. What About Now - Westlife</a></li>
+<li><a href="#song-when_you_say_nothing_at_all_ronan_keating">365. When You Say Nothing At All - Ronan Keating</a></li>
+<li><a href="#song-white_horse_taylor_swift">366. White Horse - Taylor Swift</a></li>
+<li><a href="#song-wild_world_cat_stevens">367. Wild World - Cat Stevens</a></li>
+<li><a href="#song-wish_you_were_here_pink_floyd">368. Wish You Were Here - Pink Floyd</a></li>
+<li><a href="#song-with_a_little_help_from_my_friends_the_beatles">369. With A Little Help From My Friends - The Beatles</a></li>
+<li><a href="#song-with_god_on_our_side_bob_dylan">370. With God On Our Side - Bob Dylan</a></li>
+<li><a href="#song-with_or_without_you_u2">371. With Or Without You - U2</a></li>
+<li><a href="#song-woman_john_lennon">372. Woman - John Lennon</a></li>
+<li><a href="#song-wonderful_tonight_eric_clapton">373. Wonderful Tonight - Eric Clapton</a></li>
+<li><a href="#song-wonderwall_oasis">374. Wonderwall - Oasis</a></li>
+<li><a href="#song-words_of_love_the_beatles">375. Words Of Love - The Beatles</a></li>
+<li><a href="#song-working_class_hero_john_lennon">376. Working Class Hero - John Lennon</a></li>
+<li><a href="#song-year_of_the_cat_al_stewart">378. Year Of The Cat - Al Stewart</a></li>
+<li><a href="#song-yellow_coldplay">379. Yellow - Coldplay</a></li>
+<li><a href="#song-yellow_submarine_the_beatles">380. Yellow Submarine - The Beatles</a></li>
+<li><a href="#song-yesterday_the_beatles">381. Yesterday - The Beatles</a></li>
+<li><a href="#song-ymca_village_people">382. YMCA - Village People</a></li>
+<li><a href="#song-you_cant_always_get_what_you_want_the_rolling_stones">383. You Can&#x27;t Always Get What You Want - The Rolling Stones</a></li>
+<li><a href="#song-you_needed_me_anne_murray">384. You Needed Me - Anne Murray</a></li>
+<li><a href="#song-you_raise_me_up_josh_groban">385. You Raise Me Up - Josh Groban</a></li>
+<li><a href="#song-youre_beautiful_james_blunt">386. You&#x27;re Beautiful - James Blunt</a></li>
+<li><a href="#song-youve_got_a_friend_in_me_toy_story">387. You&#x27;ve Got A Friend In Me - Toy Story</a></li>
+</ul>
+</details>
+<details class="tag-index" id="tag-spanish" open><summary><h2>Español</h2></summary>
+<ul class="song-list">
+<li><a href="#song-19_dias_y_500_noches_joaquin_sabina">3. 19 Días Y 500 Noches - Joaquín Sabina</a></li>
+<li><a href="#song-a_la_luz_del_lorenzo_los_delinquentes">8. A La Luz Del Lorenzo - Los Delinqüentes</a></li>
+<li><a href="#song-alfileres_de_colores_diego_carrasco">12. Alfileres De Colores - Diego Carrasco</a></li>
+<li><a href="#song-alquitran_y_carmin_el_kanka">16. Alquitrán Y Carmín - El Kanka</a></li>
+<li><a href="#song-apagon_estopa">27. Apagón - Estopa</a></li>
+<li><a href="#song-calle_de_la_pantomima_melendi">48. Calle De La Pantomima - Melendi</a></li>
+<li><a href="#song-caminando_por_la_vida_melendi">49. Caminando Por La Vida - Melendi</a></li>
+<li><a href="#song-canela_en_rama_el_kanka">50. Canela En Rama - El Kanka</a></li>
+<li><a href="#song-chinchetas_en_el_aire_los_delinquentes">56. Chinchetas En El Aire - Los Delinqüentes</a></li>
+<li><a href="#song-club_de_fans_de_john_boy_love_of_lesbian">58. Club De Fans De John Boy - Love of Lesbian</a></li>
+<li><a href="#song-como_una_vela_melendi">59. Como Una Vela - Melendi</a></li>
+<li><a href="#song-con_la_luna_llena_melendi">60. Con La Luna Llena - Melendi</a></li>
+<li><a href="#song-con_solo_una_sonrisa_melendi">61. Con Sólo Una Sonrisa - Melendi</a></li>
+<li><a href="#song-contigo_joaquin_sabina">62. Contigo - Joaquín Sabina</a></li>
+<li><a href="#song-copenhague_vetusta_morla">63. Copenhague - Vetusta Morla</a></li>
+<li><a href="#song-cuando_vuelva_a_sevilla_por_primavera_siempre_asi">66. Cuando Vuelva A Sevilla Por Primavera - Siempre Así</a></li>
+<li><a href="#song-cuerda_auxiliar_besmaya">67. Cuerda Auxiliar - Besmaya</a></li>
+<li><a href="#song-dame_una_pista_los_delinquentes">68. Dame Una Pista - Los Delinqüentes</a></li>
+<li><a href="#song-de_los_matorrales_los_delinquentes">70. De Los Matorrales - Los Delinqüentes</a></li>
+<li><a href="#song-dejame_los_secretos">71. Déjame - Los Secretos</a></li>
+<li><a href="#song-destrangis_in_the_night_estopa">73. Destrangis In The Night - Estopa</a></li>
+<li><a href="#song-dulce_introduccion_al_caos_extremoduro">86. Dulce Introducción Al Caos - Extremoduro</a></li>
+<li><a href="#song-el_aire_de_la_calle_los_delinquentes">88. El Aire De La Calle - Los Delinqüentes</a></li>
+<li><a href="#song-el_dia_de_los_bomberos_los_delinquentes">89. El Día De Los Bomberos - Los Delinqüentes</a></li>
+<li><a href="#song-el_jardin_los_delinquentes">90. El Jardín - Los Delinqüentes</a></li>
+<li><a href="#song-el_monstruo_del_armario_luis_ramiro">91. El Monstruo Del Armario - Luis Ramiro</a></li>
+<li><a href="#song-el_muerto_vivo_adanowsky">92. El Muerto Vivo - Adanowsky</a></li>
+<li><a href="#song-el_muerto_vivo_joaquin_sabina">93. El Muerto Vivo - Joaquín Sabina</a></li>
+<li><a href="#song-el_viajero_del_carton_los_delinquentes">94. El Viajero Del Cartón - Los Delinqüentes</a></li>
+<li><a href="#song-en_los_espejos_samurai">96. En Los Espejos - Samuraï</a></li>
+<li><a href="#song-fiesta_pagana_mago_de_oz">101. Fiesta Pagana - Mägo de Oz</a></li>
+<li><a href="#song-flaca_andres_calamaro">104. Flaca - Andrés Calamaro</a></li>
+<li><a href="#song-fueron_tantas_las_noches_siempre_asi">109. Fueron Tantas Las Noches - Siempre Así</a></li>
+<li><a href="#song-grita_jarabe_de_palo">117. Grita - Jarabe de Palo</a></li>
+<li><a href="#song-hasta_la_locura_pablo_martinez">122. Hasta La Locura - Pablo Martínez</a></li>
+<li><a href="#song-hemicraneal_estopa">129. Hemicraneal - Estopa</a></li>
+<li><a href="#song-hola_buenos_dias_el_canijo_de_jerez">138. Hola Buenos Días - El Canijo de Jerez</a></li>
+<li><a href="#song-hoy_gloria_estefan">146. Hoy - Gloria Estefan</a></li>
+<li><a href="#song-ivona_nina_polaca">180. Ivona - Niña Polaca</a></li>
+<li><a href="#song-la_gravedad_de_la_teoria_albertucho">184. La Gravedad De La Teoría - Albertucho</a></li>
+<li><a href="#song-la_macarena_los_del_rio">185. La Macarena - Los Del Río</a></li>
+<li><a href="#song-la_madriguera_los_delinquentes">186. La Madriguera - Los Delinqüentes</a></li>
+<li><a href="#song-la_muerte_de_mufasa_nina_polaca">187. La Muerte De Mufasa - Niña Polaca</a></li>
+<li><a href="#song-la_raiz_valeria_castro">188. La Raíz - Valeria Castro</a></li>
+<li><a href="#song-la_veo_pasar_la_cava">189. La Veo Pasar - La Cava</a></li>
+<li><a href="#song-la_vereda_ede">190. La Vereda - Ede</a></li>
+<li><a href="#song-las_pelusas_el_puchero_del_hortelano">191. Las Pelusas - El Puchero del Hortelano</a></li>
+<li><a href="#song-lo_que_yo_te_he_querido_preterito_perfecto_nina_polaca">198. Lo Que Yo Te He Querido Pretérito Perfecto - Niña Polaca</a></li>
+<li><a href="#song-lodo_xoel_lopez">199. Lodo - Xoel López</a></li>
+<li><a href="#song-los_dias_malos_nina_polaca">201. Los Días Malos - Niña Polaca</a></li>
+<li><a href="#song-los_piratas_del_estrecho_los_delinquentes">202. Los Piratas Del Estrecho - Los Delinqüentes</a></li>
+<li><a href="#song-los_tontos_c_tangana">203. Los Tontos - C. Tangana</a></li>
+<li><a href="#song-lucha_de_gigantes_love_of_lesbian">205. Lucha De Gigantes - Love of Lesbian</a></li>
+<li><a href="#song-m_nina_polaca">207. M - Niña Polaca</a></li>
+<li><a href="#song-manaca_nina_polaca">210. Mañaca - Niña Polaca</a></li>
+<li><a href="#song-me_basta_con_saber_que_estas_aqui_gonzalo_mazarrasa">212. Me Basta Con Saber Que Estás Aquí - Gonzalo Mazarrasa</a></li>
+<li><a href="#song-me_maten_c_tangana">213. Me Maten - C. Tangana</a></li>
+<li><a href="#song-me_olvide_de_vivir_julio_iglesias">214. Me Olvidé De Vivir - Julio Iglesias</a></li>
+<li><a href="#song-mi_estrella_blanca_fondo_flamenco">216. Mi Estrella Blanca - Fondo Flamenco</a></li>
+<li><a href="#song-mi_nina_de_la_palmera_los_delinquentes">217. Mi Niña De La Palmera - Los Delinqüentes</a></li>
+<li><a href="#song-mirando_al_cielo_huecco">220. Mirando Al Cielo - Huecco</a></li>
+<li><a href="#song-montana_club_del_rio">222. Montaña - Club Del Rio</a></li>
+<li><a href="#song-mucho_tiempo_contigo_nina_polaca">228. Mucho Tiempo Contigo - Niña Polaca</a></li>
+<li><a href="#song-muerte_en_hawaii_calle_13">229. Muerte En Hawaii - Calle 13</a></li>
+<li><a href="#song-muertecito_estoy_de_ganas_albertucho">230. Muertecito Estoy De Ganas - Albertucho</a></li>
+<li><a href="#song-nina_voladora_juanito_makande">234. Niña Voladora - Juanito Makandé</a></li>
+<li><a href="#song-noches_de_bohemia_navajita_platea">236. Noches De Bohemia - Navajita Platea</a></li>
+<li><a href="#song-nora_nina_polaca">237. Nora - Niña Polaca</a></li>
+<li><a href="#song-nubes_de_pegatinas_los_delinquentes">240. Nubes De Pegatinas - Los Delinqüentes</a></li>
+<li><a href="#song-ojala_silvio_rodriguez">243. Ojalá - Silvio Rodríguez</a></li>
+<li><a href="#song-palabra_prohibida_samurai">248. Palabra Prohibida - Samuraï</a></li>
+<li><a href="#song-paseo_estopa">249. Paseo - Estopa</a></li>
+<li><a href="#song-pastillas_para_no_sonar_joaquin_sabina">250. Pastillas Para No Soñar - Joaquín Sabina</a></li>
+<li><a href="#song-pinta_malasana_nina_polaca">257. Pinta Malasaña - Niña Polaca</a></li>
+<li><a href="#song-poeta_encadenado_los_delinquentes">259. Poeta Encadenado - Los Delinqüentes</a></li>
+<li><a href="#song-por_si_manana_no_estoy_samurai">261. Por Si Mañana No Estoy - Samuraï</a></li>
+<li><a href="#song-rincon_exquisito_second">266. Rincón Exquisito - Second</a></li>
+<li><a href="#song-rosa_de_mi_panuelo_migue_benitez">269. Rosa De Mi Pañuelo - Migue Benítez</a></li>
+<li><a href="#song-sale_el_sol_en_el_bajo_a_aldeskuido">272. Sale El Sol En El Bajo A - Aldeskuido</a></li>
+<li><a href="#song-salve_rociera_popular">273. Salve Rociera - Popular</a></li>
+<li><a href="#song-san_francisco_el_grande_nina_polaca">275. San Francisco El Grande - Niña Polaca</a></li>
+<li><a href="#song-sandias_de_carton_los_delinquentes">276. Sandías De Cartón - Los Delinqüentes</a></li>
+<li><a href="#song-se_me_va_siempre_asi">279. Se Me Va - Siempre Así</a></li>
+<li><a href="#song-sentimiento_de_caoba_el_canijo_de_jerez">281. Sentimiento De Caoba - El Canijo de Jerez</a></li>
+<li><a href="#song-si_hubiera_estado_alli_jesus_adrian_romero">285. Si Hubiera Estado Allí - Jesús Adrián Romero</a></li>
+<li><a href="#song-si_te_pones_triste_el_canijo_de_jerez">286. Si Te Pones Triste - El Canijo de Jerez</a></li>
+<li><a href="#song-sigo_a_la_luna_migue_benitez">287. Sigo A La Luna - Migue Benítez</a></li>
+<li><a href="#song-solo_le_pido_a_dios_mercedes_sosa">293. Sólo Le Pido A Dios - Mercedes Sosa</a></li>
+<li><a href="#song-soy_de_los_verdes_juanito_makande">296. Soy De Los Verdes - Juanito Makandé</a></li>
+<li><a href="#song-tabanquero_los_delinquentes">309. Tabanquero - Los Delinqüentes</a></li>
+<li><a href="#song-tal_vez_te_acuerdes_de_mi_andres_suarez">313. Tal Vez Te Acuerdes De Mí - Andrés Suárez</a></li>
+<li><a href="#song-te_vi_en_el_concierto_nina_polaca">314. Te Vi En El Concierto - Niña Polaca</a></li>
+<li><a href="#song-tirando_balas_samurai">337. Tirando Balas - Samuraï</a></li>
+<li><a href="#song-tomame_o_dejame_nicho_hinojosa">338. Tómame O Déjame - Nicho Hinojosa</a></li>
+<li><a href="#song-tu_el_unico_rey_tuyo">343. Tú El Único Rey - TUYO</a></li>
+<li><a href="#song-turnedo_ivan_ferreiro">344. Turnedo - Iván Ferreiro</a></li>
+<li><a href="#song-un_beso_y_una_flor_nino_bravo">347. Un Beso Y Una Flor - Nino Bravo</a></li>
+<li><a href="#song-un_violinista_en_tu_tejado_melendi">348. Un Violinista En Tu Tejado - Melendi</a></li>
+<li><a href="#song-uno_mas_los_delinquentes">353. Uno Más - Los Delinqüentes</a></li>
+<li><a href="#song-viviendo_sin_frenos_migue_benitez">356. Viviendo Sin Frenos - Migue Benítez</a></li>
+<li><a href="#song-vuelo_divan_du_don">357. Vuelo - Diván du Don</a></li>
+<li><a href="#song-vuelve_andres_suarez">358. Vuelve - Andrés Suárez</a></li>
+<li><a href="#song-ya_nadie_te_quiere_los_delinquentes">377. Ya Nadie Te Quiere - Los Delinqüentes</a></li>
+</ul>
+</details>
+  <details class="tag-index" id="all-songs" open><summary><h2>All Songs</h2></summary>
+<ul class="song-list">
+<li><a href="#song-5_years_time_noah_and_the_whale">1. 5 Years Time - Noah and the Whale</a></li>
+<li><a href="#song-7_years_lukas_graham">2. 7 Years - Lukas Graham</a></li>
+<li><a href="#song-19_dias_y_500_noches_joaquin_sabina">3. 19 Días Y 500 Noches - Joaquín Sabina</a></li>
+<li><a href="#song-21_guns_green_day">4. 21 Guns - Green Day</a></li>
+<li><a href="#song-25_minutes_michael_learns_to_rock">5. 25 Minutes - Michael Learns to Rock</a></li>
+<li><a href="#song-1973_james_blunt">6. 1973 - James Blunt</a></li>
+<li><a href="#song-a_hard_days_night_the_beatles">7. A Hard Day&#x27;s Night - The Beatles</a></li>
+<li><a href="#song-a_la_luz_del_lorenzo_los_delinquentes">8. A La Luz Del Lorenzo - Los Delinqüentes</a></li>
+<li><a href="#song-a_million_dreams_the_greatest_showman">9. A Million Dreams - The Greatest Showman</a></li>
+<li><a href="#song-accidentally_in_love_counting_crows">10. Accidentally In Love - Counting Crows</a></li>
+<li><a href="#song-across_the_universe_the_beatles">11. Across The Universe - The Beatles</a></li>
+<li><a href="#song-alfileres_de_colores_diego_carrasco">12. Alfileres De Colores - Diego Carrasco</a></li>
+<li><a href="#song-all_out_of_love_air_supply">13. All Out Of Love - Air Supply</a></li>
+<li><a href="#song-all_star_smash_mouth">14. All Star - Smash Mouth</a></li>
+<li><a href="#song-all_the_little_lights_passenger">15. All The Little Lights - Passenger</a></li>
+<li><a href="#song-alquitran_y_carmin_el_kanka">16. Alquitrán Y Carmín - El Kanka</a></li>
+<li><a href="#song-always_on_my_mind_elvis_presley">17. Always On My Mind - Elvis Presley</a></li>
+<li><a href="#song-american_idiot_green_day">18. American Idiot - Green Day</a></li>
+<li><a href="#song-american_pie_don_mclean">19. American Pie - Don McLean</a></li>
+<li><a href="#song-amsterdam_coldplay">20. Amsterdam - Coldplay</a></li>
+<li><a href="#song-an_olive_grove_facing_the_sea_snow_patrol">21. An Olive Grove Facing The Sea - Snow Patrol</a></li>
+<li><a href="#song-and_i_love_you_so_don_mclean">22. And I Love You So - Don McLean</a></li>
+<li><a href="#song-and_so_it_goes_billy_joel">23. And So It Goes - Billy Joel</a></li>
+<li><a href="#song-angelyne_the_jayhawks">24. Angelyne - The Jayhawks</a></li>
+<li><a href="#song-angie_the_rolling_stones">25. Angie - The Rolling Stones</a></li>
+<li><a href="#song-anna_go_to_him_the_beatles">26. Anna (Go To Him) - The Beatles</a></li>
+<li><a href="#song-apagon_estopa">27. Apagón - Estopa</a></li>
+<li><a href="#song-at_seventeen_janis_ian">28. At Seventeen - Janis Ian</a></li>
+<li><a href="#song-audition_the_fools_who_dream_la_la_land">29. Audition (The Fools Who Dream) - La La Land</a></li>
+<li><a href="#song-back_to_december_taylor_swift">30. Back To December - Taylor Swift</a></li>
+<li><a href="#song-bad_day_daniel_powter">31. Bad Day - Daniel Powter</a></li>
+<li><a href="#song-bad_moon_rising_creedence_clearwater_revival">32. Bad Moon Rising - Creedence Clearwater Revival</a></li>
+<li><a href="#song-be_mine_r_e_m">33. Be Mine - R.E.M.</a></li>
+<li><a href="#song-be_who_you_are_the_kooks">34. Be Who You Are - The Kooks</a></li>
+<li><a href="#song-beelzeboss_tenacious_d">35. Beelzeboss - Tenacious D</a></li>
+<li><a href="#song-bells_of_freedom_bon_jovi">36. Bells Of Freedom - Bon Jovi</a></li>
+<li><a href="#song-between_the_bars_elliott_smith">37. Between The Bars - Elliott Smith</a></li>
+<li><a href="#song-blowin_in_the_wind_bob_dylan">38. Blowin&#x27; In The Wind - Bob Dylan</a></li>
+<li><a href="#song-blue_island_bee_gees">39. Blue Island - Bee Gees</a></li>
+<li><a href="#song-bob_dylans_dream_bob_dylan">40. Bob Dylan&#x27;s Dream - Bob Dylan</a></li>
+<li><a href="#song-bohemian_rhapsody_queen">41. Bohemian Rhapsody - Queen</a></li>
+<li><a href="#song-bonfire_heart_james_blunt">42. Bonfire Heart - James Blunt</a></li>
+<li><a href="#song-breakfast_at_tiffanys_deep_blue_something">43. Breakfast At Tiffany&#x27;s - Deep Blue Something</a></li>
+<li><a href="#song-bridge_over_troubled_water_simon_garfunkel">44. Bridge Over Troubled Water - Simon &amp; Garfunkel</a></li>
+<li><a href="#song-broken_strings_james_morrison">45. Broken Strings - James Morrison</a></li>
+<li><a href="#song-brothers_in_arms_dire_straits">46. Brothers In Arms - Dire Straits</a></li>
+<li><a href="#song-californication_red_hot_chili_peppers">47. Californication - Red Hot Chili Peppers</a></li>
+<li><a href="#song-calle_de_la_pantomima_melendi">48. Calle De La Pantomima - Melendi</a></li>
+<li><a href="#song-caminando_por_la_vida_melendi">49. Caminando Por La Vida - Melendi</a></li>
+<li><a href="#song-canela_en_rama_el_kanka">50. Canela En Rama - El Kanka</a></li>
+<li><a href="#song-cant_help_falling_in_love_elvis_presley">51. Can&#x27;t Help Falling In Love - Elvis Presley</a></li>
+<li><a href="#song-carry_you_home_james_blunt">52. Carry You Home - James Blunt</a></li>
+<li><a href="#song-cecilia_simon_garfunkel">53. Cecilia - Simon &amp; Garfunkel</a></li>
+<li><a href="#song-champagne_supernova_oasis">54. Champagne Supernova - Oasis</a></li>
+<li><a href="#song-chasing_cars_snow_patrol">55. Chasing Cars - Snow Patrol</a></li>
+<li><a href="#song-chinchetas_en_el_aire_los_delinquentes">56. Chinchetas En El Aire - Los Delinqüentes</a></li>
+<li><a href="#song-cinderella_steven_curtis_chapman">57. Cinderella - Steven Curtis Chapman</a></li>
+<li><a href="#song-club_de_fans_de_john_boy_love_of_lesbian">58. Club De Fans De John Boy - Love of Lesbian</a></li>
+<li><a href="#song-como_una_vela_melendi">59. Como Una Vela - Melendi</a></li>
+<li><a href="#song-con_la_luna_llena_melendi">60. Con La Luna Llena - Melendi</a></li>
+<li><a href="#song-con_solo_una_sonrisa_melendi">61. Con Sólo Una Sonrisa - Melendi</a></li>
+<li><a href="#song-contigo_joaquin_sabina">62. Contigo - Joaquín Sabina</a></li>
+<li><a href="#song-copenhague_vetusta_morla">63. Copenhague - Vetusta Morla</a></li>
+<li><a href="#song-crazy_gnarls_barkley">64. Crazy - Gnarls Barkley</a></li>
+<li><a href="#song-creep_radiohead">65. Creep - Radiohead</a></li>
+<li><a href="#song-cuando_vuelva_a_sevilla_por_primavera_siempre_asi">66. Cuando Vuelva A Sevilla Por Primavera - Siempre Así</a></li>
+<li><a href="#song-cuerda_auxiliar_besmaya">67. Cuerda Auxiliar - Besmaya</a></li>
+<li><a href="#song-dame_una_pista_los_delinquentes">68. Dame Una Pista - Los Delinqüentes</a></li>
+<li><a href="#song-dani_california_red_hot_chili_peppers">69. Dani California - Red Hot Chili Peppers</a></li>
+<li><a href="#song-de_los_matorrales_los_delinquentes">70. De Los Matorrales - Los Delinqüentes</a></li>
+<li><a href="#song-dejame_los_secretos">71. Déjame - Los Secretos</a></li>
+<li><a href="#song-desperate_guy_the_fratellis">72. Desperate Guy - The Fratellis</a></li>
+<li><a href="#song-destrangis_in_the_night_estopa">73. Destrangis In The Night - Estopa</a></li>
+<li><a href="#song-diamonds_and_rust_joan_baez">74. Diamonds And Rust - Joan Baez</a></li>
+<li><a href="#song-do_you_want_to_know_a_secret_the_beatles">75. Do You Want To Know A Secret - The Beatles</a></li>
+<li><a href="#song-donna_donna_joan_baez">76. Donna Donna - Joan Baez</a></li>
+<li><a href="#song-dont_cry_guns_n_roses">77. Don&#x27;t Cry - Guns N&#x27; Roses</a></li>
+<li><a href="#song-dont_let_me_down_the_hollies">78. Don&#x27;t Let Me Down - The Hollies</a></li>
+<li><a href="#song-dont_think_twice_its_all_right_bob_dylan">79. Don&#x27;t Think Twice It&#x27;s All Right - Bob Dylan</a></li>
+<li><a href="#song-dont_you_worry_child_swedish_house_mafia">80. Don&#x27;t You Worry Child - Swedish House Mafia</a></li>
+<li><a href="#song-down_jason_walker">81. Down - Jason Walker</a></li>
+<li><a href="#song-downtown_train_rod_stewart">82. Downtown Train - Rod Stewart</a></li>
+<li><a href="#song-dream_catch_me_newton_faulkner">83. Dream Catch Me - Newton Faulkner</a></li>
+<li><a href="#song-dreaming_alone_against_the_current">84. Dreaming Alone - Against The Current</a></li>
+<li><a href="#song-dreams_fleetwood_mac">85. Dreams - Fleetwood Mac</a></li>
+<li><a href="#song-dulce_introduccion_al_caos_extremoduro">86. Dulce Introducción Al Caos - Extremoduro</a></li>
+<li><a href="#song-dust_in_the_wind_kansas">87. Dust In The Wind - Kansas</a></li>
+<li><a href="#song-el_aire_de_la_calle_los_delinquentes">88. El Aire De La Calle - Los Delinqüentes</a></li>
+<li><a href="#song-el_dia_de_los_bomberos_los_delinquentes">89. El Día De Los Bomberos - Los Delinqüentes</a></li>
+<li><a href="#song-el_jardin_los_delinquentes">90. El Jardín - Los Delinqüentes</a></li>
+<li><a href="#song-el_monstruo_del_armario_luis_ramiro">91. El Monstruo Del Armario - Luis Ramiro</a></li>
+<li><a href="#song-el_muerto_vivo_adanowsky">92. El Muerto Vivo - Adanowsky</a></li>
+<li><a href="#song-el_muerto_vivo_joaquin_sabina">93. El Muerto Vivo - Joaquín Sabina</a></li>
+<li><a href="#song-el_viajero_del_carton_los_delinquentes">94. El Viajero Del Cartón - Los Delinqüentes</a></li>
+<li><a href="#song-empty_chairs_at_empty_tables_les_miserables">95. Empty Chairs At Empty Tables - Les Misérables</a></li>
+<li><a href="#song-en_los_espejos_samurai">96. En Los Espejos - Samuraï</a></li>
+<li><a href="#song-everybody_hurts_r_e_m">97. Everybody Hurts - R.E.M.</a></li>
+<li><a href="#song-fallen_leaves_billy_talent">98. Fallen Leaves - Billy Talent</a></li>
+<li><a href="#song-father_and_son_cat_stevens">99. Father And Son - Cat Stevens</a></li>
+<li><a href="#song-feel_robbie_williams">100. Feel - Robbie Williams</a></li>
+<li><a href="#song-fiesta_pagana_mago_de_oz">101. Fiesta Pagana - Mägo de Oz</a></li>
+<li><a href="#song-first_day_of_my_life_bright_eyes">102. First Day Of My Life - Bright Eyes</a></li>
+<li><a href="#song-fix_you_coldplay">103. Fix You - Coldplay</a></li>
+<li><a href="#song-flaca_andres_calamaro">104. Flaca - Andrés Calamaro</a></li>
+<li><a href="#song-flagship_jason_isbell">105. Flagship - Jason Isbell</a></li>
+<li><a href="#song-for_emily_whenever_i_may_find_her_simon_garfunkel">106. For Emily Whenever I May Find Her - Simon &amp; Garfunkel</a></li>
+<li><a href="#song-for_reasons_unknown_the_killers">107. For Reasons Unknown - The Killers</a></li>
+<li><a href="#song-free_to_decide_the_cranberries">108. Free To Decide - The Cranberries</a></li>
+<li><a href="#song-fueron_tantas_las_noches_siempre_asi">109. Fueron Tantas Las Noches - Siempre Así</a></li>
+<li><a href="#song-get_off_the_dandy_warhols">110. Get Off - The Dandy Warhols</a></li>
+<li><a href="#song-girl_from_the_north_country_bob_dylan">111. Girl From The North Country - Bob Dylan</a></li>
+<li><a href="#song-give_a_little_love_noah_and_the_whale">112. Give A Little Love - Noah and the Whale</a></li>
+<li><a href="#song-golden_leaves_passenger">113. Golden Leaves - Passenger</a></li>
+<li><a href="#song-goodbye_my_lover_james_blunt">114. Goodbye My Lover - James Blunt</a></li>
+<li><a href="#song-goodbye_yellow_brick_road_elton_john">115. Goodbye Yellow Brick Road - Elton John</a></li>
+<li><a href="#song-grace_kelly_mika">116. Grace Kelly - Mika</a></li>
+<li><a href="#song-grita_jarabe_de_palo">117. Grita - Jarabe de Palo</a></li>
+<li><a href="#song-guaranteed_eddie_vedder">118. Guaranteed - Eddie Vedder</a></li>
+<li><a href="#song-hallelujah_jeff_buckley">119. Hallelujah - Jeff Buckley</a></li>
+<li><a href="#song-hallelujah_leonard_cohen">120. Hallelujah - Leonard Cohen</a></li>
+<li><a href="#song-hallelujah_rufus_wainwright">121. Hallelujah - Rufus Wainwright</a></li>
+<li><a href="#song-hasta_la_locura_pablo_martinez">122. Hasta La Locura - Pablo Martínez</a></li>
+<li><a href="#song-have_you_ever_seen_the_rain_creedence_clearwater_revival">123. Have You Ever Seen The Rain - Creedence Clearwater Revival</a></li>
+<li><a href="#song-heart_of_gold_neil_young">124. Heart Of Gold - Neil Young</a></li>
+<li><a href="#song-heartbeat_scouting_for_girls">125. Heartbeat - Scouting for Girls</a></li>
+<li><a href="#song-heaven_gotthard">126. Heaven - Gotthard</a></li>
+<li><a href="#song-hello_lionel_richie">127. Hello - Lionel Richie</a></li>
+<li><a href="#song-hello_alone_charlie_winston">128. Hello Alone - Charlie Winston</a></li>
+<li><a href="#song-hemicraneal_estopa">129. Hemicraneal - Estopa</a></li>
+<li><a href="#song-here_comes_the_sun_the_beatles">130. Here Comes The Sun - The Beatles</a></li>
+<li><a href="#song-here_i_am_lord_dan_schutte">131. Here I Am Lord - Dan Schutte</a></li>
+<li><a href="#song-hero_enrique_iglesias">132. Hero - Enrique Iglesias</a></li>
+<li><a href="#song-heroes_david_bowie">133. Heroes - David Bowie</a></li>
+<li><a href="#song-hey_jude_the_beatles">134. Hey Jude - The Beatles</a></li>
+<li><a href="#song-hey_soul_sister_train">135. Hey Soul Sister - Train</a></li>
+<li><a href="#song-hey_there_delilah_plain_white_ts">136. Hey There Delilah - Plain White T&#x27;s</a></li>
+<li><a href="#song-highway_to_hell_ac_dc">137. Highway To Hell - AC/DC</a></li>
+<li><a href="#song-hola_buenos_dias_el_canijo_de_jerez">138. Hola Buenos Días - El Canijo de Jerez</a></li>
+<li><a href="#song-holiday_bee_gees">139. Holiday - Bee Gees</a></li>
+<li><a href="#song-honesty_billy_joel">140. Honesty - Billy Joel</a></li>
+<li><a href="#song-hopeless_wanderer_mumford_sons">141. Hopeless Wanderer - Mumford &amp; Sons</a></li>
+<li><a href="#song-house_of_the_rising_sun_the_animals">142. House Of The Rising Sun - The Animals</a></li>
+<li><a href="#song-how_can_i_tell_you_cat_stevens">143. How Can I Tell You - Cat Stevens</a></li>
+<li><a href="#song-how_to_forget_jason_isbell">144. How To Forget - Jason Isbell</a></li>
+<li><a href="#song-how_to_save_a_life_the_fray">145. How To Save A Life - The Fray</a></li>
+<li><a href="#song-hoy_gloria_estefan">146. Hoy - Gloria Estefan</a></li>
+<li><a href="#song-human_christina_perri">147. Human - Christina Perri</a></li>
+<li><a href="#song-human_the_killers">148. Human - The Killers</a></li>
+<li><a href="#song-hurricane_bob_dylan">149. Hurricane - Bob Dylan</a></li>
+<li><a href="#song-hurt_johnny_cash">150. Hurt - Johnny Cash</a></li>
+<li><a href="#song-i_believe_in_you_michael_buble">151. I Believe In You - Michael Bublé</a></li>
+<li><a href="#song-i_cant_get_no_satisfaction_the_rolling_stones">152. (I Can&#x27;t Get No) Satisfaction - The Rolling Stones</a></li>
+<li><a href="#song-i_dont_like_mondays_the_boomtown_rats">153. I Don&#x27;t Like Mondays - The Boomtown Rats</a></li>
+<li><a href="#song-i_guess_thats_why_they_call_it_the_blues_elton_john">154. I Guess That&#x27;s Why They Call It The Blues - Elton John</a></li>
+<li><a href="#song-i_hate_passenger">155. I Hate - Passenger</a></li>
+<li><a href="#song-i_hope_that_i_dont_fall_in_love_with_you_tom_waits">156. I Hope That I Don&#x27;t Fall In Love With You - Tom Waits</a></li>
+<li><a href="#song-i_me_mine_the_beatles">157. I Me Mine - The Beatles</a></li>
+<li><a href="#song-i_need_you_to_turn_to_elton_john">158. I Need You To Turn To - Elton John</a></li>
+<li><a href="#song-i_started_a_joke_bee_gees">159. I Started A Joke - Bee Gees</a></li>
+<li><a href="#song-i_told_you_so_ocean_colour_scene">160. I Told You So - Ocean Colour Scene</a></li>
+<li><a href="#song-i_want_you_bob_dylan">161. I Want You - Bob Dylan</a></li>
+<li><a href="#song-i_will_follow_you_into_the_dark_death_cab_for_cutie">162. I Will Follow You Into The Dark - Death Cab for Cutie</a></li>
+<li><a href="#song-if_i_fell_the_beatles">163. If I Fell - The Beatles</a></li>
+<li><a href="#song-if_time_is_all_i_have_james_blunt">164. If Time Is All I Have - James Blunt</a></li>
+<li><a href="#song-ill_be_there_for_you_the_rembrandts">165. I&#x27;ll Be There For You - The Rembrandts</a></li>
+<li><a href="#song-im_yours_jason_mraz">166. I&#x27;m Yours - Jason Mraz</a></li>
+<li><a href="#song-im_yours_the_script">167. I&#x27;m Yours - The Script</a></li>
+<li><a href="#song-imagine_john_lennon">168. Imagine - John Lennon</a></li>
+<li><a href="#song-impossible_james_arthur">169. Impossible - James Arthur</a></li>
+<li><a href="#song-in_my_life_the_beatles">170. In My Life - The Beatles</a></li>
+<li><a href="#song-in_the_bleak_midwinter_traditional">171. In The Bleak Midwinter - Traditional</a></li>
+<li><a href="#song-in_the_end_passenger">172. In The End - Passenger</a></li>
+<li><a href="#song-iris_goo_goo_dolls">173. Iris - Goo Goo Dolls</a></li>
+<li><a href="#song-is_your_love_in_vain_bob_dylan">174. Is Your Love In Vain? - Bob Dylan</a></li>
+<li><a href="#song-islands_in_the_stream_bee_gees">175. Islands In The Stream - Bee Gees</a></li>
+<li><a href="#song-islands_in_the_stream_kenny_rogers">176. Islands In The Stream - Kenny Rogers</a></li>
+<li><a href="#song-it_aint_me_babe_bob_dylan">177. It Ain&#x27;t Me Babe - Bob Dylan</a></li>
+<li><a href="#song-its_a_beautiful_day_michael_buble">178. It&#x27;s A Beautiful Day - Michael Bublé</a></li>
+<li><a href="#song-ive_just_seen_a_face_the_beatles">179. I&#x27;ve Just Seen A Face - The Beatles</a></li>
+<li><a href="#song-ivona_nina_polaca">180. Ivona - Niña Polaca</a></li>
+<li><a href="#song-jenny_dont_be_hasty_paolo_nutini">181. Jenny Don&#x27;t Be Hasty - Paolo Nutini</a></li>
+<li><a href="#song-kiss_me_sixpence_none_the_richer">182. Kiss Me - Sixpence None The Richer</a></li>
+<li><a href="#song-knockin_on_heavens_door_bob_dylan">183. Knockin&#x27; On Heaven&#x27;s Door - Bob Dylan</a></li>
+<li><a href="#song-la_gravedad_de_la_teoria_albertucho">184. La Gravedad De La Teoría - Albertucho</a></li>
+<li><a href="#song-la_macarena_los_del_rio">185. La Macarena - Los Del Río</a></li>
+<li><a href="#song-la_madriguera_los_delinquentes">186. La Madriguera - Los Delinqüentes</a></li>
+<li><a href="#song-la_muerte_de_mufasa_nina_polaca">187. La Muerte De Mufasa - Niña Polaca</a></li>
+<li><a href="#song-la_raiz_valeria_castro">188. La Raíz - Valeria Castro</a></li>
+<li><a href="#song-la_veo_pasar_la_cava">189. La Veo Pasar - La Cava</a></li>
+<li><a href="#song-la_vereda_ede">190. La Vereda - Ede</a></li>
+<li><a href="#song-las_pelusas_el_puchero_del_hortelano">191. Las Pelusas - El Puchero del Hortelano</a></li>
+<li><a href="#song-layla_eric_clapton">192. Layla - Eric Clapton</a></li>
+<li><a href="#song-lemon_tree_fools_garden">193. Lemon Tree - Fool&#x27;s Garden</a></li>
+<li><a href="#song-let_it_be_the_beatles">194. Let It Be - The Beatles</a></li>
+<li><a href="#song-lifes_for_the_living_passenger">195. Life&#x27;s For The Living - Passenger</a></li>
+<li><a href="#song-like_a_rolling_stone_bob_dylan">196. Like A Rolling Stone - Bob Dylan</a></li>
+<li><a href="#song-little_drummer_boy_traditional">197. Little Drummer Boy - Traditional</a></li>
+<li><a href="#song-lo_que_yo_te_he_querido_preterito_perfecto_nina_polaca">198. Lo Que Yo Te He Querido Pretérito Perfecto - Niña Polaca</a></li>
+<li><a href="#song-lodo_xoel_lopez">199. Lodo - Xoel López</a></li>
+<li><a href="#song-lord_i_need_you_matt_maher">200. Lord I Need You - Matt Maher</a></li>
+<li><a href="#song-los_dias_malos_nina_polaca">201. Los Días Malos - Niña Polaca</a></li>
+<li><a href="#song-los_piratas_del_estrecho_los_delinquentes">202. Los Piratas Del Estrecho - Los Delinqüentes</a></li>
+<li><a href="#song-los_tontos_c_tangana">203. Los Tontos - C. Tangana</a></li>
+<li><a href="#song-love_is_easy_mcfly">204. Love Is Easy - McFly</a></li>
+<li><a href="#song-lucha_de_gigantes_love_of_lesbian">205. Lucha De Gigantes - Love of Lesbian</a></li>
+<li><a href="#song-lucky_jason_mraz">206. Lucky - Jason Mraz</a></li>
+<li><a href="#song-m_nina_polaca">207. M - Niña Polaca</a></li>
+<li><a href="#song-mad_world_gary_jules">208. Mad World - Gary Jules</a></li>
+<li><a href="#song-mandy_barry_manilow">209. Mandy - Barry Manilow</a></li>
+<li><a href="#song-manaca_nina_polaca">210. Mañaca - Niña Polaca</a></li>
+<li><a href="#song-mardy_bum_arctic_monkeys">211. Mardy Bum - Arctic Monkeys</a></li>
+<li><a href="#song-me_basta_con_saber_que_estas_aqui_gonzalo_mazarrasa">212. Me Basta Con Saber Que Estás Aquí - Gonzalo Mazarrasa</a></li>
+<li><a href="#song-me_maten_c_tangana">213. Me Maten - C. Tangana</a></li>
+<li><a href="#song-me_olvide_de_vivir_julio_iglesias">214. Me Olvidé De Vivir - Julio Iglesias</a></li>
+<li><a href="#song-mess_is_mine_vance_joy">215. Mess Is Mine - Vance Joy</a></li>
+<li><a href="#song-mi_estrella_blanca_fondo_flamenco">216. Mi Estrella Blanca - Fondo Flamenco</a></li>
+<li><a href="#song-mi_nina_de_la_palmera_los_delinquentes">217. Mi Niña De La Palmera - Los Delinqüentes</a></li>
+<li><a href="#song-michelle_the_beatles">218. Michelle - The Beatles</a></li>
+<li><a href="#song-mine_taylor_swift">219. Mine - Taylor Swift</a></li>
+<li><a href="#song-mirando_al_cielo_huecco">220. Mirando Al Cielo - Huecco</a></li>
+<li><a href="#song-miss_misery_elliott_smith">221. Miss Misery - Elliott Smith</a></li>
+<li><a href="#song-montana_club_del_rio">222. Montaña - Club Del Rio</a></li>
+<li><a href="#song-moon_river_audrey_hepburn">223. Moon River - Audrey Hepburn</a></li>
+<li><a href="#song-more_than_words_extreme">224. More Than Words - Extreme</a></li>
+<li><a href="#song-morning_dew_grateful_dead">225. Morning Dew - Grateful Dead</a></li>
+<li><a href="#song-mr_brightside_the_killers">226. Mr. Brightside - The Killers</a></li>
+<li><a href="#song-mr_tambourine_man_bob_dylan">227. Mr. Tambourine Man - Bob Dylan</a></li>
+<li><a href="#song-mucho_tiempo_contigo_nina_polaca">228. Mucho Tiempo Contigo - Niña Polaca</a></li>
+<li><a href="#song-muerte_en_hawaii_calle_13">229. Muerte En Hawaii - Calle 13</a></li>
+<li><a href="#song-muertecito_estoy_de_ganas_albertucho">230. Muertecito Estoy De Ganas - Albertucho</a></li>
+<li><a href="#song-nans_song_robbie_williams">231. Nan&#x27;s Song - Robbie Williams</a></li>
+<li><a href="#song-never_going_back_again_fleetwood_mac">232. Never Going Back Again - Fleetwood Mac</a></li>
+<li><a href="#song-nights_on_broadway_bee_gees">233. Nights On Broadway - Bee Gees</a></li>
+<li><a href="#song-nina_voladora_juanito_makande">234. Niña Voladora - Juanito Makandé</a></li>
+<li><a href="#song-no_woman_no_cry_bob_marley">235. No Woman No Cry - Bob Marley</a></li>
+<li><a href="#song-noches_de_bohemia_navajita_platea">236. Noches De Bohemia - Navajita Platea</a></li>
+<li><a href="#song-nora_nina_polaca">237. Nora - Niña Polaca</a></li>
+<li><a href="#song-nothing_else_matters_metallica">238. Nothing Else Matters - Metallica</a></li>
+<li><a href="#song-november_rain_guns_n_roses">239. November Rain - Guns N&#x27; Roses</a></li>
+<li><a href="#song-nubes_de_pegatinas_los_delinquentes">240. Nubes De Pegatinas - Los Delinqüentes</a></li>
+<li><a href="#song-o_come_all_ye_faithful_george_strait">241. O Come All Ye Faithful - George Strait</a></li>
+<li><a href="#song-oceans_where_feet_may_fail_hillsong_united">242. Oceans (Where Feet May Fail) - Hillsong United</a></li>
+<li><a href="#song-ojala_silvio_rodriguez">243. Ojalá - Silvio Rodríguez</a></li>
+<li><a href="#song-one_blood_terence_jay">244. One Blood - Terence Jay</a></li>
+<li><a href="#song-one_headlight_the_wallflowers">245. One Headlight - The Wallflowers</a></li>
+<li><a href="#song-one_more_cup_of_coffee_bob_dylan">246. One More Cup Of Coffee - Bob Dylan</a></li>
+<li><a href="#song-over_the_rainbow_israel_kamakawiwo_ole">247. Over The Rainbow - Israel Kamakawiwoʻole</a></li>
+<li><a href="#song-palabra_prohibida_samurai">248. Palabra Prohibida - Samuraï</a></li>
+<li><a href="#song-paseo_estopa">249. Paseo - Estopa</a></li>
+<li><a href="#song-pastillas_para_no_sonar_joaquin_sabina">250. Pastillas Para No Soñar - Joaquín Sabina</a></li>
+<li><a href="#song-patience_guns_n_roses">251. Patience - Guns N&#x27; Roses</a></li>
+<li><a href="#song-patience_take_that">252. Patience - Take That</a></li>
+<li><a href="#song-penny_lane_the_beatles">253. Penny Lane - The Beatles</a></li>
+<li><a href="#song-perhaps_love_john_denver">254. Perhaps Love - John Denver</a></li>
+<li><a href="#song-piano_man_billy_joel">255. Piano Man - Billy Joel</a></li>
+<li><a href="#song-pieces_sum_41">256. Pieces - Sum 41</a></li>
+<li><a href="#song-pinta_malasana_nina_polaca">257. Pinta Malasaña - Niña Polaca</a></li>
+<li><a href="#song-pipes_of_peace_paul_mccartney">258. Pipes Of Peace - Paul McCartney</a></li>
+<li><a href="#song-poeta_encadenado_los_delinquentes">259. Poeta Encadenado - Los Delinqüentes</a></li>
+<li><a href="#song-pompeii_bastille">260. Pompeii - Bastille</a></li>
+<li><a href="#song-por_si_manana_no_estoy_samurai">261. Por Si Mañana No Estoy - Samuraï</a></li>
+<li><a href="#song-possibility_days_counting_crows">262. Possibility Days - Counting Crows</a></li>
+<li><a href="#song-postcards_james_blunt">263. Postcards - James Blunt</a></li>
+<li><a href="#song-red_flag_billy_talent">264. Red Flag - Billy Talent</a></li>
+<li><a href="#song-relax_take_it_easy_mika">265. Relax, Take It Easy - Mika</a></li>
+<li><a href="#song-rincon_exquisito_second">266. Rincón Exquisito - Second</a></li>
+<li><a href="#song-rivers_and_roads_the_head_and_the_heart">267. Rivers And Roads - The Head and the Heart</a></li>
+<li><a href="#song-romeo_and_juliet_dire_straits">268. Romeo And Juliet - Dire Straits</a></li>
+<li><a href="#song-rosa_de_mi_panuelo_migue_benitez">269. Rosa De Mi Pañuelo - Migue Benítez</a></li>
+<li><a href="#song-rose_westlife">270. Rose - Westlife</a></li>
+<li><a href="#song-sacrifice_elton_john">271. Sacrifice - Elton John</a></li>
+<li><a href="#song-sale_el_sol_en_el_bajo_a_aldeskuido">272. Sale El Sol En El Bajo A - Aldeskuido</a></li>
+<li><a href="#song-salve_rociera_popular">273. Salve Rociera - Popular</a></li>
+<li><a href="#song-same_mistake_james_blunt">274. Same Mistake - James Blunt</a></li>
+<li><a href="#song-san_francisco_el_grande_nina_polaca">275. San Francisco El Grande - Niña Polaca</a></li>
+<li><a href="#song-sandias_de_carton_los_delinquentes">276. Sandías De Cartón - Los Delinqüentes</a></li>
+<li><a href="#song-say_yes_elliott_smith">277. Say Yes - Elliott Smith</a></li>
+<li><a href="#song-scare_away_the_dark_passenger">278. Scare Away The Dark - Passenger</a></li>
+<li><a href="#song-se_me_va_siempre_asi">279. Se Me Va - Siempre Así</a></li>
+<li><a href="#song-seaside_the_kooks">280. Seaside - The Kooks</a></li>
+<li><a href="#song-sentimiento_de_caoba_el_canijo_de_jerez">281. Sentimiento De Caoba - El Canijo de Jerez</a></li>
+<li><a href="#song-sex_sheets_max_milner">282. Sex Sheets - Max Milner</a></li>
+<li><a href="#song-she_moves_in_her_own_way_the_kooks">283. She Moves In Her Own Way - The Kooks</a></li>
+<li><a href="#song-shes_always_a_woman_billy_joel">284. She&#x27;s Always A Woman - Billy Joel</a></li>
+<li><a href="#song-si_hubiera_estado_alli_jesus_adrian_romero">285. Si Hubiera Estado Allí - Jesús Adrián Romero</a></li>
+<li><a href="#song-si_te_pones_triste_el_canijo_de_jerez">286. Si Te Pones Triste - El Canijo de Jerez</a></li>
+<li><a href="#song-sigo_a_la_luna_migue_benitez">287. Sigo A La Luna - Migue Benítez</a></li>
+<li><a href="#song-silent_night_traditional">288. Silent Night - Traditional</a></li>
+<li><a href="#song-simple_twist_of_fate_bob_dylan">289. Simple Twist Of Fate - Bob Dylan</a></li>
+<li><a href="#song-skinny_love_bon_iver">290. Skinny Love - Bon Iver</a></li>
+<li><a href="#song-sleep_on_the_floor_the_lumineers">291. Sleep On The Floor - The Lumineers</a></li>
+<li><a href="#song-smells_like_teen_spirit_nirvana">292. Smells Like Teen Spirit - Nirvana</a></li>
+<li><a href="#song-solo_le_pido_a_dios_mercedes_sosa">293. Sólo Le Pido A Dios - Mercedes Sosa</a></li>
+<li><a href="#song-somebody_that_i_used_to_know_gotye">294. Somebody That I Used To Know - Gotye</a></li>
+<li><a href="#song-somewhere_only_we_know_lily_allen">295. Somewhere Only We Know - Lily Allen</a></li>
+<li><a href="#song-soy_de_los_verdes_juanito_makande">296. Soy De Los Verdes - Juanito Makandé</a></li>
+<li><a href="#song-space_oddity_david_bowie">297. Space Oddity - David Bowie</a></li>
+<li><a href="#song-spirit_bird_xavier_rudd">298. Spirit Bird - Xavier Rudd</a></li>
+<li><a href="#song-stand_by_me_ben_e_king">299. Stand By Me - Ben E. King</a></li>
+<li><a href="#song-star_mile_joshua_radin">300. Star Mile - Joshua Radin</a></li>
+<li><a href="#song-stars_les_miserables">301. Stars - Les Misérables</a></li>
+<li><a href="#song-stolen_dance_milky_chance">302. Stolen Dance - Milky Chance</a></li>
+<li><a href="#song-summer_nights_grease">303. Summer Nights - Grease</a></li>
+<li><a href="#song-sun_on_sunday_james_blunt">304. Sun On Sunday - James Blunt</a></li>
+<li><a href="#song-surfin_usa_the_beach_boys">305. Surfin&#x27; USA - The Beach Boys</a></li>
+<li><a href="#song-sweet_caroline_neil_diamond">306. Sweet Caroline - Neil Diamond</a></li>
+<li><a href="#song-sweet_child_o_mine_guns_n_roses">307. Sweet Child O&#x27; Mine - Guns N&#x27; Roses</a></li>
+<li><a href="#song-sweetheart_bee_gees">308. Sweetheart - Bee Gees</a></li>
+<li><a href="#song-tabanquero_los_delinquentes">309. Tabanquero - Los Delinqüentes</a></li>
+<li><a href="#song-table_for_one_passenger">310. Table For One - Passenger</a></li>
+<li><a href="#song-take_me_home_country_roads_john_denver">311. Take Me Home, Country Roads - John Denver</a></li>
+<li><a href="#song-take_me_to_church_hozier">312. Take Me To Church - Hozier</a></li>
+<li><a href="#song-tal_vez_te_acuerdes_de_mi_andres_suarez">313. Tal Vez Te Acuerdes De Mí - Andrés Suárez</a></li>
+<li><a href="#song-te_vi_en_el_concierto_nina_polaca">314. Te Vi En El Concierto - Niña Polaca</a></li>
+<li><a href="#song-tea_and_sympathy_janis_ian">315. Tea And Sympathy - Janis Ian</a></li>
+<li><a href="#song-teardrops_on_my_guitar_taylor_swift">316. Teardrops On My Guitar - Taylor Swift</a></li>
+<li><a href="#song-tears_and_rain_james_blunt">317. Tears And Rain - James Blunt</a></li>
+<li><a href="#song-tears_in_heaven_eric_clapton">318. Tears In Heaven - Eric Clapton</a></li>
+<li><a href="#song-thatll_be_the_day_buddy_holly">319. That&#x27;ll Be The Day - Buddy Holly</a></li>
+<li><a href="#song-the_boxer_simon_garfunkel">320. The Boxer - Simon &amp; Garfunkel</a></li>
+<li><a href="#song-the_funeral_band_of_horses">321. The Funeral - Band of Horses</a></li>
+<li><a href="#song-the_last_resort_eagles">322. The Last Resort - Eagles</a></li>
+<li><a href="#song-the_long_and_winding_road_the_beatles">323. The Long And Winding Road - The Beatles</a></li>
+<li><a href="#song-the_man_who_sold_the_world_nirvana">324. The Man Who Sold The World - Nirvana</a></li>
+<li><a href="#song-the_passenger_iggy_pop">325. The Passenger - Iggy Pop</a></li>
+<li><a href="#song-the_perfect_fan_backstreet_boys">326. The Perfect Fan - Backstreet Boys</a></li>
+<li><a href="#song-the_river_bruce_springsteen">327. The River - Bruce Springsteen</a></li>
+<li><a href="#song-the_sound_of_silence_simon_garfunkel">328. The Sound Of Silence - Simon &amp; Garfunkel</a></li>
+<li><a href="#song-the_times_they_are_a_changin_bob_dylan">329. The Times They Are A-Changin&#x27; - Bob Dylan</a></li>
+<li><a href="#song-the_weight_the_band">330. The Weight - The Band</a></li>
+<li><a href="#song-these_are_the_words_james_blunt">331. These Are The Words - James Blunt</a></li>
+<li><a href="#song-these_streets_paolo_nutini">332. These Streets - Paolo Nutini</a></li>
+<li><a href="#song-they_remind_me_too_much_of_you_elvis_presley">333. They Remind Me Too Much Of You - Elvis Presley</a></li>
+<li><a href="#song-things_dont_always_turn_out_that_way_the_calling">334. Things Don&#x27;t Always Turn Out That Way - The Calling</a></li>
+<li><a href="#song-this_years_love_david_gray">335. This Year&#x27;s Love - David Gray</a></li>
+<li><a href="#song-tie_a_yellow_ribbon_round_the_ole_oak_tree_tony_orlando_dawn">336. Tie A Yellow Ribbon Round The Ole Oak Tree - Tony Orlando &amp; Dawn</a></li>
+<li><a href="#song-tirando_balas_samurai">337. Tirando Balas - Samuraï</a></li>
+<li><a href="#song-tomame_o_dejame_nicho_hinojosa">338. Tómame O Déjame - Nicho Hinojosa</a></li>
+<li><a href="#song-total_eclipse_of_the_heart_bonnie_tyler">339. Total Eclipse Of The Heart - Bonnie Tyler</a></li>
+<li><a href="#song-treat_you_better_shawn_mendes">340. Treat You Better - Shawn Mendes</a></li>
+<li><a href="#song-try_p_nk">341. Try - P!nk</a></li>
+<li><a href="#song-trying_not_to_love_you_nickelback">342. Trying Not To Love You - Nickelback</a></li>
+<li><a href="#song-tu_el_unico_rey_tuyo">343. Tú El Único Rey - TUYO</a></li>
+<li><a href="#song-turnedo_ivan_ferreiro">344. Turnedo - Iván Ferreiro</a></li>
+<li><a href="#song-twist_and_shout_the_beatles">345. Twist And Shout - The Beatles</a></li>
+<li><a href="#song-two_of_us_the_beatles">346. Two Of Us - The Beatles</a></li>
+<li><a href="#song-un_beso_y_una_flor_nino_bravo">347. Un Beso Y Una Flor - Nino Bravo</a></li>
+<li><a href="#song-un_violinista_en_tu_tejado_melendi">348. Un Violinista En Tu Tejado - Melendi</a></li>
+<li><a href="#song-under_the_bridge_red_hot_chili_peppers">349. Under The Bridge - Red Hot Chili Peppers</a></li>
+<li><a href="#song-under_the_sea_the_little_mermaid">350. Under The Sea - The Little Mermaid</a></li>
+<li><a href="#song-undisclosed_desires_muse">351. Undisclosed Desires - Muse</a></li>
+<li><a href="#song-unintended_muse">352. Unintended - Muse</a></li>
+<li><a href="#song-uno_mas_los_delinquentes">353. Uno Más - Los Delinqüentes</a></li>
+<li><a href="#song-vincent_don_mclean">354. Vincent - Don McLean</a></li>
+<li><a href="#song-viva_la_vida_coldplay">355. Viva La Vida - Coldplay</a></li>
+<li><a href="#song-viviendo_sin_frenos_migue_benitez">356. Viviendo Sin Frenos - Migue Benítez</a></li>
+<li><a href="#song-vuelo_divan_du_don">357. Vuelo - Diván du Don</a></li>
+<li><a href="#song-vuelve_andres_suarez">358. Vuelve - Andrés Suárez</a></li>
+<li><a href="#song-waterloo_sunset_the_kinks">359. Waterloo Sunset - The Kinks</a></li>
+<li><a href="#song-we_are_the_world_usa_for_africa">360. We Are The World - USA for Africa</a></li>
+<li><a href="#song-we_three_kings_traditional">361. We Three Kings - Traditional</a></li>
+<li><a href="#song-we_will_rock_you_queen">362. We Will Rock You - Queen</a></li>
+<li><a href="#song-what_a_wonderful_world_louis_armstrong">363. What A Wonderful World - Louis Armstrong</a></li>
+<li><a href="#song-what_about_now_westlife">364. What About Now - Westlife</a></li>
+<li><a href="#song-when_you_say_nothing_at_all_ronan_keating">365. When You Say Nothing At All - Ronan Keating</a></li>
+<li><a href="#song-white_horse_taylor_swift">366. White Horse - Taylor Swift</a></li>
+<li><a href="#song-wild_world_cat_stevens">367. Wild World - Cat Stevens</a></li>
+<li><a href="#song-wish_you_were_here_pink_floyd">368. Wish You Were Here - Pink Floyd</a></li>
+<li><a href="#song-with_a_little_help_from_my_friends_the_beatles">369. With A Little Help From My Friends - The Beatles</a></li>
+<li><a href="#song-with_god_on_our_side_bob_dylan">370. With God On Our Side - Bob Dylan</a></li>
+<li><a href="#song-with_or_without_you_u2">371. With Or Without You - U2</a></li>
+<li><a href="#song-woman_john_lennon">372. Woman - John Lennon</a></li>
+<li><a href="#song-wonderful_tonight_eric_clapton">373. Wonderful Tonight - Eric Clapton</a></li>
+<li><a href="#song-wonderwall_oasis">374. Wonderwall - Oasis</a></li>
+<li><a href="#song-words_of_love_the_beatles">375. Words Of Love - The Beatles</a></li>
+<li><a href="#song-working_class_hero_john_lennon">376. Working Class Hero - John Lennon</a></li>
+<li><a href="#song-ya_nadie_te_quiere_los_delinquentes">377. Ya Nadie Te Quiere - Los Delinqüentes</a></li>
+<li><a href="#song-year_of_the_cat_al_stewart">378. Year Of The Cat - Al Stewart</a></li>
+<li><a href="#song-yellow_coldplay">379. Yellow - Coldplay</a></li>
+<li><a href="#song-yellow_submarine_the_beatles">380. Yellow Submarine - The Beatles</a></li>
+<li><a href="#song-yesterday_the_beatles">381. Yesterday - The Beatles</a></li>
+<li><a href="#song-ymca_village_people">382. YMCA - Village People</a></li>
+<li><a href="#song-you_cant_always_get_what_you_want_the_rolling_stones">383. You Can&#x27;t Always Get What You Want - The Rolling Stones</a></li>
+<li><a href="#song-you_needed_me_anne_murray">384. You Needed Me - Anne Murray</a></li>
+<li><a href="#song-you_raise_me_up_josh_groban">385. You Raise Me Up - Josh Groban</a></li>
+<li><a href="#song-youre_beautiful_james_blunt">386. You&#x27;re Beautiful - James Blunt</a></li>
+<li><a href="#song-youve_got_a_friend_in_me_toy_story">387. You&#x27;ve Got A Friend In Me - Toy Story</a></li>
+</ul>
+</details>
+</section>
+
+<main class="songs">
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+<div style="height:1900px;margin:24px 0;background:#eee;border:1px solid #ccc"></div>
+</main>
+
+<dialog id="print-dialog" class="print-dialog">
+  <form method="dialog">
+    <h3>Print settings</h3>
+    <label>Columns:
+      <select name="columns">
+        <option value="1">1 column</option>
+        <option value="2">2 columns</option>
+      </select>
+    </label>
+    <label>Chords:
+      <select name="chords">
+        <option value="show">Show chords</option>
+        <option value="hide">Hide chords</option>
+      </select>
+    </label>
+    <div class="dialog-buttons">
+      <button value="cancel">Cancel</button>
+      <button value="print">Print PDF</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- This book's settings (book.yaml) for the scripts below -->
+
+<!-- Scripts from web/js/, core.js first -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+let lastY = scrollY, bigAt = -1e9, touching = false;
+addEventListener("touchstart", () => { touching = true; }, { passive: true });
+addEventListener("touchend", () => { touching = false; }, { passive: true });
+addEventListener("touchcancel", () => { touching = false; }, { passive: true });
+addEventListener("scroll", () => {
+    const now = performance.now();
+    if (!touching && lastY - scrollY > 2 * innerHeight) {
+        if (now - bigAt < 300) scrollTo(0, 0);
+        bigAt = now;
+    }
+    lastY = scrollY;
+}, { passive: true });
+</script><div style="position:fixed;bottom:0;left:0;z-index:99;background:red;color:#fff;padding:2px 6px">i</div></body>
+</html>
