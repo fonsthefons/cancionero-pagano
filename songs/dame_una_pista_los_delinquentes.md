@@ -52,8 +52,10 @@ C             G            D
 que van detras deti para compartir mi feliciidad
       G         D           Am
 los ratitos ke pase bajo tu ombliigo
-           C             G             D
-donde las nubes van y los sueños son ciudades de gas
+           C             G
+donde las nubes van y los
+             D
+sueños son ciudades de gas
    Em
 el amor no debe tener tiempo
      F

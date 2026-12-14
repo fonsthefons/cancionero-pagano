@@ -32,8 +32,10 @@ No tomorrow, no tomorrow
 
 Em                     A                      Em
    And I find it kinda funny, I find it kinda sad
-                        A                            Em
-The dreams in which I'm dying are the best I've ever had
+                        A
+The dreams in which I'm dying
+                       Em
+are the best I've ever had
                   A                           Em
 I find it hard to tell you, I find it hard to take
                    A
@@ -62,8 +64,10 @@ Look right through me, look right through me
 
 Em                     A                      Em
    And I find it kinda funny, I find it kinda sad
-                        A                            Em
-The dreams in which I'm dying are the best I've ever had
+                        A
+The dreams in which I'm dying
+                       Em
+are the best I've ever had
                   A                           Em
 I find it hard to tell you, I find it hard to take
                    A

@@ -40,8 +40,10 @@ So high that I could almost see eternity
       D7             G       B7
 You needed me; you needed me
 
-       Em                G/D              C              G/B
-And I can't believe it's you; I can't be-lieve it's true
+       Em                G/D
+And I can't believe it's you;
+            C              G/B
+I can't be-lieve it's true
    Am7     C/D               G   B7
 I needed you, and you were there
           Em               G/D

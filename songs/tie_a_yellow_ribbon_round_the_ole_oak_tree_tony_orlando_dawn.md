@@ -16,10 +16,14 @@ C                             Em
 I'm comin' home, I've done my time
          Gm               A7           Dm
 Now I've got to know what is and isn't mine
-                   Fm             C               Am
-If you received my letter tellin' you I'd soon be free
-D7                               Fm6               G7
-Then you'll know just what to do if you still want me
+                   Fm
+If you received my letter
+        C               Am
+tellin' you I'd soon be free
+D7                               Fm6
+Then you'll know just what to do if
+               G7
+you still want me
 Fm6               G7
 If you still want me
 
@@ -34,17 +38,23 @@ I'll stay on the bus, forget about us
 Am               A
 Put the blame on me
 
-   Dm7           Fm6           D7        G7      C     (Am Dm G7)
-If I don't see a yellow ribbon round the ole oak tree
+   Dm7           Fm6           D7
+If I don't see a yellow ribbon round
+    G7      C     (Am Dm G7)
+the ole oak tree
 
 C                           Em
 Bus driver, please look for me
          Gm               A7               Dm
 'Cause I couldn't bear to see what I might see
-                    Fm            C                  Am
-I'm really still in prison and my love she holds the key
-D7                              Fm6            G7
-A simple yellow ribbon's what I need to set me free
+                    Fm
+I'm really still in prison
+       C                  Am
+and my love she holds the key
+D7
+A simple yellow ribbon's
+       Fm6            G7
+what I need to set me free
 Fm6                  G7
 I wrote and told her please
 
@@ -59,8 +69,10 @@ I'll stay on the bus, forget about us
 Am               A
 Put the blame on me
 
-   Dm7           Fm6           D7        G7      C     (Em Dm G7)
-If I don't see a yellow ribbon round the ole oak tree
+   Dm7           Fm6           D7
+If I don't see a yellow ribbon round
+    G7      C     (Em Dm G7)
+the ole oak tree
 
 Am Dm G7
 
@@ -69,12 +81,20 @@ C  Em  Gm  A A7  Dm
 
 (slower, single appregios)
 
-        Dm7               Fm6            C               A7
-Now the whole damn bus is cheerin' and I can't believe I see
-C (normal tempo) Dm7            Fm6                D7  G7  C    Em Gm A Dm
-A                hundred yellow ribbons 'round the ole oak tree
+        Dm7               Fm6
+Now the whole damn bus is cheerin'
+      C               A7
+and I can't believe I see
+C (normal tempo) Dm7
+Fm6                D7  G7  C    Em Gm A Dm
+A                hundred yellow
+ribbons 'round the ole oak tree
 
-C                                     Em
-Tie a ribbon 'round the ole oak tree, tie a ribbon 'round the ole oak tree
-Gm                                    A                                    Dm
-Tie a ribbon 'round the ole oak tree, tie a ribbon 'round the ole oak tree
+C
+Tie a ribbon 'round the ole oak tree,
+Em
+tie a ribbon 'round the ole oak tree
+Gm
+Tie a ribbon 'round the ole oak tree,
+A                                    Dm
+tie a ribbon 'round the ole oak tree

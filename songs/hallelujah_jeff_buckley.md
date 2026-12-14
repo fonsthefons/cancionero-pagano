@@ -25,8 +25,10 @@ The minor fall and the major lift
     G               E7          Am
 The baffled king composing hallelujah
 
-     F           Am          F           C    G   C      Am C Am
-Hallelujah, hallelujah, hallelujah, hallelu-u-u-u-jah ....
+     F           Am          F
+Hallelujah, hallelujah, hallelujah,
+     C    G   C      Am C Am
+hallelu-u-u-u-jah ....
 
            C                        Am
 Well, your faith was strong but you needed proof
@@ -41,13 +43,16 @@ She broke your throne and she cut your hair
     G                  E7            Am
 And from your lips she drew the hallelujah
 
-     F           Am          F           C    G   C      Am C Am
-Hallelujah, hallelujah, hallelujah, hallelu-u-u-u-jah ....
+     F           Am          F
+Hallelujah, hallelujah, hallelujah,
+     C    G   C      Am C Am
+hallelu-u-u-u-jah ....
 
 C               Am
 Baby, I've been here before
      C                       Am
-I've seen this room and I've walked this floor, you know
+I've seen this room and I've walked
+this floor, you know
   F                    G      C          G
 I used to live alone before I knew you
      C                     F      G
@@ -57,8 +62,10 @@ And love is not a victory march
        G               E7          Am
 It's a cold and it's a broken hallelujah
 
-     F           Am          F           C    G   C      Am C Am
-Hallelujah, hallelujah, hallelujah, hallelu-u-u-u-jah ....
+     F           Am          F
+Hallelujah, hallelujah, hallelujah,
+     C    G   C      Am C Am
+hallelu-u-u-u-jah ....
 
             C                   Am
 Well, there was a time when you let me know
@@ -73,8 +80,10 @@ And the holy dove was moving too
     G               E7            Am
 And every breath we drew was hallelujah
 
-     F           Am          F           C    G   C      Am C Am
-Hallelujah, hallelujah, hallelujah, hallelu-u-u-u-jah ....
+     F           Am          F
+Hallelujah, hallelujah, hallelujah,
+     C    G   C      Am C Am
+hallelu-u-u-u-jah ....
 
       C               Am
 Well, maybe there's a God above
@@ -89,11 +98,17 @@ It's not somebody who's seen the light
        G               E7          Am
 It's a cold and it's a broken hallelujah
 
-     F           Am          F           C    G
-Hallelujah, hallelujah, hallelujah, hallelu-u-u-u ....
-     F           Am          F           C    G
-Hallelujah, hallelujah, hallelujah, hallelu-u-u-u ....
-     F           Am          F               C     G    F    Am   F   Am
-Hallelujah, hallelujah, hallelujah, hallelu-u-u-u-u-u-u-u-u-u-u-u-u-u-u-u-ujah ....
+     F           Am
+Hallelujah, hallelujah,
+     F           C    G
+hallelujah, hallelu-u-u-u ....
+     F           Am
+Hallelujah, hallelujah,
+     F           C    G
+hallelujah, hallelu-u-u-u ....
+     F           Am          F
+Hallelujah, hallelujah, hallelujah,
+         C     G    F    Am   F   Am
+hallelu-u-u-u-u-u-u-u-u-u-u-u-u-u-u-u-ujah ....
      F   G     C
 Halleluuuuuuujah

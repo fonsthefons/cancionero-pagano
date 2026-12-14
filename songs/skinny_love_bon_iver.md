@@ -21,8 +21,10 @@ Am             C
 Pour a little salt, we were never here
         Am          C
 My, my, my, my, my, my, my, my
-               D6sus2                       Am    Fmaj7/C
-Staring at the sink of blood and crushed veneer
+               D6sus2
+Staring at the sink
+                        Am    Fmaj7/C
+of blood and crushed veneer
 
 Am        C
 I tell my love to wreck it all
@@ -56,8 +58,10 @@ Am            C
 Suckle on the hope in light brassiere
         Am          C
 My, my, my, my, my, my, my, my
-               D6sus2                 Am    Fmaj7/C
-Sullen load is full; so slow on the split
+               D6sus2
+Sullen load is full;
+                 Am    Fmaj7/C
+so slow on the split
 
       C
 And I told you to be patient

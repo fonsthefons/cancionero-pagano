@@ -19,7 +19,9 @@ Db|--2----2---0----2---3---0---0----|
 Ab|--0----3--------2---3---2---2----|
 Eb|----------------0---1---3--------|
 
-Tempo = 63 bpm, instrumental sections divided into bars of 4/4, except one 2/4 bar of G on intro.
+Tempo = 63 bpm,
+instrumental sections divided into bars of 4/4,
+except one 2/4 bar of G on intro.
 
 Am* - play open A string, Am implied
 
@@ -48,8 +50,10 @@ F           G     Am
   Don't you cry tonight, I still love you baby
 F           G     Am
   Don't you cry tonight
-F           G     C                G/B     Am       G
-  Don't you cry tonight, there's a heaven above you baby
+F           G     C
+  Don't you cry tonight,
+          G/B     Am       G
+there's a heaven above you baby
 F               G     Am
   And don't you cry tonight
 
@@ -74,8 +78,10 @@ F               G     Am
   And don't you cry tonight
 F           G     Am
   Don't you cry tonight
-F           G     C                G/B     Am       G
-  Don't you cry tonight, there's a heaven above you baby
+F           G     C
+  Don't you cry tonight,
+          G/B     Am       G
+there's a heaven above you baby
 F               G     Am
   And don't you cry tonight
 
@@ -105,8 +111,10 @@ F               G     Am
   And don't you cry tonight
 F               G     Am
   And don't you cry tonight
-F               G     C               G/B     Am       G
-  And don't you cry tonight there's a heaven above you baby
+F               G     C
+  And don't you cry tonight
+          G/B     Am       G
+there's a heaven above you baby
 F               G
   And don't you cry
 F                G        F

@@ -30,8 +30,10 @@ The day you took my hand.
 
 A   Aaug                      Bm
 And, yes, I know how lonely life can be.
-  D                             A
-The shadows follow me, and the night won't set me free.
+  D
+The shadows follow me,
+         A
+and the night won't set me free.
    F#m                     Bm
 But I don't let the evening get me down
 E                   A
@@ -59,8 +61,10 @@ That is my belief.
 
 A                       Bm
 And, yes, I know how loveless life can be.
-      E                         A
-The shadows follow me, and the night won't set me free.
+      E
+The shadows follow me,
+         A
+and the night won't set me free.
     F#m               Bm
 But I don't let the evening bring me down
       E              A

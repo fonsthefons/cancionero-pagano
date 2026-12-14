@@ -39,7 +39,8 @@ Just tryin' to kill the pain, oh yeah
     F
 But lovers always come and lovers always go
     Dm                                      C
-And no one's really sure who's lettin' go today, walkin' away
+And no one's really sure who's lettin' go today,
+walkin' away
    F
 If we could take the time to lay it on the line
         Dm
@@ -116,4 +117,5 @@ Cm                              G
 F                          Eb
   Don't you think that you need someone
 Ab           Bb            C5
-   Everybody needs somebody. You're not the only one.  You're not the only one.
+   Everybody needs somebody.
+You're not the only one.  You're not the only one.

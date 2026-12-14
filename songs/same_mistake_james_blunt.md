@@ -12,17 +12,21 @@ song_tags:
 Intro:
 G C Em D G C D Dsus4
 
-G                                                           Em
- Saw the world turning in my sheets and once again I cannot sleep
-                                                                  C
-Walk out the door and up the street; look at the stars beneath my feet
+G
+ Saw the world turning in my sheets
+                        Em
+and once again I cannot sleep
+Walk out the door and up the street;
+                             C
+look at the stars beneath my feet
                                             G
 Remember rights that I did wrong, so here I go
 
                                          Em
 Hello, hello. There is no place I cannot go.
-                                                 C
-My mind is muddy but my heart is heavy.  Does it show?
+My mind is muddy but my heart is heavy.
+        C
+Does it show?
                                           G
 I lose the track that loses me, so here I go.
 
@@ -32,10 +36,13 @@ Em
 C
  Aah-ooo-ooo-ooo-ooo-oooh
 
-G                                                              Em
- And so I sent some men to fight, and one came back at dead of night.
-                                                  C
-Said he'd seen my enemy. Said he looked just like me,
+G
+ And so I sent some men to fight,
+                             Em
+and one came back at dead of night.
+Said he'd seen my enemy.
+                         C
+Said he looked just like me,
                                       G
 So I set out to cut myself and here I go.
 
@@ -56,10 +63,13 @@ C                   Em
 
 Aah-ooo-ooo-ooo-ooo-oooh
 
-G                                                            Em
- And maybe someday we will meet, and maybe talk and not just speak
-                                                       C
-Don't buy the promises 'cause, there are no promises I keep
+G
+ And maybe someday we will meet,
+                            Em
+and maybe talk and not just speak
+Don't buy the promises 'cause,
+                        C
+there are no promises I keep
                                          G
 And my reflection troubles me, so here I go
 

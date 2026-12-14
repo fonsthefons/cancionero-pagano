@@ -15,8 +15,10 @@ Em            D        G        A
 You're not a ship to carry my life
          Am           Em      D            Em
 You are nailed to my love in many lonely nights
-      Em               D             G           A
-I've strayed from the cottages and found myself here
+      Em               D
+I've strayed from the cottages
+      G           A
+and found myself here
        Am        Em        D                Em
 For I need your love your love protects my fears
 
@@ -37,8 +39,10 @@ Did you paint your smile on, well I said I knew
 That my reason for living was for loving you
         Em          D         G            A
 We're related in feeling but you're high above
-        Am              Em               D         Em
-You're pure and you're gentle with the grace of a dove
+        Am              Em
+You're pure and you're gentle
+           D         Em
+with the grace of a dove
 
        G
 And I wonder sometimes and I know I'm unkind

@@ -13,8 +13,10 @@ Intro:
    G    C/G       G    C/G       G    C/G
 |  /  /  /  /  |  /  /  /  /  |  /  /  /  /  |
 
-G               Am7      D7                  G  D/F#
-I don't want to ride the milk train anymore,
+G               Am7      D7
+I don't want to ride the milk
+               G  D/F#
+train anymore,
 Emadd9            Am7      B7                   Em
 I'll go to bed at nine and waken with the dawn,
 Em7/D     Cmaj7              G
@@ -77,12 +79,16 @@ For my true love is gone
 And when I have no dreams to give you any - more,
 G  D/F#      Emadd9          Am7
         I'll light a blazing fire,
-    B7              Em  Em7/D   Cmaj7           G
-And wait within the door ...and throw my life a- way,
+    B7              Em  Em7/D
+And wait within the door
+       Cmaj7           G
+...and throw my life a- way,
          D/F#  Em7            N.C.      Bm
 'I won - der   why!' they all will say-----,
-Am7                                D9/F# N.C.      G
-   Now I lay me down to sleep for- ever  and a day
+Am7
+   Now I lay me down
+              D9/F# N.C.      G
+to sleep for- ever  and a day
 
 Am7                  A7
     Pass the tea and sympathy,
@@ -96,8 +102,10 @@ Who best sur - vived the life they've lead,
 It's a long, long time 'til morning,
 A7sus4                      A7
         So build your fires high,
-G       D/F#   Em      Cmaj7       D7           Bb6
-  Now I lay me down to sleep for - ever by your side
+G       D/F#   Em      Cmaj7
+  Now I lay me down to sleep
+      D7           Bb6
+for - ever by your side
 
    C               G    C/G       G
 |  /  /  /  /  |   /  /  /  /  |  /  ||

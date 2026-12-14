@@ -21,10 +21,14 @@ Buscando una extensión, un lugar para pisar
 Bm7                              Em
 Terreno donde enchufar el magnetófono
 
-C                   G Bm7                  Em
-Que cositas imaginables, quieren descender del aire
-C                    G    Bm7                   Em
-Este mundo es una lavadora, dando vueltas a todas horas
+C                   G Bm7
+Que cositas imaginables,
+                  Em
+quieren descender del aire
+C                    G    Bm7
+Este mundo es una lavadora,
+                    Em
+dando vueltas a todas horas
           Am
 Menos tuuuuu...
 
@@ -41,8 +45,10 @@ donde los niños
      D       Bm7     Em
 no llevan disfraz ni traje
 
-        Am                        D
-Yo tambien me tropece, con los escombros de la ciuda
+        Am
+Yo tambien me tropece,
+           D
+con los escombros de la ciuda
          Bm7                        Em
 pero quise coger el control sin retroceder
        Am                  D
@@ -50,10 +56,14 @@ y florezco un poco mas cada vez que voy a cantar
   Bm7                      Em
 cojo carrerilla y salto el baden
 
-     C                   G Bm7                  Em
-porque la vida es un detalle con mas secretos que el potaje
-C                    G    Bm7                   Em
-hay gente con dinero que solo quieren rascar el cielo
+     C                   G Bm7
+porque la vida es un detalle
+                   Em
+con mas secretos que el potaje
+C                    G
+hay gente con dinero que
+ Bm7                   Em
+solo quieren rascar el cielo
          Am
 Como tuuuuu...
 
@@ -70,8 +80,10 @@ donde los niños
      D      Bm7     Em
 no llevan disfraz ni traje
 
-C                   D              Bm7              Em
-Si no juego otra partida, si me persiguen, si hay gravilla
+C                   D
+Si no juego otra partida,
+         Bm7              Em
+si me persiguen, si hay gravilla
 C           D              Bm7              Em
 Yo me amarro los cordones  y empiezo a correr
 C           D              Bm7              Em
@@ -99,12 +111,15 @@ Voy rulando por mi sed con las tuercas oxidas
   Bm7                          Em
 He visto un aguila sin poder volar
        Am                          D
-Que mas da si la tempestad o si las ratas de la basura
+Que mas da si la tempestad o si las
+ratas de la basura
      Bm7                          Em
 Que mas da si tengo un perro en la luna
 
-        C           G         Bm7          Em
-Si esta musica que suena desde el fondo de mi cueva
+        C           G
+Si esta musica que suena
+     Bm7          Em
+desde el fondo de mi cueva
    C            G     Bm7              Em
 Espanta a los señores de corbata y condiciones
     Am

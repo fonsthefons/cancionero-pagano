@@ -13,8 +13,10 @@ Intro:
 
 E                    C#m
  Did I disappoint you, or let you down?
-A                                          B
- Should I be feeling guilty, or let the judges frown?
+A
+ Should I be feeling guilty,
+              B
+or let the judges frown?
 E                      C#m
  'Cos I saw the end, before we'd begun
        G#m                         A             B
@@ -47,17 +49,23 @@ A             B         E
 
                  C#m
 Goodbye my lover, goodbye my friend,
-A                                B                E
- You have been the one, you have been the one for me.
+A
+ You have been the one,
+         B                E
+you have been the one for me.
                 C#m
 Goodbye my lover, goodbye my friend,
-A                                B                E
- You have been the one, you have been the one for me.
+A
+ You have been the one,
+         B                E
+you have been the one for me.
 
 E              C#m
  I am a dreamer, but when I wake,
-A                                   B
- You can't break my spirit, it's my dreams you take,
+A
+ You can't break my spirit,
+        B
+it's my dreams you take,
 E                  C#m
  And as you move on, remember me,
 G#m                     A          B
@@ -82,28 +90,40 @@ A         B             E
 
                 C#m
 Goodbye my lover, goodbye my friend,
-A                                B                E
- You have been the one, you have been the one for me.
+A
+ You have been the one,
+         B                E
+you have been the one for me.
                 C#m
 Goodbye my lover, goodbye my friend,
-A                                B                E
- You have been the one, you have been the one for me.
+A
+ You have been the one,
+         B                E
+you have been the one for me.
 
 E   A   E   B
 
-A             B                 C#m      G#m
- And I still, hold your hand in mine, in mine when I'm asleep
-A            C#m             G#m            A               B
- And I will, bear my soul in time, when I'm kneeling at your feet.
+A             B                 C#m
+ And I still, hold your hand in mine,
+   G#m
+in mine when I'm asleep
+A            C#m             G#m
+ And I will, bear my soul in time,
+         A               B
+when I'm kneeling at your feet.
 
 E                C#m
  Goodbye my lover, goodbye my friend,
-A                                B                E
- You have been the one, you have been the one for me.
+A
+ You have been the one,
+         B                E
+you have been the one for me.
                 C#m
 Goodbye my lover, goodbye my friend,
-A                                B                E
- You have been the one, you have been the one for me.
+A
+ You have been the one,
+         B                E
+you have been the one for me.
 
                    C#m
 I'm so hollow, baby, I'm so hollow

@@ -57,8 +57,10 @@ Will you lay yourself down and dig your grave
             F    Am           G     C
 Or will you rail against your dying day
 
-C                                         F       C
-And when we looked outside, couldn't even see the sky
+C
+And when we looked outside,
+              F       C
+couldn't even see the sky
                                     F   C
 How do you pay the rent, is it your parents
       Am        G     F           C

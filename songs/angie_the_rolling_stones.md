@@ -20,23 +20,33 @@ E|-----|
 
 E7  G F C
 
-Am      E7       G               F               C
-  Angie,  Angie, when will those clouds all disappear?
+Am      E7
+  Angie,  Angie,
+G               F               C
+when will those clouds all disappear?
 Am    E7       G             F            C
 Angie,  Angie, where will it lead us from here?
-        G                          Dm           Am
-With no loving in our souls and no money in our coats
+        G
+With no loving
+                    Dm           Am
+in our souls and no money in our coats
 C          F              G
  You can't say we're satisfied
     Am    E7       G         F            C
 But Angie,  Angie, you can't say we never tried
 
-Am            E7         G            F                 C
-Angie, you're beautiful, but ain't it time we said good-bye?
-Am             E7        G        F                   C
-Angie, I still love you, remember all those nights we cried?
-        G                                 Dm           Am
-All the dreams we held so close seemed to all go up in smoke
+Am            E7
+Angie, you're beautiful,
+G            F                 C
+but ain't it time we said good-bye?
+Am             E7
+Angie, I still love you,
+G        F                   C
+remember all those nights we cried?
+        G
+All the dreams
+                           Dm           Am
+we held so close seemed to all go up in smoke
 C       F               G
  Let me whisper in your ear:
 Am    E7       G             F            C
@@ -45,8 +55,10 @@ Angie,  Angie, where will it lead us from here?
 Am  E7  G F C
 Am  E7  G F C
 
-    G                               Dm                 Am
-Oh, Angie, don't you weep, all your kisses still taste sweet
+    G
+Oh, Angie, don't you weep,
+         Dm                 Am
+all your kisses still taste sweet
 C            F               G
  I hate that sadness in your eyes
     Am    E7       G        F                 C
@@ -54,8 +66,10 @@ But Angie,  Angie, ain't it time we said good-bye?
 
 Am  E7  G F C
 
-        G                          Dm           Am
-With no loving in our souls and no money in our coats
+        G
+With no loving
+                    Dm           Am
+in our souls and no money in our coats
 C          F              G
  You can't say we're satisfied
 

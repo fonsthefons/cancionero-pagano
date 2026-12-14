@@ -32,12 +32,16 @@ Just our hands clasped so tight
          F                   C
 Waiting for, the hint of a spark
 
-   Dm                 F               Bb            F   C
-If heaven and hell decide, that they both are satisfied
+   Dm                 F
+If heaven and hell decide,
+           Bb            F   C
+that they both are satisfied
   Dm             F               C (bar chord)
 Illuminate the "no's", on their vacancy signs
-   Dm                   F               A       Dm   C
-If there's no one beside you, when your soul embarks
+   Dm                   F
+If there's no one beside you,
+          A       Dm   C
+when your soul embarks
      Bb           Bbm           F*
 Then I'll follow you into the dark
 
@@ -50,17 +54,23 @@ I got my knuckles bruised
       F        C
 By a lady in black
 
-      F*                    Dm                         Bb
-And I held my tongue as she told me, "son, fear is the heart of love."
+      F*                    Dm
+And I held my tongue as she told me,
+                  Bb
+"son, fear is the heart of love."
       F          C
 So I never went back
 
-   Dm                 F               Bb            F   C
-If heaven and hell decide, that they both are satisfied
+   Dm                 F
+If heaven and hell decide,
+           Bb            F   C
+that they both are satisfied
   Dm             F               C (bar chord)
 Illuminate the "no's", on their vacancy signs
-   Dm                   F               A       Dm   C
-If there's no one beside you, when your soul embarks
+   Dm                   F
+If there's no one beside you,
+          A       Dm   C
+when your soul embarks
      Bb           Bbm           F*
 Then I'll follow you into the dark
 
@@ -74,15 +84,21 @@ And the soles of your shoes
 Are all worn down, the time for sleep is now
                     Bb
 But it's nothing to cry about
-               F               C           Dm          Bbm
-Because we'll hold each other soon, in the blackest of rooms
+               F               C
+Because we'll hold each other soon,
+       Dm          Bbm
+in the blackest of rooms
 
-   Dm                 F               Bb            F   C
-If heaven and hell decide, that they both are satisfied
+   Dm                 F
+If heaven and hell decide,
+           Bb            F   C
+that they both are satisfied
   Dm             F               C (bar chord)
 Illuminate the "no's", on their vacancy signs
-   Dm                   F               A       Dm   C
-If there's no one beside you, when your soul embarks
+   Dm                   F
+If there's no one beside you,
+          A       Dm   C
+when your soul embarks
      Bb           Bbm           F  **  Dm
 Then I'll follow you into the dark
      Bb           Bbm              F

@@ -26,15 +26,19 @@ I met a girl crazy for me
 E     A    E           A
 Met a boy, cute as can be
 
-D      G    A         B         Em         A      D
-Summer days driftin' away, to uh-oh those summer nights
+D      G    A         B
+Summer days driftin' away,
+     Em         A      D
+to uh-oh those summer nights
 
  D
 
 D       G              E             A        D
 Tell me more, tell me more, did you get very far?
-D       G               E              A         D
-Tell me more, tell me more, like, does he have a car?
+D       G               E
+Tell me more, tell me more,
+           A         D
+like, does he have a car?
 
  D       G           A           G-A-G
 
@@ -47,15 +51,21 @@ I saved her life, she nearly drowned
 E         A    E          A
 He showed off, splashing around
 
-D      G    A            B          Em      A      D
-Summer sun, something's begun, but uh-oh those summer nights
+D      G    A            B
+Summer sun, something's begun,
+     Em      A      D
+but uh-oh those summer nights
 
  D
 
-D       G              E            A             D
-Tell me more, tell me more, was it love at first sight?
-D       G              E            A        D
-Tell me more, tell me more, did she put up a fight?
+D       G              E
+Tell me more, tell me more,
+        A             D
+was it love at first sight?
+D       G              E
+Tell me more, tell me more,
+        A        D
+did she put up a fight?
 
  D           G           A           G-A-G
 
@@ -70,15 +80,21 @@ We made out under the dock
 E         A   E         A
 We stayed up 'til ten o'clock
 
-D      G     A            B            Em        A      D
-Summer fling don't mean a thing, but uh-oh those summer nights
+D      G     A            B
+Summer fling don't mean a thing,
+      Em        A      D
+but uh-oh those summer nights
 
  D#
 
-D#      G#            F             A#          D#
-Tell me more, tell me more, but you don't gotta brag
-D#      G#            F              A#            D#
-Tell me more, tell me more, cause he sounds like a drag
+D#      G#            F
+Tell me more, tell me more,
+        A#          D#
+but you don't gotta brag
+D#      G#            F
+Tell me more, tell me more,
+         A#            D#
+cause he sounds like a drag
 
       D#     G#          Bb          G#-Bb-G#
 
@@ -100,10 +116,14 @@ but uh-oh those summer nights
 
  E
 
-E       A             F#               B            E
-Tell me more, tell me more, how much dough did he spend?
-E       A             F#              B        E
-Tell me more, tell me more, could she get me a friend?
+E       A             F#
+Tell me more, tell me more,
+           B            E
+how much dough did he spend?
+E       A             F#
+Tell me more, tell me more,
+          B        E
+could she get me a friend?
 
 G|--------------------------------------------------|
 D|-----------5----5---7------7--------5--7---5------|
@@ -128,15 +148,19 @@ G|---------------------------------------------------------------|
 D|--------9------7-------------4--------------5-----7------------|
 A|-5-------------------------------------------------------------|
 E|---------------------------------------------------------------|
-  Summer dreams ripped at the seams, but oh, those summer nights
+  Summer dreams ripped at the seams,
+but oh, those summer nights
 
         G             D
 Tell me more, tell me more.
 
 Well what's above should be correct.
-And now some BAD RIFFS. Most of this below is BAD, but some might be (and is)
-good. Play this below, if have unused spare guitar. There's only little
-slight appearence of rythm in this below. Make out rythm using words.
+And now some BAD RIFFS. Most of this below is BAD,
+but some might be (and is)
+good. Play this below,
+if have unused spare guitar. There's only little
+slight appearence of rythm in this below.
+Make out rythm using words.
 
 Intro:
 
@@ -156,13 +180,15 @@ G|-----------------------------------------------------------------------|
 D|-----4------5----7--4--7---7/9----4--4-------5----4-------4---4/5---4--|
 A|-5------5--------------------------------5-------------5---------------|
 E|-----------------------------------------------------------------------|
-   I met a   girl crazy for me        Met a   girl cute as can be
+   I met a   girl crazy for
+me        Met a   girl cute as can be
 
 G|------------------------------------------------------------------------|
 D|-12--7---7/9---7--9-----7-4----(4)--9--7--5-----2--9---7--9-7-----------|
 A|---------------------------------------------------------------5--------|
 E|------------------------------------------------------------------------|
-  Sum-mer days  driftin' a-way   to  th-ose  nights
+  Sum-mer days  driftin' a-way
+to  th-ose  nights
 
 G|-----------------------------------------------------------------------|
 D|-----------------------------------------------------------------------|
@@ -174,13 +200,15 @@ G|-----------------------------------------------------------------------|
 D|-7----7---7/9---9----9---9-----9---9---7---9-7--4----------------------|
 A|-----------------------------------------------------------------------|
 E|-----------------------------------------------------------------------|
-  Tell me  more, tell me  more, did you get very far
+  Tell me  more, tell me  more,
+did you get very far
 
 G|-----------------------------------------------------------------------|
 D|-7----7---7/9---9----9---9-----9----9----7--9----7-7/12----------------|
 A|-----------------------------------------------------------------------|
 E|-----------------------------------------------------------------------|
-  Tell me  more, tell me  more, like does he have a car
+  Tell me  more, tell me  more,
+like does he have a car
 
 G|------------------------------------------------------------------------|
 D|-4--4----------5--5---5--5/7--7--7---7--5--7--5-------------------------|
@@ -188,7 +216,8 @@ A|-------5---5-------------------------------------5----------------------|
 E|------------------------------------------------------------------------|
 
 A-h-a tu
-a-h-a  tu dub  a-h-a  tu du-beee  [Sung twice except in]
+a-h-a  tu dub  a-h-a  tu
+du-beee  [Sung twice except in]
  (A-h-a tu  dub a-h-a  tu dub  a-h-a  tu du-beee)
 
 D      G      A        G-A-G

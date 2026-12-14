@@ -51,8 +51,10 @@ Em                   C
 Las aceras recorrió como un duende de cartón,
 D                 Em
 perdido va por el mundo
-Em                                 C
-Si muchas noches se perdió en la hierba de otro jardín
+Em
+Si muchas noches se perdió
+        C
+en la hierba de otro jardín
 D                      Bm7
 fue le cegó  la mala tentación
 C                             Am
@@ -60,7 +62,8 @@ De seguir la letra y no tener cariño,
 B7
 de sentirse un bicho que no sabe adónde ir.
 C                        D
-Como un gusano en la pared que se arrastra sin querer
+Como un gusano en la pared
+que se arrastra sin querer
 Bm7                     Em
 siguiendo los pasos para volver a nacer
 C                        D

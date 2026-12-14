@@ -15,8 +15,10 @@ Em           A               D G D G      Em  A
 How can I tell you that I love  you, I love you
       D     G        D              G
 But I can't think of right words to say
-Em              A               D G    D        G
-I long to tell you that I am always thinking of you,
+Em              A
+I long to tell you
+             D G    D        G
+that I am always thinking of you,
     Em                 A
 I'm always thinking of you,
        D     G     D       G  D G D        G
@@ -41,8 +43,10 @@ Whoever I'm with I'm always,
 I'm always talking to you,
      Em            A
 I'm always talking to you,
-         D   G    D         G     D   G    D         G
-And I'm sad that you can't hear, Sad that you can't hear,
+         D   G    D         G
+And I'm sad that you can't hear,
+ D   G    D         G
+Sad that you can't hear,
      Em               A
 It always adds up to one thing, honey,
         D    G   D           G
@@ -50,10 +54,14 @@ When I look and you're not there.
 
 Em A D G D G  (x4)
 
-Em              A            D    G   D          G
-I need to know you, Need to feel my arms around you,
-Em               A              D    G   D    G
-Feel my arms surround you, Like sea around a shore,
+Em              A
+I need to know you,
+         D    G   D          G
+Need to feel my arms around you,
+Em               A
+Feel my arms surround you,
+     D    G   D    G
+Like sea around a shore,
 Em              A
 Each night and day I pray
     D    G   D            G
@@ -75,8 +83,10 @@ Em           A               D G D G      Em  A
 How can I tell you that I love  you, I love you
       D     G        D              G
 But I can't think of right words to say
-Em              A               D G    D        G
-I long to tell you that I am always thinking of you,
+Em              A
+I long to tell you
+             D G    D        G
+that I am always thinking of you,
     Em                 A
 I'm always thinking of you,
        D     G     D       G  D G D        G

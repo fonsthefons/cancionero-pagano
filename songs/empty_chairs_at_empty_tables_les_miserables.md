@@ -69,5 +69,7 @@ C#m
 What your sacrifice was for
                       F#m
 Empty chairs at empty tables
-           G#                 C#m       C#m7       C#m6       C#m
-Where my friends will sing no more.
+           G#
+Where my friends
+             C#m       C#m7       C#m6       C#m
+will sing no more.

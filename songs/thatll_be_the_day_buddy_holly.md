@@ -26,12 +26,15 @@ You say you're gonna leave, you know it's a lie
        A                        E7     A
 'Cause that'll be the day-ay-ay when I die
 
-          D                               A
-Well, you give me all your lovin' and your turtle dovin'
+          D
+Well, you give
+                           A
+me all your lovin' and your turtle dovin'
 D                                 A
 All your hugs and kisses and your   money too
      D                         A
-Well, you know you love me baby, still you tell me maybe
+Well, you know you love me baby,
+still you tell me maybe
 B                   E
 That some day well, I'll be blue
 
@@ -58,7 +61,8 @@ You say you're gonna leave, you know it's a lie
 'Cause that'll be the day-ay-ay when I die
 
      D                         A
-Well, when Cupid shot his dart, he shot it at your heart
+Well, when Cupid shot his dart,
+he shot it at your heart
 D                         A
   So if we ever part then I'll leave you
 D                            A

@@ -17,10 +17,13 @@ Em7 - 020033
 D - X00232
 A7sus4 - x02233
 
-Listen to the song to get an idea of how the chord change is...
+Listen to the song
+to get an idea of how the chord change is...
 
-for the main chord progressionits two strums of Cadd9, the second one quickly followed
-Em7 which changes slightly less quickly to D, then back in the same fasion
+for the main chord progressionits two strums
+of Cadd9, the second one quickly followed
+Em7 which changes slightly less quickly to D,
+then back in the same fasion
 
 like this
 
@@ -30,7 +33,8 @@ like this
 2---20--0---00-|
 3---32--0---02-|
 -----0-------0-|
-this is repeated three times, then it goes to G, then Em7, followed quickly by Cadd9 and
+this is repeated three times, then it goes to G,
+then Em7, followed quickly by Cadd9 and
 again in the same fasion
 
 3---3-33--3-|
@@ -46,9 +50,13 @@ When it gets to
 
 "How my heart gets torn"
 
-on "Heart" - it becomes rums of the chord, so for "Heart gets Torn, When That" its just
-of G, then the same for "Hurt gets thrown, Feeling", then its three strums of Asus7, to
-then back to Cadd9... then theres a short break in the music untill the next verse
+on "Heart" - it becomes rums of the chord,
+so for "Heart gets Torn, When That" its just
+of G, then the same for "Hurt gets thrown,
+Feeling", then its three strums of Asus7, to
+then back to Cadd9...
+then theres a short break in
+the music untill the next verse
 (about two or three bars)
 
 "Like you Can't go on" goes as follows

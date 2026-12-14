@@ -29,10 +29,14 @@ Gané mi fe, encontré a manué ...Rastafari de Jerez
 ---------5--7-----5--7--------------------
 ------7-----------------------------------
 
-Em                           F                 Em   F
-cateto mu discreto que no le falta libro ni papel
-Em                               F                Em  G
-Cuando le llega el hambre pinta to lo que quiere comé
+Em                           F
+cateto mu discreto que no le falta
+            Em   F
+libro ni papel
+Em                               F
+Cuando le llega el hambre pinta to
+               Em  G
+lo que quiere comé
 Em             G           Am
 Va por los rincones de Tarifa
                B7         Em
@@ -50,16 +54,20 @@ Dibuja tus sueños en el aire....abrub..
 ?cantando su oración
 
 Am        B7           Em
-Tiene un mapa en los pies (Se mira cuando duda de la vida)
+Tiene un mapa en los pies
+(Se mira cuando duda de la vida)
 C          B7       Am   B7        C           D
 Siempre acaba bien todo lo que empieza?
 
 G           D           Em
 Y la gente le dice a manué anda y camina derecho
 G               D            Em
-Búscalo, no importa donde esté nunca duerme bajo techo
-G              D           Em      B7         C     D         G        C
-Me enseñó la fuerza y el poder del arte de saber ganarle un pulso al tiempo
+Búscalo, no importa donde esté
+nunca duerme bajo techo
+G              D           Em      B7
+Me enseñó la fuerza y el poder del arte
+      C     D         G        C
+de saber ganarle un pulso al tiempo
 Am          D       B7
 Pirata del estrecho?
 
@@ -73,7 +81,8 @@ Pirata del estrecho?
 (Ahora sigue igual)
 
 Rumbo pa'la cuneta una mañana lo querían llevar
-Con el humo de su pipa dibujó un camino pa? escapar
+Con el humo de su pipa dibujó un camino pa?
+escapar
 Un paso de peatones por las nubes
 Y así manué pudo volar
 Sin carnet de identidad

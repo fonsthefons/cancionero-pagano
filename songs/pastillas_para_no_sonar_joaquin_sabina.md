@@ -93,8 +93,10 @@ E                   A
  dile a esa chica que no llame mas
 F#m      B            D
  y si protesta el corazon
-          A             E                         Bm
- en la farmacia puedes preguntar: (Señorita por favor)
+          A             E
+ en la farmacia puedes preguntar:
+                Bm
+(Señorita por favor)
 Bm         D           G          E
  ¿tiene pastillas para no soñar?
 
@@ -104,8 +106,10 @@ E                   A
  dile a esa chica que no llame mas
 F#m      B            D
  y si protesta el corazon
-          A             E                         Bm
- en la farmacia puedes preguntar: (Señorita por favor)
+          A             E
+ en la farmacia puedes preguntar:
+                Bm
+(Señorita por favor)
 Bm         D           G          E
  ¿tiene pastillas para no soñar?
 

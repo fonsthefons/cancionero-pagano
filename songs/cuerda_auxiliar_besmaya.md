@@ -27,10 +27,14 @@ Quiero darte todo pero siempre un poco más
  G                      F        G
 Aunque te conformes con mi debilidad
 
-  F                                   C                    G
-Siento que me puedo ahogar sino me lanzas la cuerda auxiliar
- F                         C                G                 F
-Y dime si seré capaz de cruzar el mar que nos separa sin naufragar
+  F                                   C
+Siento que me puedo ahogar sino me lanzas
+                 G
+la cuerda auxiliar
+ F                         C
+Y dime si seré capaz de cruzar
+             G                 F
+el mar que nos separa sin naufragar
 
 Am                      C
 Nunca he visto nada similar
@@ -41,24 +45,34 @@ Vienes a sacarme del ojo del huracán
 G                      F            G
 Aunque yo te acuse de ser la tempestad
 
-F                                   C                    G
-Siento que me puedo ahogar sino me lanzas la cuerda auxiliar
- F                         C                G                 F
-Y dime si seré capaz de cruzar el mar que nos separa sin naufragar
+F                                   C
+Siento que me puedo ahogar sino me lanzas
+               G
+la cuerda auxiliar
+ F                         C
+Y dime si seré capaz de cruzar
+             G                 F
+el mar que nos separa sin naufragar
 
 F                                    G       Am
 He encontrado morada en tus palabras y un hogar
 F                  G                 Am
 Solo, arrodillado frente un trozo de pan
-F                             G             Am          F             G
-Vengo a que me expliques la parábola en la cual me olvido de todo y me atrevo
+F                             G
+Vengo a que me expliques la parábola
+       Am          F             G
+en la cual me olvido de todo y me atrevo
 
 Con tu plan
 
-  F                                   C                    G
-Siento que me puedo ahogar sino me lanzas la cuerda auxiliar
- F                         C                G                 F
-Y dime si seré capaz de cruzar el mar que nos separa sin naufragar
+  F                                   C
+Siento que me puedo ahogar sino me lanzas
+                 G
+la cuerda auxiliar
+ F                         C
+Y dime si seré capaz de cruzar
+             G                 F
+el mar que nos separa sin naufragar
 
 F  G
 

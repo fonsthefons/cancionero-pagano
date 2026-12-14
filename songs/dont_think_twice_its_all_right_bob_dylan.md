@@ -33,8 +33,10 @@ But don't think twice, it's all right
 
 C G Am F C
 
-       C                 G               Am
-And it ain't no use in a-turnin' on your light, babe
+       C                 G
+And it ain't no use in a-turnin'
+        Am
+on your light, babe
     F             C      G
 The light I never knowed
        C               G               Am
@@ -60,8 +62,10 @@ F                            C    G
 And it ain't no use in callin' out my name, gal
 D7                          G    G7
    I can't hear you anymore
-      C                        C7
-I'm a-thinkin' and a-wond'rin' walkin' down the road
+      C
+I'm a-thinkin'
+                C7
+and a-wond'rin' walkin' down the road
   F                     D7
 I once loved a woman, a child I am told
   C           G             Am            F

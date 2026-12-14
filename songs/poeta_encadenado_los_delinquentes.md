@@ -20,10 +20,14 @@ Se fue por mi garganta hasta mi alma
 C/G                          B1
 Se fue la realidad en un suspiro
 
-Em                           C/G                           D2
-Las lagrimas que caen por el filo de mi cara mientras escribo
-Em                              C/G                        D2
-Flota en el humo que expande mi mente callada y esconde mi vida en dos
+Em                           C/G
+Las lagrimas que caen por el filo
+                         D2
+de mi cara mientras escribo
+Em                              C/G
+Flota en el humo que expande mi mente
+                     D2
+callada y esconde mi vida en dos
 
 C/G   D          Em
 Y no se lo que hacer
@@ -34,14 +38,17 @@ Déjame ir en paz
 D2
 Déjame viajar
 G          D              C/G
-Mi forma prohibida es libertad, es libertad, es libertad
+Mi forma prohibida es libertad,
+es libertad, es libertad
 
 Intro:
 
 Em            C/G                             D2
 Y he visto al diablo, hola qué tal cómo te ha ido
-Em          C/G                   D2                         Em
-Me tira del pelo y me canta las canciones que escribí pa mis amigos
+Em          C/G                   D2
+Me tira del pelo y me canta las canciones
+                   Em
+que escribí pa mis amigos
 
 G         D           Em
 Yo me imagino cuando chico
@@ -63,7 +70,8 @@ Déjame ir en paz
 D2
 Déjame viajar
 G          D             C/G
-Mi forma prohibida es libertad, es libertad, es libertad
+Mi forma prohibida es libertad,
+es libertad, es libertad
 
 Intro:
 
@@ -79,11 +87,15 @@ Se me pasa el efecto y todos gritan
 C/G                     B1
 Hasta las nubes me critican
 
-Em                          C/G                      D2
-Porque soy un poeta y vivo encadenado al arte y soy callejero
+Em                          C/G
+Porque soy un poeta y vivo encadenado
+               D2
+al arte y soy callejero
 
-Em                            C/G                        D2
-Si no te gusta mi camino y mi nariz agujereada corre y vete
+Em                            C/G
+Si no te gusta mi camino y mi nariz
+                     D2
+agujereada corre y vete
 
 Come con arañas
 

@@ -21,10 +21,14 @@ Em      02x003
 Intro:
 D  G  A  Em7
 
-D/A           Gadd9                     A     Emadd9 Em
-  Where is the moment when we need it the most
-D/A                 Gadd9                  A   Emadd9 Em
-  You kick up the leaves and the magic is lost
+D/A           Gadd9
+  Where is the
+                         A     Emadd9 Em
+moment when we need it the most
+D/A                 Gadd9
+  You kick up the leaves
+                  A   Emadd9 Em
+and the magic is lost
 Bm                    A                    G
   They tell me your blue sky's faded to grey
                   D               Em
@@ -32,10 +36,14 @@ They tell me your passion's gone away
                               A  Em7 A
 And I don't need no carrying on
 
-D/A                   Gadd9                  A  Emadd9 Em
-  You're standing in line just to hit a new low
-D/A                 Gadd9                   A  Emadd9 Em
-  You're faking a smile with the coffee to go
+D/A                   Gadd9
+  You're standing in line
+                   A  Emadd9 Em
+just to hit a new low
+D/A                 Gadd9
+  You're faking a smile
+                    A  Emadd9 Em
+with the coffee to go
 Bm                  A                   G
   You tell me your life's been way off line
                    D            Em

@@ -55,8 +55,10 @@ Are we playing with fire?
 
    F#m     D                Bm              E
 Relax,   There is an answer to the darkest times.
-       F#m     D                        Bm               E
-It's clear we don't understand but the last thing on my mind
+       F#m     D
+It's clear we don't
+                    Bm               E
+understand but the last thing on my mind
        Bm
 Is to leave you.
      E                          F#m

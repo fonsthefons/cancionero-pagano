@@ -36,8 +36,10 @@ I'd already know
 
 G              D/F#   Em          Bm      C
 What would you do if my heart was torn in two
-C                    G/B    Am7            D7              G
-More than words to show you feel that your love for me is real
+C                    G/B    Am7
+More than words to show you feel
+          D7              G
+that your love for me is real
 G              D/F#     Em7        Bm     C
 What would you say if I took those words away?
 C                     G/B      Am7
@@ -73,8 +75,10 @@ I'd already   know
 
 G              D/F#     Em        Bm      C
 What would you do if my heart was torn in two
-C                   G/B     Am7             D7                G
-More than words to show you feel that your love for me is real
+C                   G/B     Am7
+More than words to show you feel
+           D7                G
+that your love for me is real
 G              D/F#     Em7        Bm     C
 What would you say if I took those words away?
 C                     G/B      Am7
@@ -82,13 +86,21 @@ Then you couldn't make things new
         D7           G  G/B
 Just by saying I love you
 
-Cadd9            Am7           C   D         G  G/B
-  La-de-da-la-de-da de-dei-dei-dei More than words
-Cadd9            Am7           C   D         G  G/B
-  La-de-da-la-de-da de-dei-dei-dei More than words
-Cadd9            Am7           C   D         G   G/B
-  La-de-da-la-de-da de-dei-dei-dei More than words
-Cadd9            Am7   C     D         G   Dsus2/F#   Dsus2/F   Esus4   Am7   D
-  La-de-da-la-de-da    La-da More than wooooooooooooooooooooooooords
+Cadd9            Am7
+  La-de-da-la-de-da
+           C   D         G  G/B
+de-dei-dei-dei More than words
+Cadd9            Am7
+  La-de-da-la-de-da
+           C   D         G  G/B
+de-dei-dei-dei More than words
+Cadd9            Am7
+  La-de-da-la-de-da
+           C   D         G   G/B
+de-dei-dei-dei More than words
+Cadd9            Am7   C     D
+  La-de-da-la-de-da    La-da More
+     G   Dsus2/F#   Dsus2/F   Esus4   Am7   D
+than wooooooooooooooooooooooooords
           G   Cadd9  G/B  Gm/Bb  Am7   G
 More than words

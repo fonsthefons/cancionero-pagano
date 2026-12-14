@@ -56,8 +56,10 @@ I come looking for a job
 But I get no offers,
         G7                                 C
 Just a come-on from the whores on Seventh Avenue.
-  G/B    Am               G               F
-I do declare, there were times when I was so lonesome
+  G/B    Am               G
+I do declare, there were times
+           F
+when I was so lonesome
                      C           G            C
 I took some comfort there, la la la la la.
 
@@ -77,8 +79,10 @@ Then I'm laying out my winter clothes
 And wishing I was gone,
        G
 Going home
-           G7                           C
-Where the New York City winters aren't bleeding me,
+           G7
+Where the New York City
+                C
+winters aren't bleeding me,
 Em           Am         G     C
 Bleeding me ____ Going home.
 

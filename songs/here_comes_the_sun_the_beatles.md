@@ -98,7 +98,8 @@ G  = F
 
 Set8
 
-Here Comes the Sun chords  (version 2) mandolin sound
+Here Comes the Sun chords
+(version 2) mandolin sound
 The Beatles
 
 Capo VII

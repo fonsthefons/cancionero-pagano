@@ -52,8 +52,10 @@ Is to know me all wrong, they warn
 
 G                         C             F
 At every occasion I'll be ready for the funeral
-G                        C                     F
-And every occasion, once more, it's called the funeral
+G                        C
+And every occasion, once more,
+                F
+it's called the funeral
 G                          C             F
 At every occasion, oh, I'm ready for the funeral
 G                           C           F
@@ -76,8 +78,10 @@ Oooooooooooh
 
 G                         C             F
 At every occasion I'll be ready for the funeral
-G                        C                     F
-And every occasion, once more, it's called the funeral
+G                        C
+And every occasion, once more,
+                F
+it's called the funeral
 G                          C             F
 At every occasion, oh, I'm ready for the funeral
 G                           C           F

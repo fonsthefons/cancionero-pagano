@@ -29,8 +29,10 @@ Em      A  D            D7        Em
   Lead  me   out on the moonlit floor.
           A
 Lift your open hand
-D               D/C#              Bm7              D/A
-  Strike up the band and make the fireflies dance, silver moon's
+D               D/C#
+  Strike up the band
+             Bm7              D/A
+and make the fireflies dance, silver moon's
 Gmaj7       Asus4 A
 sparkling.          So kiss
 
@@ -43,8 +45,10 @@ D         Dmaj7                        D7
 Swing me      upon its hanging tire.
              Dmaj7
 Bring, bring,      bring your flowered hat.
-D7                                  G
-  We'll take the trail marked on your father's map.
+D7
+  We'll take the trail
+             G
+marked on your father's map.
 
       Em      A   D              Bm
 Oh oh    kiss me     beneath the milky twilight.
@@ -52,8 +56,10 @@ Em        A  D            D7      Em
     Lead me    out on the moonlit floor.
           A
 Lift your open hand
-D               D/C#              Bm7              D/A
-  Strike up the band and make the fireflies dance, silver moon's
+D               D/C#
+  Strike up the band
+             Bm7              D/A
+and make the fireflies dance, silver moon's
 Gmaj7       Asus4 A
 sparkling.          So kiss
 
@@ -73,8 +79,10 @@ Em      A  D             D7         Em
    Lead me    out on the moonlit flo-or.
           A
 Lift your open hand
-D               D/C#              Bm7              D/A
-  Strike up the band and make the fireflies dance, silver moon's
+D               D/C#
+  Strike up the band
+             Bm7              D/A
+and make the fireflies dance, silver moon's
 Gmaj7       Asus4 A
 sparkling.          So kiss
 

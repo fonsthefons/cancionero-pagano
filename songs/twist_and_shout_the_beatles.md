@@ -16,8 +16,9 @@ Intro:
 Well shake it up baby, now  (shake it up baby)
           D       G         A
 Twist and shout  (twist and shout)
-                           D           G      A
-C'mon, c'mon, c'mon, c'mon baby, now  (c'mon, baby)
+C'mon, c'mon, c'mon,
+      D           G      A
+c'mon baby, now  (c'mon, baby)
                      D     G          A
 C'mon and work it on out  (work it on out - ooooh)
 
@@ -27,26 +28,35 @@ Well, work it on out  (work it on out)
 You know you look so good  (look so good)
                     D           G       A
 You know you got me goin' now  (got me goin')
-                       D       G               A
-Just like you knew you would  (like I knew you would - ooooh)
+                       D
+Just like you knew you would
+ G               A
+(like I knew you would - ooooh)
 
                  D           G           A
 Well shake it up baby, now  (shake it up baby)
           D       G         A
 Twist and shout  (twist and shout)
-                           D           G      A
-C'mon, c'mon, c'mon, c'mon baby, now  (c'mon, baby)
+C'mon, c'mon, c'mon,
+      D           G      A
+c'mon baby, now  (c'mon, baby)
                      D     G          A
 C'mon and work it on out  (work it on out - ooooh)
 
-                              D      G            A
-You know you twist you little girl  (twist little girl)
+                              D
+You know you twist you little girl
+ G            A
+(twist little girl)
                       D      G        A
 You know you twist so fine  (twist so fine)
-                         D             G              A
-C'mon and twist a little closer, now  (twist a little closer)
-                            D      G                  A
-And let me know that you're mine  (let me know you're mine - ooooh)
+                         D
+C'mon and twist a little closer,
+      G              A
+now  (twist a little closer)
+                            D
+And let me know that you're mine
+ G                  A
+(let me know you're mine - ooooh)
 
 | D G | A G | D G | A G |
 | D G | A G | D G | A G |
@@ -59,36 +69,52 @@ Aaaah, yeah
 Shake it up Baby, now  (shake it up baby)
           D       G         A
 Twist and shout  (twist and shout)
-                           D           G      A
-C'mon, c'mon, c'mon, c'mon baby, now  (c'mon, baby)
+C'mon, c'mon, c'mon,
+      D           G      A
+c'mon baby, now  (c'mon, baby)
                      D     G          A
 C'mon and work it on out  (work it on out- ooooh)
 
-                              D      G            A
-You know you twist you little girl  (twist little girl)
+                              D
+You know you twist you little girl
+ G            A
+(twist little girl)
                       D      G         A
 You know you twist so fine  (twist so fine)
-                         D             G              A
-C'mon and twist a little closer, now  (twist a little closer)
-                            D      G                  A
-And let me know that you're mine  (let me know you're mine- ooooh)
+                         D
+C'mon and twist a little closer,
+      G              A
+now  (twist a little closer)
+                            D
+And let me know that you're mine
+ G                  A
+(let me know you're mine- ooooh)
 
-                                  D           G           A
-Well shake it, shake it, shake it baby, now  (shake it up baby)
-                                  D           G           A
-Well shake it, shake it, shake it baby, now  (shake it up baby)
-                                  D           G           A
-Well shake it, shake it, shake it baby, now  (shake it up baby)
-A              A7     A5 A5 Bb5 B5 C5 C#5 D5      D9
-Aah, aah, aah, aah                             x-5-4-5-5(5)
+Well shake it, shake it,
+         D           G           A
+shake it baby, now  (shake it up baby)
+Well shake it, shake it,
+         D           G           A
+shake it baby, now  (shake it up baby)
+Well shake it, shake it,
+         D           G           A
+shake it baby, now  (shake it up baby)
+A
+Aah, aah, aah,
+A7     A5 A5 Bb5 B5 C5 C#5 D5      D9
+aah                             x-5-4-5-5(5)
 
 Basic patterns for rhythm guitar
 
-If that's too much 7 for your taste, just play a regular A.
+If that's too much 7 for your taste,
+just play a regular A.
 
-  stays in first position                 what Lennon plays
-  D       G     A    A7                   D       G     A    A7
-  1 + 2 + 3 + 4 +  1 + 2 + 3 + 4 +        1 + 2 + 3 + 4 +  1 + 2 + 3 + 4 +
+  stays in first
+position                 what Lennon plays
+  D       G     A    A7                   D
+  1 + 2 + 3 + 4 +  1 + 2 + 3 + 4 +        1
+      G     A    A7
++ 2 + 3 + 4 +  1 + 2 + 3 + 4 +
 e|----------------|--3-3-3-3-3-3---|     |----------------|--x-x-x-x-x-x---|
 B|3---3-----------|--2-2-2-2-2-2---|     |3---3-----------|--8-8-8-8-8-8---|
 G|2---2---0-0---2-|--2-2-2-2-2-2---| or  |2---2-----------|--6-6-6-6-6-6---|
@@ -112,16 +138,20 @@ E|----------------|
 * = accentuate these beats
 
 Riff
-  D        G       A                D       G        A
-  1 + 2 + 3 + 4 +  1 + 2 + 3 + 4 +  1 + 2 + 3 + 4 +  1 + 2 + 3 + 4 +
+  D        G       A                D
+  1 + 2 + 3 + 4 +  1 + 2 + 3 + 4 +  1
+      G        A
++ 2 + 3 + 4 +  1 + 2 + 3 + 4 +
 e|----------------|----------------|----------------|----------------|
 B|----------3---2-|------2---------|----------3---2-|------2---------|
 G|--------4-4---2-|------2-4---2---|--------4-4---2-|------2-4---2---|
 D|4-----4-5-------|--------5---4---|4-----4-5-------|--------5---4---|
 A|5-----5---------|----------------|5-----5---------|----------------|
 E|----------------|----------------|----------------|----------------|
-  D        G       A                D       G        A
-  1 + 2 + 3 + 4 +  1 + 2 + 3 + 4 +  1 + 2 + 3 + 4 +  1 + 2 + 3 + 4 +
+  D        G       A                D
+  1 + 2 + 3 + 4 +  1 + 2 + 3 + 4 +  1
+      G        A
++ 2 + 3 + 4 +  1 + 2 + 3 + 4 +
 e|--------------2-|----------------|----------------|----------------|
 B|----------3---2-|------2---------|----------3---2-|------2---------|
 G|--------4-4---2-|------2-4---2---|--------4-4---2-|------2-4---2---|

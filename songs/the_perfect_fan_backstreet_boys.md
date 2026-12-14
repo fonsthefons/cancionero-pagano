@@ -82,8 +82,10 @@ Cause mom you always were
             D   D2 D Dsus D D2 D
 The perfect fan
 
-    Bm        A              D             G
-You showed me how to love,  ( You showed me how to love)
+    Bm        A
+You showed me how to love,
+ D             G
+( You showed me how to love)
     Bm               A
 You showed me how to care
         Bm        A

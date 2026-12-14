@@ -13,8 +13,10 @@ C#m A E B
 
 C#m                              A
 Soy mas de odiar al juego que al propio jugador
-     E                            B
-Y Si digo que te quiero es porque no creo en el amor
+     E
+Y Si digo que te quiero es
+       B
+porque no creo en el amor
 C#m                           A
 Y tu que sientes cero. Que te falta valor
       E                           B

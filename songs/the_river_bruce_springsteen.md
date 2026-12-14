@@ -19,26 +19,40 @@ D|--------------------------------------------|
 A|--------------------------------------------|
 E|--------------------------------------------|
 
-  Em                     G              D                   C
-I come from down in the valley   Where mister, when you're young
+  Em                     G              D
+I come from down in the valley   Where mister,
+             C
+when you're young
        Em             G  C               G
 They bring you up to do like your daddy done
-        C                                 G           D    Em
-Me and Mary we met in high school  When she was just seventeen
-      Am                                G                     C
-We'd drive out of this valley down to where the fields were green
+        C                                 G
+Me and Mary we met in high school  When she
+          D    Em
+was just seventeen
+      Am                                G
+We'd drive out of this valley down to where
+                  C
+the fields were green
 
-         Em          C        D                    G
-We'd go down to the river And into the river we'd dive
+         Em          C
+We'd go down to the river
+    D                    G
+And into the river we'd dive
     Em          C          D  C
 Oh down to the river we'd ride
 
-    Em                G       D                      C
-Then I got Mary pregnant  And man, that was all she wrote
-    Em           G                      C                  G
-And for my 19th birthday I got a union card and a wedding coat
-    C                                    G           D       Em
-We went down to the courthouse  And the judge put it all to rest
+    Em                G       D
+Then I got Mary pregnant  And man,
+                  C
+that was all she wrote
+    Em           G
+And for my 19th birthday
+               C                  G
+I got a union card and a wedding coat
+    C
+We went down to the courthouse
+         G           D       Em
+And the judge put it all to rest
     Am
 No wedding day smiles, no walk down the aisle
      G                   C
@@ -51,7 +65,8 @@ And into the river we'd dive
     Em          C            D   C
 Oh down to the river we did ride
 
-(backing chords for the solo are the same as the verses)
+(backing chords for the solo
+are the same as the verses)
 | Em  | G   | D   | C   |
 | Em  | G   | C   | G   |
 | C   | C   | G D | Em  |
@@ -71,32 +86,48 @@ D|------------------------------------------------------------------------------
 A|-----------------------------------------------------------------------------------------|
 E|-----------------------------------------------------------------------------------------|
 
-  Em                     G               D               C
-I got a job working construction for the Johnstown Company
-     Em                      G              C                 G
-But lately there ain't been much work on account of the economy
+  Em                     G
+I got a job working construction
+        D               C
+for the Johnstown Company
+     Em                      G
+But lately there ain't been much
+           C                 G
+work on account of the economy
     C
 Now all them things that seemed so important
               G                 D            Em
 Well mister they vanished right into the air
-           Am                               G                    C
-Now I just act like I don't remember   Mary acts like she don't care
+           Am                               G
+Now I just act like I don't remember   Mary acts
+                C
+like she don't care
 
-         Em                      G                       D
-But I remember us riding in my brother's car   Her body tan and wet down at
-     C               Em                      G
-the reservoir    At night on them banks I'd lie awake
-               C                      G
-And pull her close just to feel each breath she'd take
+         Em                      G
+But I remember us riding in my brother's
+                D
+car   Her body tan and wet down at
+     C               Em
+the reservoir    At night
+                   G
+on them banks I'd lie awake
+               C
+And pull her close
+                   G
+just to feel each breath she'd take
            C
 Now those memories come back to haunt me
       G        D      Em
 They haunt me like a curse
-       Am                                    G                C
-Is a dream a lie if it don't come true    Or is it something worse
+       Am                                    G
+Is a dream a lie if it don't come true    Or is
+              C
+it something worse
 
-               Em          C                 D                G
-That sends me down to the river   Though I know the river is dry
+               Em          C
+That sends me down to the river
+           D                G
+Though I know the river is dry
                Em          C       D   C
 That sends me down to the river tonight
  Em          C        D       G

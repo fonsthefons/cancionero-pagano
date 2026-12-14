@@ -45,8 +45,10 @@ Layla
 You've got me on my knees, Layla
     C               Dm            Dm  Bb
 I'm beggin' darling please, Layla
-C                 Dm                    Dm  Bb  C  A C
-Darling won't you ease my worried mind?
+C                 Dm
+Darling won't you ease
+                 Dm  Bb  C  A C
+my worried mind?
 
 C#m7                    G#7
 Make the best of the situation
@@ -63,8 +65,10 @@ Layla
 You've got me on my knees, Layla
     C               Dm            Dm  Bb
 I'm beggin' darling please, Layla
-C                 Dm                    Dm  Bb  C  Dm
-Darling won't you ease my worried mind?
+C                 Dm
+Darling won't you ease
+                 Dm  Bb  C  Dm
+my worried mind?
 
    Dm  Bb
 Layla
@@ -72,8 +76,10 @@ Layla
 You've got me on my knees, Layla
     C               Dm            Dm  Bb
 I'm beggin' darling please, Layla
-C                 Dm                    Dm  Bb  C  Dm
-Darling won't you ease my worried mind?
+C                 Dm
+Darling won't you ease
+                 Dm  Bb  C  Dm
+my worried mind?
 
 Dm  Bb  C  Dm  x8
 
@@ -83,8 +89,10 @@ Layla
 You've got me on my knees, Layla
     C               Dm            Dm  Bb
 I'm beggin' darling please, Layla
-C                 Dm                    Dm  Bb  C  Dm
-Darling won't you ease my worried mind?
+C                 Dm
+Darling won't you ease
+                 Dm  Bb  C  Dm
+my worried mind?
 
    Dm  Bb
 Layla

@@ -24,14 +24,16 @@ E|---------------------------------------------------------------------------|
       G
 Well, you done done me in; you bet I felt it
   D
-I tried to be chill but you're so hot that I melted
+I tried to be chill
+but you're so hot that I melted
   Em
 I fell right through the cracks
         C
 Now I'm tryin' to get back
 
            G
-Before the cool done run out, I'll be givin' it my bestest
+Before the cool done run out,
+I'll be givin' it my bestest
     D
 and nothin's gonna stop me but divine intervention
   Em
@@ -51,12 +53,17 @@ G                                      D
                                    Em
 Open up your plans and damn you're free
                                      C
-Look into your heart and you'll find love, love, love, love
+Look into your heart and you'll find love,
+love, love, love
 
-G                                               D                                Em
-Listen to the music of the moment, people dance and sing, we're just one big family
-                                      C                           A7
-And it's our God-forsaken right to be loved, loved, loved, loved, loved
+G
+Listen to the music of the moment,
+             D                                Em
+people dance and sing, we're just one big family
+                                      C
+And it's our God-forsaken right to be loved,
+                     A7
+loved, loved, loved, loved
 
    G           D  Dsus4
 So I won't hesitate
@@ -73,25 +80,31 @@ This is our fate, I'm yours
 
 G                     D             Em
 Doo do do doo doo do, doo do doo do doo do
-                       D               C
-Do you want to come on, scooch on over closer, dear
+                       D
+Do you want to come on,
+               C
+scooch on over closer, dear
                        A7
 And I will nibble your ear
 
 | G  D/F# | Em  D  | C     | A7    |
 
                    G
-I've been spending way too long checking my tongue in the mirror
+I've been spending way
+too long checking my tongue in the mirror
     D
-And bending over backwards just to try to see it clearer
+And bending over backwards just
+to try to see it clearer
     Em
 But my breath fogged up the glass
          C
 And so I drew a new face and I laughed
   G
-I guess what I'll be saying is there ain't no better reason
+I guess what I'll be saying
+is there ain't no better reason
    D
-To rid yourself of vanities and just go with the seasons
+To rid yourself of vanities
+and just go with the seasons
    Em
 It's what we aim to do
     C
@@ -108,7 +121,8 @@ Well, open up your mind and see like me
                                     Em
 Open up your plans and damn you're free
                                          C
-Look into your heart and you'll find that the sky is yours
+Look into your heart and you'll find that
+the sky is yours
    G
 So please don't, please don't, please don't
            D        Dsus4

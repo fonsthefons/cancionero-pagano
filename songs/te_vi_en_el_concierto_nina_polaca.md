@@ -16,8 +16,10 @@ C                         Em                 Am
 Te vi en el concierto y volví a acordarme de ti
       F                     C
 Últimamente yo estaba tan gris
-           Em               Am                  F
-No había tiempo ni para dormir ni comer ni escribir
+           Em               Am
+No había tiempo ni para dormir
+                 F
+ni comer ni escribir
                   C                      Em
 Ni pararte a sentir que las cosas que importan
                Am          F         C

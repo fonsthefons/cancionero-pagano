@@ -14,14 +14,18 @@ Oh, oh-oh, oh-oh
                  C G D Em  C G D
 Oh, oh-oh, oh-oh
 
-C             G               D          Em
-  You were in college working part-time, waiting tables
+C             G
+  You were in college
+        D          Em
+working part-time, waiting tables
 C        G          D
   Left a small town never looked back
 C         G          D       Em
   I was a flight risk with a fear of falling
-C                G           D
-wondering why we bother with love if it never lasts
+C                G
+wondering why we bother
+     D
+with love if it never lasts
 
 C  G   D
      I say can you believe it?
@@ -33,20 +37,26 @@ C    G   D
 yes, yes,  I can see it now
 
 C                         G
-  Do you remember we were sitting there by the water
+  Do you remember we were sitting
+there by the water
 D                         Em         D
   You put your arm around me for the first time
 C                       G
-  You made a rebel of a careless man's careful daughter
+  You made a rebel of a careless
+man's careful daughter
 D                       Em           D     C
   You are the best thing that's ever been mine
 
-C       G                 D             Em
-  Flash forward and we're taking on the world together
+C       G                 D
+  Flash forward and we're taking
+       Em
+on the world together
 C               G          D
   And there's a drawer of my things at your place
-C                G               D          Em
-  You learned my secrets and you figure out why I'm guarded?
+C                G
+  You learned my secrets
+        D          Em
+and you figure out why I'm guarded?
 C               G             D
   You say we'll never make my parents' mistakes
 
@@ -60,11 +70,13 @@ D
 This is what I thought about
 
 C                         G
-  Do you remember we were sitting there by the water
+  Do you remember we were sitting
+there by the water
 D                         Em         D
   You put your arm around me for the first time
 C                       G
-  You made a rebel of a careless man's careful daughter
+  You made a rebel of a careless
+man's careful daughter
 D                       Em           D     (C)
   You are the best thing that's ever been mine
 
@@ -73,7 +85,8 @@ C                         G
 D                       Em            D
   You saw me start to believe for the first time
 C                       G
-  You made a rebel of a careless man's careful daughter
+  You made a rebel of a careless
+man's careful daughter
 D                       Em           D     (C)
   You are the best thing that's ever been mine
 
@@ -84,9 +97,12 @@ Oh, oh-oh, oh-oh
         Em                   C
 And I remember that fight, 2:30 AM
        D
-'Cause everything was slipping right out of our hands
-Em                      C                         D
-I ran out crying and you followed me out into the street
+'Cause everything
+was slipping right out of our hands
+Em                      C
+I ran out crying and you
+                         D
+followed me out into the street
 
 C  G         D
      Brace myself for the goodbye
@@ -98,11 +114,15 @@ C  G               D                C
      You said I'll never leave you alone
 
          C                   G
-You said, "I remember how we felt sittin' by the water
-D                             Em              D
-  And every time I look at you, it's like the first time
+You said, "I remember how we felt
+sittin' by the water
+D                             Em
+  And every time I look at you,
+              D
+it's like the first time
 C                       G
-  I fell in love with a careless man's careful daughter
+  I fell in love with a careless
+man's careful daughter
 D                                        (C)
   She is the best thing that's ever been mine
 
@@ -112,7 +132,8 @@ D        Em         D
 Hold on, never turn back
 
 C                       G
-  You made a rebel of a careless man's careful daughter
+  You made a rebel of a careless
+man's careful daughter
 D                                          C  G D
   You are the best thing that's ever been mine
 
@@ -123,4 +144,5 @@ D                                          C  G D
  C     G     D
 (Yeah, yeah, hey) and I can see it
  C     G    D
- Yeah, yeah  (And I can see it now, see it now, see it now)
+ Yeah, yeah  (And I can see it now,
+see it now, see it now)

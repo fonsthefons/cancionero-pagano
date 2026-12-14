@@ -17,15 +17,19 @@ D   A    D
 
             D        G               D
 When I am down and, oh my soul, so weary;
-              D/F#      G           A   Asus4     A
-When troubles come and my heart burdened be;
+              D/F#      G
+When troubles come and my
+          A   Asus4     A
+heart burdened be;
              Bm        G              D       G
 Then, I am still and wait here in the silence,
             D      A              D
 Until you come and sit awhile with me.
 
-             Bm     G              D/F#           A
-You raise me up, so I can stand on mountains;
+             Bm
+You raise me up,
+   G              D/F#           A
+so I can stand on mountains;
              Bm     G              D/F#         A
 You raise me up, to walk on stormy seas;
      Bm           G             D/F#      G
@@ -38,8 +42,10 @@ E/G#   A    B  Bsus4  B
 C#m   A    E  A
 E   B    E
 
-             C#m    A              E/G#            B
-You raise me up, so I can stand on mountains
+             C#m
+You raise me up,
+   A              E/G#            B
+so I can stand on mountains
              C#m     A              E         B
 You raise me up, to walk on stormy seas
        C#m        A              E      A
@@ -47,8 +53,10 @@ I am strong, when I am on your shoulders
              E       B               E A  E
 You raise me up to more than I can be.
 
-             Dm     Bb                F            C
-You raise me up, so I can stand on mountains
+             Dm
+You raise me up,
+   Bb                F            C
+so I can stand on mountains
              Dm     Bb              F         C
 You raise me up, to walk on stormy seas
        Dm         Bb            F        Bb

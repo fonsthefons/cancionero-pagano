@@ -119,5 +119,7 @@ I think of what the world could be
 A vision of the one I see
   Am                                C
 A million dreams is all it's gonna take
-  C                                        G D/F# Em C
-A million dreams for the world we're gonna make
+  C
+A million dreams for the
+                  G D/F# Em C
+world we're gonna make

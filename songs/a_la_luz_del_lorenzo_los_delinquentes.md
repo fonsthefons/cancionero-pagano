@@ -12,12 +12,15 @@ Intro:
 A
 
 A                            F#
-To' er mundo va del cuento de yo me lo pago yo me lo
+To' er mundo va del cuento de
+yo me lo pago yo me lo
                B7      E         A
 invento y me parece cosa... de carajote
 
- A                            F#       B7
-Cosa de carajote por eso he decidido yo quitarme la
+ A
+Cosa de carajote por eso
+     F#       B7
+he decidido yo quitarme la
 E         A
 miga del bigote
 
@@ -37,12 +40,16 @@ Yo quiero invitarte a un huevo duro y una rodaja
 hay que de tomate
 
 (ESTRIBILLO)
-A               C#                  F#
-Tu solo quieres quererme cuando tu quieras hay cuando
+A               C#
+Tu solo quieres quererme
+           F#
+cuando tu quieras hay cuando
              D         B7                E   E7
 huelen los naranjos hay la sangre se me alteera
 
-A              C#                   F#
-Tu solo quieres quererme y en primavera pero yo no soy
+A              C#
+Tu solo quieres
+                    F#
+quererme y en primavera pero yo no soy
 D         B7                E    E7
 pinocho que el corazón tiene de madera

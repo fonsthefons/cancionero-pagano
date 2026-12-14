@@ -18,8 +18,10 @@ I   hurt myself today, to see if I still feel
 I focus on the pain, the only thing thats real
     C      D       Am        C     D      Am
 The needle tears a hole, the old familiar sting
-       C       D    Am           C      D            G
-Try to kill it all away, but I remember everything
+       C       D    Am
+Try to kill it all away,
+        C      D            G
+but I remember everything
 
 Am            F    C            G
 What Have I become,  my sweetest friend
@@ -37,8 +39,10 @@ Am C         D        Am       C      D     Am
 I  wear this crown of thorns, upon my liars chair
 C       D      Am        C    D     Am
 Full of broken thoughts, I cannot repair
-  C         D         Am        C       D      Am
-Beneath the stains of time, the feeling   disappears
+  C         D         Am
+Beneath the stains of time,
+    C       D      Am
+the feeling   disappears
 C       D       Am    C    D           G
 You are someone else, I am still right here
 

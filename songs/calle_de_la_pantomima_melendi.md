@@ -14,8 +14,10 @@ Am
 
 Am               G              F           Am
 Hubo una vez hace mucho tiempo que tuve un sueño
-Am              G            F               Am
-en que dejaba se ser mayor para ser otra vez pequeño
+Am              G            F
+en que dejaba se ser mayor para
+             Am
+ser otra vez pequeño
 
 Dm             Am
 donde las plantas que se fumaban

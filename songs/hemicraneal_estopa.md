@@ -26,8 +26,10 @@ Bm                  C              G
 deja que el silencio te susurre otra vez
 Bm                     C                G
 deja que tu ausencia en una depresion se hunda
-Bm                         C    D
-deja que el niño que llevas dentro vuelva a nacer..
+Bm                         C
+deja que el niño que llevas
+    D
+dentro vuelva a nacer..
 
 G               Bm         C         D
 Deja que la gente pase ambos lados sin tocarte
@@ -42,8 +44,10 @@ y que se muera solo por esta vez !
 
 Bm                    C                G
 Deja que los coches te salpiquen cuando pasen
-Bm                            C             G
-que mojen tu risa con su puta prisa antes de morder
+Bm                            C
+que mojen tu risa con su puta prisa
+        G
+antes de morder
 Bm                C                 G
 esa manzana envenenada por un jodido martes
 Bm                            C
@@ -63,13 +67,17 @@ que no hay mas nostalgia que la de perderse
 si duele un recuerdo te cura el olvido
              C                D
 si duele la cabeza con Hemicraneal vale
-           G               Bm             C        D
-si buscas ayuda chungo esta noche estoy solo conmigo..
+           G               Bm
+si buscas ayuda chungo esta
+              C        D
+noche estoy solo conmigo..
 
 Bm                    C                G
 Deja que los coches te salpiquen cuando pasen
-Bm                            C             G
-que mojen tu risa con su puta prisa antes de morder
+Bm                            C
+que mojen tu risa con su puta prisa
+        G
+antes de morder
 Bm                C                 G
 esa manzana envenenada por un jodido martes
 Bm                            C
@@ -89,5 +97,7 @@ que no hay mas nostalgia que la de perderse
 si duele un recuerdo te cura el olvido
              C                      D
 si duele la cabeza con Hemicraneal vale
-           G               Bm             C    D G
-si buscas ayuda chungo esta noche estoy solo conmigo....
+           G               Bm
+si buscas ayuda chungo esta
+              C    D G
+noche estoy solo conmigo....

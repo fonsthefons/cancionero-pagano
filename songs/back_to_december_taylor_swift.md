@@ -32,8 +32,10 @@ Is still burned in the back of your mind
             Am          G                   F
 You gave me roses and I left them there to die
 
-   C                                           Em
-So this is me swallowing my pride, standing in front of you
+   C
+So this is me swallowing my pride,
+            Em
+standing in front of you
                            F
 Saying I'm sorry for that night
          C                 G
@@ -42,8 +44,10 @@ And I go back to December all the time
 It turns out freedom ain't nothing but missing you
 Em                                    F
 Wishing I'd realized what I had when you were mine
-     C                  G                       F
-I go back to December, turn around and make it alright
+     C
+I go back to December,
+ G                       F
+turn around and make it alright
      Am               G
 I go back to December all the time
 
@@ -71,8 +75,10 @@ You gave me all your love
           G            F
 and all I gave you was   goodbye
 
-   C                                           Em
-So this is me swallowing my pride, standing in front of you
+   C
+So this is me swallowing my pride,
+            Em
+standing in front of you
                            F
 Saying I'm sorry for that night
          C                 G
@@ -81,8 +87,10 @@ And I go back to December all the time
 It turns out freedom ain't nothing but missing you
 Em                                    F
 Wishing I'd realized what I had when you were mine
-     C                  G                         F
-I go back to December, turn around and change my own mind
+     C
+I go back to December,
+ G                         F
+turn around and change my own mind
      Am                G
 I go back to December all the time
 
@@ -92,24 +100,30 @@ I go back to December all the time
 I miss your tan skin and your sweet smile
    C              G
 So good to me, so right
-             Am              F                   C
-And how you held me in your arms that September night
+             Am              F
+And how you held me in your arms
+                C
+that September night
                    G            Am
 The first time you ever saw me cry
 
 Maybe this is wishful thinking
 F
    Probably mindless dreaming
-C                                             G
-  But if we loved again, I swear I'd love you right
+C
+  But if we loved again,
+                     G
+I swear I'd love you right
 
        Am                 G               F
 I'd go back in time and change it, but I can't
           Am                G          F
 So if the chain is on your door, I understand
 
-    C                                           Em
-But this is me swallowing my pride, standing in front of you
+    C
+But this is me swallowing my pride,
+            Em
+standing in front of you
                            F
 Saying I'm sorry for that night
          C             G
@@ -118,10 +132,14 @@ And I go back to December
 It turns out freedom ain't nothing but missing you
 Em                                    F
 Wishing I'd realized what I had when you were mine
-     C                  G                       F
-I go back to December, turn around and make it alright
-     Am                 G                         F
-I go back to December, turn around and change my own mind
+     C
+I go back to December,
+ G                       F
+turn around and make it alright
+     Am
+I go back to December,
+ G                         F
+turn around and change my own mind
      Am                G
 I go back to December all the time
 

@@ -30,8 +30,10 @@ Yo fui el que te escupió, y tu costado hirió
 Pensándolo más bien,
                   Em                 C
 yo fui el que corono de espinas y dolor
-   Am              D                        Em    D7
-Tu frente buen señor, también yo estaba allí
+   Am              D
+Tu frente buen señor,
+                      Em    D7
+también yo estaba allí
 
                      G                      Em
 Si hubiera estado allí al pie de aquella cruz
@@ -46,8 +48,10 @@ Dejado así morir, mirándote sufrir
 Pensándolo más bien también yo estaba allí
                        C    Am             D
 Yo fui el que te escupió, y tu costado hirió
-    D7           G                     Em                  C
-Pensándolo más bien, yo fui el que corono de espinas y dolor
+    D7           G
+Pensándolo más bien,
+                  Em                  C
+yo fui el que corono de espinas y dolor
    Am             D
 Tu frente buen señor
     D7           G                        Em

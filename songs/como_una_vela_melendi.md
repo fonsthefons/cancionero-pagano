@@ -16,28 +16,42 @@ Em C G D
 No he vuelto a saber de ti y este invierno es frío
                   D                    Em
 y el agua de mi cuerpo se esta haciendo hielo
-                          C                        G
-y es que el noventa por ciento de mi se fue con tu cuerpo
-                   D              Em             C
-y antes que mi corazón cambie de color te quiero decir:
+                          C
+y es que el noventa por ciento
+                    G
+de mi se fue con tu cuerpo
+                   D
+y antes que mi corazón
+           Em             C
+cambie de color te quiero decir:
 
 G                           D
    Mi corazón se agota como el tacón de tu bota
-C                              Em             D
-   de contar con los dedos de una mano los te quieros
+C                              Em
+   de contar con los dedos de una
+            D
+mano los te quieros
 G                               F
-   que me arranquen la vida si me devuelven tu corazón
+   que me arranquen la vida si me
+devuelven tu corazón
      G    D       G  D
 pero hoy no se quien soy
 
         Em                            D
-Y me consumo como una vela no quiero a nadie a mi alrededor
-          B7                                 C
-que le salpique esta puta mierda que algunos toavia llaman amor
-          G                                D
-recuerdo bien nuestra última cita porque no fuimos ni tu ni yo
-          C                      D                           G  D
-yo tenia miedo a que tu no fueras,   y tu por miedo a que fuera yo
+Y me consumo como una vela no quiero a
+nadie a mi alrededor
+          B7
+que le salpique esta puta mierda
+            C
+que algunos toavia llaman amor
+          G
+recuerdo bien nuestra última cita
+         D
+porque no fuimos ni tu ni yo
+          C                      D
+yo tenia miedo a que tu no fueras,
+                        G  D
+y tu por miedo a que fuera yo
 
    Em                 C                  G
 Te busco en cada amanecer y solo encuentro pena
@@ -52,32 +66,49 @@ no suena sin ti
 
 G                           D
    Mi corazón se agota como el tacón de tu bota
-C                              Em             D
-   de contar con los dedos de una mano los te quieros
+C                              Em
+   de contar con los dedos de una
+            D
+mano los te quieros
 G                               F
-   que me arranquen la vida si me devuelven tu corazón
+   que me arranquen la vida si me
+devuelven tu corazón
      G    D       G  D
 pero hoy no se quien soy
 
         Em                            D
-Y me consumo como una vela no quiero a nadie a mi alrededor
-          B7                                 C
-que le salpique esta puta mierda que algunos toavia llaman amor
-          G                                D
-recuerdo bien nuestra última cita porque no fuimos ni tu ni yo
-          C                      D                           G  D
-yo tenia miedo a que tu no fueras,   y tu por miedo a que fuera yo
+Y me consumo como una vela no quiero a
+nadie a mi alrededor
+          B7
+que le salpique esta puta mierda
+            C
+que algunos toavia llaman amor
+          G
+recuerdo bien nuestra última cita
+         D
+porque no fuimos ni tu ni yo
+          C                      D
+yo tenia miedo a que tu no fueras,
+                        G  D
+y tu por miedo a que fuera yo
 
 Musica: Em D C  G D
 
         Em                            D
-Y me consumo como una vela no quiero a nadie a mi alrededor
-          B7                                 C
-que le salpique esta puta mierda que algunos toavia llaman amor
-          G                                D
-recuerdo bien nuestra última cita porque no fuimos ni tu ni yo
-          C                      D                            Em D
-yo tenia miedo a que tu no fueras,   y tu por miedo a que fuera
+Y me consumo como una vela no quiero a
+nadie a mi alrededor
+          B7
+que le salpique esta puta mierda
+            C
+que algunos toavia llaman amor
+          G
+recuerdo bien nuestra última cita
+         D
+porque no fuimos ni tu ni yo
+          C                      D
+yo tenia miedo a que tu no fueras,
+                         Em D
+y tu por miedo a que fuera
 Em          D               Em  D
    y tu por miedo a que fuera yo
 Em          D               Em  D

@@ -43,8 +43,10 @@ Dm7                 Am      G
 They don't know how long it takes
               Dm7
 Waiting for a love like this
-              Am          G              Dm7
-Every time we say goodbye, I wish we had one more kiss
+              Am          G
+Every time we say goodbye,
+              Dm7
+I wish we had one more kiss
                      Am             G   Am7 G/B
 I'll wait for you, I promise you, I will
 

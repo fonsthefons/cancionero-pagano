@@ -31,8 +31,10 @@ Intro:
 
   C               D        C          D
    No hay nada que ahora ya puedas hacer
-  G            Em      C        F           Dsus4  D
-   porque a tu lado yo no volveré, no volveré.
+  G            Em      C        F
+   porque a tu lado yo no volveré,
+         Dsus4  D
+no volveré.
 
    G   Em  C         D
    Déjame, ya no tiene sentido.
@@ -63,8 +65,10 @@ Intro:
 
   C               D        C          D
    No hay nada que ahora ya puedas hacer
-  G            Em      C        F           Dsus4  D
-   porque a tu lado yo no volveré, no volveré.
+  G            Em      C        F
+   porque a tu lado yo no volveré,
+         Dsus4  D
+no volveré.
 
    G   Em  C         D
    Déjame, ya no tiene sentido.

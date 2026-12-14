@@ -22,8 +22,10 @@ D
 Now and then when I see her face
     Cadd9
 She takes me away to that special place
-           G                                        D
-And if I stay too long I'd probably break down and cry
+           G
+And if I stay too long I'd
+                         D
+probably break down and cry
 
 A    C                  D
 Oooooh, sweet child of mine
@@ -37,13 +39,16 @@ She's got eyes of the bluest sky
 Cadd9
 And if they thought of rain
 G                                     D
-I'd hate to look into those eyes and see an ounce of pain
+I'd hate to look into those eyes and see
+an ounce of pain
 D
 Her hair reminds me of a warm safe place
       Cadd9
 Where as a child I'd hide
-     G                                      D
-And pray for the thunder and the rain to quietly pass me by
+     G
+And pray for the thunder
+                   D
+and the rain to quietly pass me by
 
 A    C                  D
 Oooooh, sweet child of mine

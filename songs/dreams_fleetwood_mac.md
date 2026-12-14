@@ -21,12 +21,16 @@ Now here you go again
 You say you want your freedom
 F            G                 F    G
 Well, who am I to keep you down?
-F             G                 F                 G
-It's only right that you should play the way you feel it
+F             G                 F
+It's only right that you should play
+             G
+the way you feel it
      F            G           F
 But listen carefully to the sound
-         G                  F                     G
-Of your loneliness, like a heartbeat, drives you mad
+         G
+Of your loneliness,
+        F                     G
+like a heartbeat, drives you mad
          F            G                    F    G
 In the stillness of remembering what you had
               F    G
@@ -40,8 +44,10 @@ And what you lost
 Oh, thunder only happens when it's raining
 Fmaj7         G6                    Fmaj7    G
 Players only love you when they're playing
-     Fmaj7             G6                Fmaj7    G
-Say, women, they will come and they will go
+     Fmaj7             G6
+Say, women, they will come
+              Fmaj7    G
+and they will go
 Fmaj7             G6                   Fmaj7    G
 When the rain washes you clean, you'll know
        Fmaj7
@@ -57,12 +63,16 @@ Now here I go again
 I see your crystal visions
 F          G            F    G
 I keep my visions to myself
-F           G               F                  G
-It's only me who wants to wrap around your dreams and
+F           G               F
+It's only me who wants to wrap
+                G
+around your dreams and
 F             G                    F
 Have you any dreams you'd like to sell
-           G                F                     G
-Dreams of loneliness like a heartbeat drives you mad
+           G
+Dreams of loneliness
+       F                     G
+like a heartbeat drives you mad
          F            G                    F    G
 In the stillness of remembering what you had
               F    G
@@ -85,8 +95,10 @@ When the rain washes you clean, you'll know
 Oh, thunder only happens when it's raining
 Fmaj7         G6                    Fmaj7    G
 Players only love you when they're playing
-     Fmaj7             G6                Fmaj7    G
-Say, women, they will come and they will go
+     Fmaj7             G6
+Say, women, they will come
+              Fmaj7    G
+and they will go
 Fmaj7             G6                   Fmaj7    G
 When the rain washes you clean, you'll know
        Fmaj7    G

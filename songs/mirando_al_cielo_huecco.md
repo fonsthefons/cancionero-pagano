@@ -20,8 +20,10 @@ Las mejores lunas sabor a miel.
 Tus manos traviesas nunca se olvidan
 G                            F         G
 Tu boca impaciente sobre mi piel
-C                              G               (Ab)
-Siento dentro que se acaban mis días
+C                              G
+Siento dentro que se acaban mis
+               (Ab)
+días
    Am                          E
 El siguiente héroe caído puedo ser
 F                        C
@@ -94,7 +96,8 @@ A diez mil kilómetros de tus besos
 Besando banderas abriendo fuego
             E                     F
 Cavando trincheras si te echo de menos
-          G                           Am   ?    F  G
+          G                           Am   ?
+F  G
 Jugá está mi vida entre bombardeos
 
 Intro:

@@ -14,9 +14,11 @@ Eb
 Eb
 Yo he peliao con cocodrilos
                           Bb
-Me he balanceado sobre un hilo cargando más de 500 kilos
+Me he balanceado sobre un hilo
+cargando más de 500 kilos
 Cm
-Le he dao la vuelta al mundo en menos de un segundo
+Le he dao la vuelta al
+mundo en menos de un segundo
 Ab                         Bb
 He cruzao 100 laberintos y nunca me confundo
 Eb
@@ -26,7 +28,8 @@ Soy a prueba de fuego, agarro balas con la boca
 Cm
 Mi creatividad vuela como los aviones
 Ab                             Bb
-Puedo construir un cerebro sin leer las instrucciones
+Puedo construir un cerebro sin leer
+las instrucciones
 
 Ab                         Bb
 Hablo todos los idiomas de todos los abecedarios
@@ -39,13 +42,16 @@ Puedo caminar descalzo sobre clavos de hierro
 
 Ab                     Bb
 Soy inmune a la muerte
-                         Eb             Bb       Cm      Bb
-No necesito bendiciones porque siempre tengo buena suerte
+                         Eb
+No necesito bendiciones porque
+         Bb       Cm      Bb
+siempre tengo buena suerte
 
 Ab
 Ven conmigo a dar un paseo por el parque
              G7
-Porque tengo más cuentos que contarte que García Marqués
+Porque tengo más
+cuentos que contarte que García Marqués
 
 Eb
 Por ti, todo lo que hago lo hago por ti
@@ -65,7 +71,8 @@ Cocino lo que quieras, yo soy todo un chef
       Ab          Bb
 Tengo sexo 24 - 7 todo el mes
 Eb
-Puedo soplar las nubes grises pa que tengas un buen día
+Puedo soplar las nubes grises pa
+que tengas un buen día
 G7
 También se como comunicarme por telepatía
 Cm
@@ -76,7 +83,8 @@ Y le saco una buena sonrisa a la Mona Lisa
 Ab                       Bb
 Por ti, respiro antes de morirme
 Cm
-Por ti voy a la Iglesia y escucho toda la misa sin dormirme
+Por ti voy a la Iglesia
+y escucho toda la misa sin dormirme
 Ab                  Bb
 Sigo siendo el Rey, aunque no tenga reino
 Cm
@@ -88,7 +96,8 @@ También se como comunicarme con los animales
 Ab
 Mientras más pasa el tiempo me veo más joven
                   G7
-Y esta canción la compuse sin escuchar como Beethoven
+Y esta canción la compuse
+sin escuchar como Beethoven
 
 Eb
 Por ti, todo lo que hago lo hago por ti

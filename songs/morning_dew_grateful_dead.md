@@ -36,8 +36,10 @@ D                  C      G       D
 Where have all the people gone my honey,
 D                  C      G      D
 Where have all the people gone today.
-F                              C         Em             D
- There's no need for you to be worrying about all those people,
+F                              C
+ There's no need for you to be worrying
+ Em             D
+about all those people,
 F                    C      Em D
  You never see those people anyway.
 

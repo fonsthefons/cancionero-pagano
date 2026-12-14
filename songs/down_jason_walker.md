@@ -33,8 +33,10 @@ I'm stuck on the ground
 So why do I try, I know I'm gonna fall down
 C                  G                  Am
  I thought I could fly, so why did I drown?
-           F                                Am C Em F
-Never know why it's coming down, down, down
+           F
+Never know why it's coming down,
+           Am C Em F
+down, down
 
 Am                C
  Not ready to let go
@@ -63,8 +65,10 @@ Never know why it's coming down, down, down
 Oh I am going down, down, down
       G                 Am
 Can't find another way around
-    F                        C          G                   F
-And I don't want to hear the sound, of losing what I never found
+    F                        C
+And I don't want to hear the sound,
+    G                   F
+of losing what I never found
 
 C               G
  I shot for the sky

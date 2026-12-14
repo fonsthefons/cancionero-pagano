@@ -23,8 +23,10 @@ Made me see   where I'd been
 
 |C          | F  C  F    |
 
-F    C    F                     C    F                  C    F
-            Been down one time,         been down two times
+F    C    F                     C    F
+            Been down one time,
+                C    F
+been down two times
 Dm                   C     F     C   F       C  F
      I'm never going back again          Hmmmmmmm
 
@@ -49,7 +51,9 @@ Come round and see me again
 
 |C          | F  C  F    |
 
-F    C    F                     C    F                  C     F
-            Been down one time,         been down two times
+F    C    F                     C    F
+            Been down one time,
+                C     F
+been down two times
 Dm                   C     F     C   F
    Hmm, never going back again

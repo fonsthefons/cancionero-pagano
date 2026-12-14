@@ -23,10 +23,14 @@ And I'll try not to sing out of key.
 
            D                A            E
 Oh, I get by with a little help from my friends,
-            D                  A            E
-Hmm, I get high with a little help from my friends,
-           A                              E             B
-Hmm, gonna try with a little help from my friends.   (break)
+            D
+Hmm, I get high
+               A            E
+with a little help from my friends,
+           A
+Hmm, gonna try
+                           E             B
+with a little help from my friends.   (break)
 
 E         B           F#m
 What do I do when my love is away.
@@ -66,8 +70,10 @@ What do you see when you turn out the light,
 Oh, I get by with a little help from my friends,
           D                  A            E
 Hmm, get high with a little help from my friends,
-              A                              E
-Oh, I'm gonna try with a little help from my friends.
+              A
+Oh, I'm gonna try
+                           E
+with a little help from my friends.
 
        C#m     F#
 Do you need anybody,
@@ -87,5 +93,6 @@ Oh, I get high with a little help from my friends,
 
             D                             A
 Yes, I get by with a little help from my friends,
-                           C          D        E
-With a little help from my frieeeeeeeeeeeeeeeeeeends.
+With a little help from my
+C          D        E
+frieeeeeeeeeeeeeeeeeeends.

@@ -23,8 +23,10 @@ We try hard to learn
 But the lesson is lost there
                       C     G  Dm
 In the smoke and the mud
-                Em              Dm             C
-That we are one flesh, one breath, one life, one blood
+                Em
+That we are one flesh,
+         Dm             C
+one breath, one life, one blood
 
 G       F      C      G      F
 
@@ -40,8 +42,10 @@ Where death had no name
 I stood with my brothers
                 C       G      Dm
 And away it flood
-                Em              Dm             C
-And we were one flesh, one breath, one life, one blood
+                Em
+And we were one flesh,
+         Dm             C
+one breath, one life, one blood
 
 G       F      C      G      F
 
@@ -68,7 +72,9 @@ A world without war
 And I will take all your suffering
                 C       G      Dm
 It will do any good
-                Em              Dm             C      G      F
-Cause we are one flesh, one breath, one life, one blood
+                Em              Dm
+Cause we are one flesh, one breath,
+           C      G      F
+one life, one blood
 
 C  G      F

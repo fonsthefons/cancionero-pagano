@@ -11,52 +11,90 @@ song_tags:
 Intro:
 Am G F G C C F C
 
-Am                E      Am   Am               E         Am
-We three kings of Orient are; bearing gifts we traverse afar
-C          G/B       Am       F         Dm       E      Am
-field and fountain, moor and mountain, following yonder star.
+Am                E      Am
+We three kings of Orient are;
+Am               E         Am
+bearing gifts we traverse afar
+C          G/B       Am       F
+field and fountain, moor and mountain,
+ Dm       E      Am
+following yonder star.
 
-G      C               F       C                     F       C
-O-oh star of wonder, star of light, star with royal beauty bright,
-Am        G         F       G         C               F       C
-westward leading, still proceeding, guide us to thy perfect light.
+G      C               F       C
+O-oh star of wonder, star of light,
+                 F       C
+star with royal beauty bright,
+Am        G         F       G
+westward leading, still proceeding,
+  C               F       C
+guide us to thy perfect light.
 
-Am             E           Am     Am              E          Am
-Born a king on Bethlehem's plain, gold I bring to crown Him again,
+Am             E           Am
+Born a king on Bethlehem's plain,
+Am              E          Am
+gold I bring to crown Him again,
 C      G/B      Am     F      Dm     E      Am
 King forever, ceasing never, over us all to reign.
 
-G      C               F       C                     F       C
-O-oh star of wonder, star of light, star with royal beauty bright,
-Am        G         F       G         C               F       C
-westward leading, still proceeding, guide us to thy perfect light.
+G      C               F       C
+O-oh star of wonder, star of light,
+                 F       C
+star with royal beauty bright,
+Am        G         F       G
+westward leading, still proceeding,
+  C               F       C
+guide us to thy perfect light.
 
-Am              E          Am Am             E     Am
-Frankincense to offer have I; incense owns a Deity nigh;
-C          G/B       Am       F         Dm       E      Am
-prayer and praising, voices raising, worshipping God on high
+Am              E          Am
+Frankincense to offer have I;
+Am             E     Am
+incense owns a Deity nigh;
+C          G/B       Am       F
+prayer and praising, voices raising,
+   Dm       E      Am
+worshipping God on high
 
-G      C               F       C                     F       C
-O-oh star of wonder, star of light, star with royal beauty bright,
-Am        G         F       G         C               F       C
-westward leading, still proceeding, guide us to thy perfect light.
+G      C               F       C
+O-oh star of wonder, star of light,
+                 F       C
+star with royal beauty bright,
+Am        G         F       G
+westward leading, still proceeding,
+  C               F       C
+guide us to thy perfect light.
 
-Am                 E         Am   Am                 E         Am
-Myrrh is mine; its bitter perfume breathes a life of gathering gloom;
-C          G/B       Am       F      Dm             E        Am
-sorrowing sighing, bleeding, dying, sealed in the stone-cold tomb.
+Am                 E         Am
+Myrrh is mine; its bitter perfume
+Am                 E         Am
+breathes a life of gathering gloom;
+C          G/B       Am       F
+sorrowing sighing, bleeding, dying,
+ Dm             E        Am
+sealed in the stone-cold tomb.
 
-G      C               F       C                     F       C
-O-oh star of wonder, star of light, star with royal beauty bright,
-Am        G         F       G         C               F       C
-westward leading, still proceeding, guide us to thy perfect light.
+G      C               F       C
+O-oh star of wonder, star of light,
+                 F       C
+star with royal beauty bright,
+Am        G         F       G
+westward leading, still proceeding,
+  C               F       C
+guide us to thy perfect light.
 
-Am             E         Am    Am               E    Am
-Glorious now behold Him arise; King and God and sacrifice:
-C    G/B  Am   F    Dm                 E        Am
-Alleluia, Alleluia sounds through the earth and skies.
+Am             E         Am
+Glorious now behold Him arise;
+Am               E    Am
+King and God and sacrifice:
+C    G/B  Am   F    Dm
+Alleluia, Alleluia sounds
+             E        Am
+through the earth and skies.
 
-G      C               F       C                     F       C
-O-oh star of wonder, star of light, star with royal beauty bright,
-Am        G         F       G         C               F       C
-westward leading, still proceeding, guide us to thy perfect light.
+G      C               F       C
+O-oh star of wonder, star of light,
+                 F       C
+star with royal beauty bright,
+Am        G         F       G
+westward leading, still proceeding,
+  C               F       C
+guide us to thy perfect light.

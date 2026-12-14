@@ -22,25 +22,34 @@ G     C  C/B
 Am    Dm  C
 G  Gadd4  G
 
-       Am                           Fmaj7
-Well, grey clouds wrapped round the town like elastic
+Well,
+ Am                           Fmaj7
+grey clouds wrapped round the town like elastic
  G                            C         C/B
 Cars stood like toys made of Taiwanese plastic
-    Am                          Fmaj7                G    Gadd4  G
-The boy laughed at the spastic dancing around in the rain
-       Am                               Fmaj7
-While laundrettes cleaned clothes, high heels rub toes
+    Am                          Fmaj7
+The boy laughed at the spastic dancing
+              G    Gadd4  G
+around in the rain
+       Am
+While laundrettes cleaned clothes,
+     Fmaj7
+high heels rub toes
  G                          C        C/B
 Puddles splashed huddles of bus stop crows
-  Am                             Fmaj7                         G    Gadd4  G
-Dressed in their suits and their boots, well they all look the same
+  Am                             Fmaj7
+Dressed in their suits and their boots,
+                       G    Gadd4  G
+well they all look the same
 
    F                       G
 I took myself down to the cafe to find all
     C            C/B         Am      G
 the boys lost in books and crackling vinyl
-     F                 G                     C    C7
-And carved out a poem above the urinal that read
+     F                 G
+And carved out a poem above
+                 C    C7
+the urinal that read
 
             F                G
 Don't you cry for the lost, smile for the living
@@ -56,25 +65,35 @@ G     C  C/B
 Am    Dm  C
 G  Gadd4  G
 
-          Am                      Fmaj7
-While the evening pulled the moon out of its packet
+          Am
+While the evening
+                Fmaj7
+pulled the moon out of its packet
   G                            C          C/B
 Stars shone like buttons on an old man's jacket
-    Am                   Fmaj7                          G   Gadd4  G
-We needed a nail but we tacked it till it fell off the wall
-       Am                      Fmaj7
-While pigeons pecked drains, sparks flew like planes
+    Am                   Fmaj7
+We needed a nail but we tacked
+                         G   Gadd4  G
+it till it fell off the wall
+       Am
+While pigeons pecked drains,
+  Fmaj7
+sparks flew like planes
      G                              C       C/B
 The rain showed the rainbows in the oil stains
-       Am                       Fmaj7                G   Gadd4  G
-And we all had new iPhones but no one had no one to call
+       Am                       Fmaj7
+And we all had new iPhones but no
+                   G   Gadd4  G
+one had no one to call
 
     F                       G
 And I stumbled down to the stomach of the town
            C           C/B           Am        G
 Where the widow takes memories to slowly drown
-        F                     G                   C    C7
-With a hand to the sky and a mist in her eye she said
+        F                     G
+With a hand to the sky and a mist
+                C    C7
+in her eye she said
 
             F                G
 Don't you cry for the lost, smile for the living
@@ -90,25 +109,37 @@ F     C  C/B
 Am    Em
 G  Gadd4  G
 
-           Am                       Fmaj7
-Well, I'm sick of this town, this blind man's forage
-      G                          C             C/B
-They take your dreams down and stick them in storage
-         Am                             Fmaj7                      G    Gadd4  G
-You can have them back son when you've paid off your mortgage and loans
+           Am
+Well, I'm sick of this town,
+       Fmaj7
+this blind man's forage
+      G
+They take your dreams down
+      C             C/B
+and stick them in storage
+         Am                             Fmaj7
+You can have them back son when you've paid
+                       G    Gadd4  G
+off your mortgage and loans
        Am                        Fmaj7
 Yeah, hell with this place, I'll go it my own way
-       G                        C             C/B
-I'll stick out my thumb and I trudge down the highway
- Am                     Fmaj7         G    Gadd4  G
-Someday someone must be going my way home
+       G                        C
+I'll stick out my thumb and I trudge
+         C/B
+down the highway
+ Am                     Fmaj7
+Someday someone must be going
+        G    Gadd4  G
+my way home
 
           F                        G
 Till then I'll make my bed from a disused car
         C           C/B           Am             G
 With a mattress of leaves and a blanket of stars
-           F                       G                         C    C7
-And I'll stitch the words into my heart with a needle and thread
+           F                       G
+And I'll stitch the words into my heart
+                     C    C7
+with a needle and thread
 
             F                G
 Don't you cry for the lost, smile for the living

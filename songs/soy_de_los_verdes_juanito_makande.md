@@ -29,9 +29,12 @@ F#
 y hasta luego princesa
 
 D                                    A
-Soy de los verdes, de sangre caliente, buscaste una meta, mientras
-              G                                F#
-te diviertes, soy de los verdes, de los Jereles, y te traemos el sonique
+Soy de los verdes, de sangre caliente,
+buscaste una meta, mientras
+              G
+te diviertes, soy de los verdes,
+              F#
+de los Jereles, y te traemos el sonique
 
 G     A    Bm
 Veo la esperanza,
@@ -50,10 +53,14 @@ yo pongo banderas, en mi Andalucia,
 F#
 Verdde, verdde
 
-D                                       A
-Soy de los verdes, de sangre caliente, buscaste una meta, mientras
-             G                                    Em            F#
-te diviertes, soy de los verdes, de los Jereles, y te traemos el sonique
+D
+Soy de los verdes, de sangre caliente,
+ A
+buscaste una meta, mientras
+             G
+te diviertes, soy de los verdes,
+                 Em            F#
+de los Jereles, y te traemos el sonique
 
 Bm   A   G  Em  G  F#  Bm  A   G   F#
 
@@ -64,20 +71,27 @@ cantandote te voy a llevar,
 G                                    G G# A
 y a un sitio distinto, donde hay pajarillos,
 A
-cantando tientos, tangos, por la mañana tempranito,
+cantando tientos, tangos,
+por la mañana tempranito,
 D
 suenan bulerias del tío borrico,
 F#
 vivo en el Monte Calvario, ay
 
 D                                    A
-Soy de los verdes, de sangre caliente, buscaste una meta, mientras
-               G                                        Em         F#
-te diviertes, soy de los verdes, de los Jereles, y te traemos el sonique
+Soy de los verdes, de sangre caliente,
+buscaste una meta, mientras
+               G
+te diviertes, soy de los verdes,
+                       Em         F#
+de los Jereles, y te traemos el sonique
 
 D                                   A
-Soy de los verdes, de sangre caliente, buscaste una meta, mientras
-               G                                       Em           F#
-te diviertes, soy de los verdes, de los Jereles, y te traemos el sonique
+Soy de los verdes, de sangre caliente,
+buscaste una meta, mientras
+               G
+te diviertes, soy de los verdes,
+                      Em           F#
+de los Jereles, y te traemos el sonique
 G      Em   F#
 Soy de los verdes de Jerez (x4)

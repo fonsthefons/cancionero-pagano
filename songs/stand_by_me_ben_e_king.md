@@ -52,5 +52,7 @@ oh stand now, stand by me, stand by me
 
                                      A
 Whenever you're in trouble won't you stand by me
-   F#m              D            E               A
-oh stand by me, woa stand now oh stand, stand by me
+   F#m
+oh stand by me,
+    D            E               A
+woa stand now oh stand, stand by me

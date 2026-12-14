@@ -37,12 +37,18 @@ With the man who sold the world
 
 A   Dm   F   Dm
 
-                         A                          Dm
-I laughed and shook his hand, and made my way back home
-                         A                            F
-I searched for form and land, for years and years I roamed
-                     C                        A
-I gazed a gazeless stare, we walked a million hills
+                         A
+I laughed and shook his hand,
+                      Dm
+and made my way back home
+                         A
+I searched for form and land,
+                        F
+for years and years I roamed
+                     C
+I gazed a gazeless stare,
+                    A
+we walked a million hills
                    Dm                     C
 I must have died alone, a long long time ago
 

@@ -51,11 +51,13 @@ I'll stop time for you
                Am        G         F
 The second you say you'd like me to
 Am                          G
-I just wanna give you the loving that you're missing
+I just wanna give you the loving
+that you're missing
 F
 Baby, just to wake up with you
          Am                        G
-Would be everything I need and this could be so different
+Would be everything I need and this
+could be so different
 F
 Tell me what you want to do
 

@@ -13,8 +13,10 @@ Intro:
 C   Am F
 C   Am F
 
-C              Am     F              C          Am  F
-Trouble is her only friend and he's back again.
+C              Am     F
+Trouble is her only friend
+          C          Am  F
+and he's back again.
 C              Am   F         C         Am  F
 Makes her body older than it really is.
 C                           Am
@@ -60,10 +62,14 @@ I know what it means and I'll carry you home.
                  C
 I'll carry you home.
 
-               Dm                 C               G
-And they were all born pretty in New York City tonight,
-        Dm                     C                      G
-And someone's little girl was taken from the world tonight,
+               Dm
+And they were all
+                C               G
+born pretty in New York City tonight,
+        Dm                     C
+And someone's little girl was taken
+                  G
+from the world tonight,
             Dm   C      G
 Under the Stars and Stripes.
 

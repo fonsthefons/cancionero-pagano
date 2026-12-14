@@ -24,7 +24,8 @@ There's no need to be unhappy.
 G
 Young man, there's a place you can go.
         Em
-I said, young man, when you're short on your dough.
+I said, young man,
+when you're short on your dough.
         C
 You can stay there, and I'm sure you will find
      D    C  D    C G    D      D
@@ -43,8 +44,10 @@ You can hang out with all the boys ...
 It's fun to stay at the Y-M-C-A.
                         Em
 It's fun to stay at the Y-M-C-A.
-        Am                            C
-You can get yourself cleaned, you can have a good meal,
+        Am
+You can get yourself cleaned,
+        C
+you can have a good meal,
         D7
 You can do whatever you feel ...
 
@@ -79,8 +82,10 @@ You can hang out with all the boys ...
 It's fun to stay at the Y-M-C-A.
                         Em
 It's fun to stay at the Y-M-C-A.
-        Am                            C
-You can get yourself cleaned, you can have a good meal,
+        Am
+You can get yourself cleaned,
+        C
+you can have a good meal,
         D7
 You can do whatever you feel ...
 
@@ -113,13 +118,15 @@ You can hang out with all the boys ...
 G                                 Em
 Y-M-C-A ... you'll find it at the Y-M-C-A.
  G
-Young man, young man, there's no need to feel down.
+Young man, young man,
+there's no need to feel down.
  Em
 Young man, young man, get yourself off the ground.
 G                                 Em
 Y-M-C-A ... you'll find it at the Y-M-C-A.
  G
-Young man, young man, there's no need to feel down.
+Young man, young man,
+there's no need to feel down.
  Em
 Young man, young man, get yourself off the ground.
 G                          Em

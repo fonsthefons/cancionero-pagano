@@ -12,7 +12,8 @@ Intro:
 Am
 
           Am                 Am
-Que si contara el tiempo que paso mirando al techo,
+Que si contara el tiempo que paso
+mirando al techo,
                             G
 pensando en ella yo me emborracho
                              F
@@ -26,8 +27,10 @@ no pensaria que no la quiero
 que paso de ella
                           G
 que nunca es para mi lo primero
-                           F                                  E7-----Am
-no pensaria que es la mas bella del mundo y parte del extranjero
+                           F
+no pensaria que es la mas bella
+                              E7-----Am
+del mundo y parte del extranjero
 
                                   G
 Y si me encuentro con ganas de verla
@@ -43,19 +46,28 @@ parece que se apaguen todas las estrellas
        Dm
 un apagon
 
-                        G            Em
-no se que tiene en la cara que se me borra hasta la mirada
-F                        G             Em                Dm               F
-  no se que tiene en la boca cuando me besa el alma me roza con el corazon
-                  G              Em             F              Am---G---F---E7
-que tiene en los ojos cuando me mira me vuelvo loco (se vuelve loco)
+                        G
+no se que tiene en la cara
+          Em
+que se me borra hasta la mirada
+F                        G             Em
+  no se que tiene en la boca cuando me besa
+             Dm               F
+el alma me roza con el corazon
+                  G              Em
+que tiene en los ojos cuando me mira
+           F              Am---G---F---E7
+me vuelvo loco (se vuelve loco)
 
            Am
-que si contara ella las mañanas que salgo a buscarla
+que si contara
+ella las mañanas que salgo a buscarla
                             G
 no pensaria que soy un don nadie
-                             F                                    E7
-cuando me cruzo con su mirada es que a mi se me cruzan los cables
+                             F
+cuando me cruzo con su mirada
+                                    E7
+es que a mi se me cruzan los cables
 
             Am
 que la alegria es como una bolsa de golosina
@@ -80,12 +92,18 @@ parece que se apaguen todas las estrellas
        Dm
 un apagon
 
-                        G            Em
-no se que tiene en la cara que se me borra hasta la mirada
-F                        G             Em                Dm               F
-  no se que tiene en la boca cuando me besa el alma me roza con el corazon
-                  G              Em             F
-que tiene en los ojos cuando me mira me vuelvo loco
+                        G
+no se que tiene en la cara
+          Em
+que se me borra hasta la mirada
+F                        G             Em
+  no se que tiene en la boca cuando me besa
+             Dm               F
+el alma me roza con el corazon
+                  G
+que tiene en los ojos
+           Em             F
+cuando me mira me vuelvo loco
 
   Am
 Y por la tarde me pongo a su sombra,

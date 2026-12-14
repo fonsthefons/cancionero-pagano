@@ -52,7 +52,8 @@ You did not desert me
       E        F#sus4  F#
 My brothers in arms
 
-| G#m  E  | C#m  E  | G#m  E  | C#m | G#m   E F# | G#m |
+| G#m  E  | C#m  E  | G#m
+E  | C#m | G#m   E F# | G#m |
 
            F#              G#m      B    F#
 There's so many different worlds

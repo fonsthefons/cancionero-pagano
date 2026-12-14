@@ -47,8 +47,10 @@ And you've got us all feeling alright
 Now John at the bar is a friend of mine
    F          C          D7  G
 He gets me my drinks for free
-         C            G              F             C
-And he's quick with a joke and he'll light up your smoke
+         C            G
+And he's quick with a joke
+          F             C
+and he'll light up your smoke
             F               G           C   G
 But there's some place that he'd rather be
 
@@ -70,8 +72,10 @@ La la, di di da da dum
 Now Paul is a real estate novelist
     F         C          D7  G
 Who never had time for a wife
-         C            G           F            C
-And he's talking with Davy, who's still in the Navy
+         C            G
+And he's talking with Davy,
+      F            C
+who's still in the Navy
     F             G      C    G
 And probably will be for life
 
@@ -97,8 +101,10 @@ And you've got us all feeling alright
 It's a pretty good crowd for a Saturday
         F       C          D7    G
 And the manager gives me a smile
-          C               G               F         C
-'Cause he knows that it's me they've been coming to see
+          C               G
+'Cause he knows that it's me
+             F         C
+they've been coming to see
    F            G           C    G
 To forget about life for a while
 

@@ -12,47 +12,77 @@ song_tags:
 Intro:
 Am  E7/B Am
 
-Am   E7/B  Am        E7/B   Am          Dm          C    E7/B Am
-On a wagon bound for market   there's a calf with a mournful  eye
-Am    E7/B     Am        E7/B    Am        Dm      Am      E7  Am
-High above him there's a swallow   winging swiftly through the sky
+Am   E7/B  Am        E7/B   Am
+On a wagon bound for market
+          Dm          C    E7/B Am
+there's a calf with a mournful  eye
+Am    E7/B     Am        E7/B    Am
+High above him there's a swallow
+        Dm      Am      E7  Am
+winging swiftly through the sky
 
-G                 C        Am      G                    C     Am
-How the winds are laughing,   they laugh with all their might
-G                   C     E7/B Am          E                Am
-Laugh and laugh the whole day  through and half the summers night
-
-E7                Am     G                 C   Am
-Donna Donna Donna Donna, Donna Donna Donna Don
-E7                Am     E7                Am  E7  Am  E7
-Donna Donna Donna Donna, Donna Donna Donna Don
-
- Am      E7/B      Am       E7/B   Am          Dm    C    E7/B Am
-"Stop complaining" said the farmer,  "Who told you a calf to   be?
-Am        E7/B     Am       E7/B     Am         Dm          Am    E7  Am
-Why don't you have wings to fly with,  like the swallow, so proud and free?"
-
-G                 C        Am      G                    C     Am
-How the winds are laughing,   they laugh with all their might
-G                   C     E7/B Am          E                Am
-Laugh and laugh the whole day  through and half the summers night
+G                 C        Am
+How the winds are laughing,
+     G                    C     Am
+they laugh with all their might
+G                   C     E7/B
+Laugh and laugh the whole day
+Am          E                Am
+through and half the summers night
 
 E7                Am     G                 C   Am
 Donna Donna Donna Donna, Donna Donna Donna Don
-E7                Am     E7                Am  E7  Am  E7
-Donna Donna Donna Donna, Donna Donna Donna Don
+E7                Am
+Donna Donna Donna Donna,
+E7                Am  E7  Am  E7
+Donna Donna Donna Don
 
-Am         E7/B   Am        E7/B        Am      Dm          C  E7/B Am
-Calves are easily bound and slaughtered   never knowing the reason  why
-Am     E7/B  Am        E7/B    Am         Dm          Am      E7 Am
-But whoever  treasures freedom   like the swallow has learned to fly
+ Am      E7/B      Am       E7/B   Am
+"Stop complaining" said the farmer,
+          Dm    C    E7/B Am
+"Who told you a calf to   be?
+Am        E7/B     Am       E7/B     Am
+Why don't you have wings to fly with,
+         Dm          Am    E7  Am
+like the swallow, so proud and free?"
 
-G                 C        Am      G                    C     Am
-How the winds are laughing,   they laugh with all their might
-G                   C     E7/B Am          E                Am
-Laugh and laugh the whole day  through and half the summers night
+G                 C        Am
+How the winds are laughing,
+     G                    C     Am
+they laugh with all their might
+G                   C     E7/B
+Laugh and laugh the whole day
+Am          E                Am
+through and half the summers night
 
 E7                Am     G                 C   Am
 Donna Donna Donna Donna, Donna Donna Donna Don
-E7                Am     E7                Am  E7  Am  E7 Am
+E7                Am
+Donna Donna Donna Donna,
+E7                Am  E7  Am  E7
+Donna Donna Donna Don
+
+Am         E7/B   Am        E7/B        Am
+Calves are easily bound and slaughtered
+      Dm          C  E7/B Am
+never knowing the reason  why
+Am     E7/B  Am        E7/B    Am
+But whoever  treasures freedom
+         Dm          Am      E7 Am
+like the swallow has learned to fly
+
+G                 C        Am
+How the winds are laughing,
+     G                    C     Am
+they laugh with all their might
+G                   C     E7/B
+Laugh and laugh the whole day
+Am          E                Am
+through and half the summers night
+
+E7                Am     G                 C   Am
 Donna Donna Donna Donna, Donna Donna Donna Don
+E7                Am
+Donna Donna Donna Donna,
+E7                Am  E7  Am  E7 Am
+Donna Donna Donna Don

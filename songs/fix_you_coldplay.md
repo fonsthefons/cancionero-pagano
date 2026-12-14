@@ -12,17 +12,25 @@ song_tags:
 Intro:
 C Cmaj7 Am C/G
 
-         C                      Cmaj7     Am     C/G
-When you try your best, but you don't succeed
-         C                      Cmaj7         Am     C/G
-When you get what you want, but not what you need
-         C                  Cmaj7        Am     C/G
-When you feel so tired, but you can't sleep
+         C
+When you try your best,
+        Cmaj7     Am     C/G
+but you don't succeed
+         C
+When you get what you want,
+    Cmaj7         Am     C/G
+but not what you need
+         C
+When you feel so tired,
+    Cmaj7        Am     C/G
+but you can't sleep
  C            Cmaj7 Am    C/G
 Stuck in re - ver - se.
 
-         C                    Cmaj7       Am    C/G
-When the tears come streaming down your face
+         C                    Cmaj7
+When the tears come streaming down
+       Am    C/G
+your face
          C                  Cmaj7      Am    C/G
 When you lose something you can't replace
          C                    Cmaj7      Am    C/G

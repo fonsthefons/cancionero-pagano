@@ -42,11 +42,15 @@ B
 
 Tenacious D:
 (JB)  NOOOO! c'mon Kage bring the thunder
-                      Gm                             Bb
-(KG)  There's just no way that we can win that was a masterpeice
+                      Gm
+(KG)  There's just no way
+                           Bb
+that we can win that was a masterpeice
 (JB)  Listen to me-
-                  D                              Gm
-(KG)  He rocks to hard because he's not a mortal man
+                  D
+(KG)  He rocks to hard
+                          Gm
+because he's not a mortal man
 (JB)  God dammit Kage,
                  Gm
       he's gonna make you his sex slave,
@@ -65,22 +69,32 @@ Tenacious D:
 
       Gm
 (JB)  c'mon Kage now it's time to blow doors down
-      Eb                         Bb           F
-(KG)  I hear you Jables now it's time to blow doors down
+      Eb                         Bb
+(KG)  I hear you Jables now it's time
+        F
+to blow doors down
       Gm
-(JB)  Light up the stage cuz its time for a showdown
-      Eb                             Bb         F
-(KG)  We'll bend you over then we'll take ya to brown town
+(JB)  Light up the stage
+cuz its time for a showdown
+      Eb                             Bb
+(KG)  We'll bend you over then we'll take
+      F
+ya to brown town
       Gm
 (BOTH)Now we've got to blow this fucker down
-      Eb                       Bb          F
-(KG)  He's gonna rape me if we do not blow doors down
+      Eb                       Bb
+(KG)  He's gonna rape me if we do
+         F
+not blow doors down
       Gm
 (JB)  C'mon Kage cuz it's time to blow doors down
-      Eb                                Bb           F
-(KG)  OOOOOOh we'll piledrive yuh, it's time for the black out
+      Eb
+(KG)  OOOOOOh we'll piledrive yuh,
+     Bb           F
+it's time for the black out
 
-this is the part where the distorted guitar comes in, just play the power chords with a
+this is the part where the distorted guitar
+comes in, just play the power chords with a
 of palm muting
 
                Gm             D
@@ -103,7 +117,8 @@ of palm muting
       We are the D, We are the D
                  Bb            F
       We are the D, We are the D
-                Gm             D     (Go nutz from here :D )
+                Gm
+D     (Go nutz from here :D )
       We are the D, We are the D
                  Bb            F
       We are the D, We are the D

@@ -24,10 +24,14 @@ Na-na-na-na, na-na-na-na
 Tú te has creío' que por ser yo bueno
  Em                          Am
 Puedes ir pisando por donde friego (Dámela)
-                  F                    G
-Crees que eres el sitio donde estoy cayendo (¡Que no, que no!)
-             Em                                 Am
-Pero con las mismas que has venío' te puedes ir yendo
+                  F
+Crees que eres el sitio
+               G
+donde estoy cayendo (¡Que no, que no!)
+             Em
+Pero con las mismas
+                            Am
+que has venío' te puedes ir yendo
 
                                 F
 Porque te advierto que me he cansa'o
@@ -39,8 +43,10 @@ Y esta vez voy a acertar aunque sea de rebote
 Porque te he perdona'o
                G
 Pero hasta los tontos tenemos tope
-       Em                                Am
-Y esta vez voy a acertar aunque sea de rebote (Díselo)
+       Em
+Y esta vez voy a acertar
+                Am
+aunque sea de rebote (Díselo)
 
              F                   G
 Tú te has creí'o que por ser yo bueno
@@ -48,8 +54,10 @@ Tú te has creí'o que por ser yo bueno
 Que puedes ir pisando por donde friego
                   F                   G
 Crees que eres el sitio donde estoy cayendo
-            Em                                Am
-Pero con la misma que has vení'o te puedes ir yendo
+            Em
+Pero con la misma
+                            Am
+que has vení'o te puedes ir yendo
 
                                 F
 Porque te advierto que me he cansa'o
@@ -68,14 +76,22 @@ F              G
 No te escucho, uah-uah-uah
 F               G
 Hablas mucho, a ver si te callas ya
-F                            G
-Cuando quieras baja a verme, ya verás la que te espera
-Em                           Am
-Con culebras y serpientes, vo'a meterte en la nevera
-Dm                           G
-Cuando quieras baja a verme, ya verás la que te espera
-Em                           Am
-Con culebras y serpientes, vo'a meterte en la nevera
+F
+Cuando quieras baja a verme,
+G
+ya verás la que te espera
+Em
+Con culebras y serpientes,
+  Am
+vo'a meterte en la nevera
+Dm
+Cuando quieras baja a verme,
+G
+ya verás la que te espera
+Em
+Con culebras y serpientes,
+  Am
+vo'a meterte en la nevera
 
 F            G
 Na-na-na-na, na-na-na-na (Eso e')
@@ -92,17 +108,25 @@ Tú te has creí'o que por ser yo bueno (Bueno)
 Puedes ir pisando por donde friego (¿Por dónde?)
                    F                   G
 Crees que eres el sitio donde estoy cayendo
-            Em                                Am
-Pero con la misma que has vení'o te puedes ir yendo (Que vámonos)
+            Em
+Pero con la misma
+                            Am
+que has vení'o te puedes ir yendo (Que vámonos)
 
-                F                   G
-Tú que te has creí'o que por ser yo bueno (¿Por que?)
+                F
+Tú que te has creí'o
+               G
+que por ser yo bueno (¿Por que?)
  Em                          Am
 Puedes ir pisando por donde friego (Qué va)
-                  F                    G
-Crees que eres el sitio donde estoy cayendo (Díselo)
-            Em                                Am
-Pero con la misma que has vení'o te puedes ir yendo (Vámonos)
+                  F
+Crees que eres el sitio
+               G
+donde estoy cayendo (Díselo)
+            Em
+Pero con la misma
+                            Am
+que has vení'o te puedes ir yendo (Vámonos)
 
             F
 Wuff, wuff

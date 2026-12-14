@@ -21,12 +21,15 @@ que baja libre de la montaña.
 
    C#m                 A
 Y no lo entiendo, fue tan efímero
-     E                               B
-el caminar de tu dedo en mi espalda dibujando un corazón
+     E
+el caminar de tu dedo en mi
+         B
+espalda dibujando un corazón
 C#m                   A
 Y pido al cielo que sepa comprender
      E                               B
-Estos ataques de celos que me entran si yo no te vuelvo a ver.
+Estos ataques de celos que me entran si
+yo no te vuelvo a ver.
 
         C#m
 Le pido a la luna que alumbre tu vida
@@ -36,8 +39,10 @@ la mía hace ya tiempo que yace encendida.
 con lo que me cuesta querer sólo al rato
          A             G#
 Mejor no te quiero será más barato
-          A                                   G#
-Cansado de ser el triste violinista que está en tu tejado.
+          A
+Cansado de ser el triste violinista
+          G#
+que está en tu tejado.
    A            B             C#m
 Tocando pal inglés siempre desafinado.
 
@@ -52,12 +57,15 @@ A la tormenta que se llevó mi vida
 
   C#m                  A
 Y no lo entiendo, fue tan efímero
-     E                               B
-el caminar de tu dedo en mi espalda dibujando un corazón
+     E
+el caminar de tu dedo en mi
+         B
+espalda dibujando un corazón
 C#m                    A
 Y pido al cielo que sepa comprender
      E                               B
-Estos ataques de celos que me entran si yo no te vuelvo a ver.
+Estos ataques de celos que me entran si
+yo no te vuelvo a ver.
 
        C#m
 Le pido a la luna que alumbre tu vida
@@ -67,8 +75,10 @@ la mía hace ya tiempo que yace encendida.
 con lo que me cuesta querer sólo al rato
          A             G#
 Mejor no te quiero será más barato
-          A                                   G#
-Cansado de ser el triste violinista que está en tu tejado.
+          A
+Cansado de ser el triste violinista
+          G#
+que está en tu tejado.
    A            B             C#m
 Tocando pal inglés siempre desafinado.
 
@@ -80,8 +90,10 @@ la mía hace ya tiempo que yace encendida.
 con lo que me cuesta querer sólo al rato
          A             G#
 Mejor no te quiero será más barato
-          A                                   G#
-Cansado de ser el triste violinista que está en tu tejado.
+          A
+Cansado de ser el triste violinista
+          G#
+que está en tu tejado.
    A            B             C#m
 Tocando pal inglés siempre desafinado.
 

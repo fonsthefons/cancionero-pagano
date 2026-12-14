@@ -70,8 +70,10 @@ I know you wanna be my salvation
                    Em   G    Cadd9    D
 The one that I can always depend
 
-         Cadd9                     G/B                   Cadd9
-I'll try to be strong, believe me, I'm trying to move on
+         Cadd9
+I'll try to be strong, believe me,
+G/B                   Cadd9
+I'm trying to move on
                      A
 It's complicated but understand me
 

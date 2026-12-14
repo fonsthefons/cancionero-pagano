@@ -9,14 +9,20 @@ song_tags:
 ---
 
 Intro:
-             D                Em                Bm
-The story starts laying in the dark with someone new
+             D                Em
+The story starts laying in the
+                 Bm
+dark with someone new
              D                Em                Bm
 I'm feeling tired from all the time I spent on you
-             D                Em                Bm
-But I know I'm strong from all the trouble I've been through
-             D                Em                Bm
-The story starts where the story falls apart with you
+             D                Em
+But I know I'm strong from all
+                 Bm
+the trouble I've been through
+             D                Em
+The story starts where the story
+               Bm
+falls apart with you
 
 G         D
 Don't lie, bright eyes
@@ -39,8 +45,10 @@ A (1 strum)
 Tell me I'm not dreaming alone
 
 [Taka]
-             D                Em                Bm
-The story starts lying in the dark broken and bruised
+             D                Em
+The story starts lying in the dark
+             Bm
+broken and bruised
              D                Em                Bm
 I count the scars left in my heart from losing you
              D                Em                Bm
@@ -91,11 +99,13 @@ Way I've never felt with any other
 G         D
 Don't lie, bright eyes
 A                         A
-It'll always be you and me, so why are we dreaming alone?
+It'll always be you and me,
+so why are we dreaming alone?
 
 G , D , Bm , A
 
 G , D ,
 
 Bm                         A
-It'll always be you and me, so why are we dreaming alone?
+It'll always be you and me,
+so why are we dreaming alone?

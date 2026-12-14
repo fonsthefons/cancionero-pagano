@@ -56,5 +56,6 @@ Por una vez, se valiente,
 Y déjame quererte por entero
              F           Dm
 Olvida las palabras de la gente
-                  E                 Am              Am, LAm, E, LAm.
+                  E
+Am              Am, LAm, E, LAm.
 Y vivamos para siempre un amor, verdadero.

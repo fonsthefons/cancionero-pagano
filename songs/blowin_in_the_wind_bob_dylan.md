@@ -60,8 +60,10 @@ before he can see the sky
 Yes, and how many ears must one man have,
               C           D
 before he can hear people cry
-         G        C              D            G
-Yes, and how many deaths will it take till he knows,
+         G        C
+Yes, and how many deaths
+        D            G
+will it take till he knows,
               C           G
 that too many people have died
 

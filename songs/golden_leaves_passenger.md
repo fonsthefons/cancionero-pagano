@@ -26,8 +26,10 @@ C                          F
 Clinging desperately to winter trees
 Dm                          Gm
 Got up here like a pair of thieves
-A                            Dm   Gm  Dm       Dm  Gm Dm
-While the sirens blare outside.
+A
+While the sirens blare
+      Dm   Gm  Dm       Dm  Gm Dm
+outside.
 
 Gm                            C
 What's left to say when every word's been spoken
@@ -54,11 +56,14 @@ F7                       Gm
 I fear I choke unless I spit it out
 C                                  F
 Still smell of smoke, although the fire's gone out
-Dm                         Gm           A  Dm Gm Dm   Dm Gm Dm
-Can't live with you, but I die without
+Dm
+Can't live with you,
+      Gm           A  Dm Gm Dm   Dm Gm Dm
+but I die without
 
 Gm                            C
-So what's left to say when every word's been spoken
+So what's left to say when every
+word's been spoken
 F                           Dm
 What's left to see when our eyes won't open
 Gm                           C

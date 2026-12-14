@@ -14,27 +14,44 @@ C
 
 C                 G      Am
 Yo me levanto temprano y me pongo a trabajar
-C                  G             Am
-con mi guitarra en la mano yo nunca paro de cantar.
-C                 G                Am
-A mi me llaman el descalzo porque en invierno uso chanclas
+C                  G
+con mi guitarra en la
+           Am
+mano yo nunca paro de cantar.
+C                 G
+A mi me llaman el descalzo
+        Am
+porque en invierno uso chanclas
 C           G              Am
-y eso lo hago pa notarme y en el fresquito de la mañana.
+y eso lo hago pa notarme y en
+el fresquito de la mañana.
 
-               F              G              Am
-To el día en la calle, en la plazuela tomando el aire.
+               F
+To el día en la calle,
+       G              Am
+en la plazuela tomando el aire.
 
-C                 G              Am
-Soy un bohemio de la vida que yo no tengo na que ver
-C                 G           Am
-con los bigotes señoriales que se pasean por Jerez.
-C                 G                Am
-Yo ya no tengo obligaciones yo ya no tengo más que ver
-C                   G           Am
-los charquitos de la plaza cuando termina de llover.
+C                 G
+Soy un bohemio de la
+            Am
+vida que yo no tengo na que ver
+C                 G
+con los bigotes señoriales
+   Am
+que se pasean por Jerez.
+C                 G
+Yo ya no tengo obligaciones
+       Am
+yo ya no tengo más que ver
+C                   G
+los charquitos de la
+           Am
+plaza cuando termina de llover.
 
-             F             G              Am
-Los días de colores, en la plazuela fumando flores.
+             F
+Los días de colores,
+      G              Am
+en la plazuela fumando flores.
 
 Am           Em          Dm          E
 El aire de la calle a mi me huele a goma fresca.
@@ -42,29 +59,45 @@ El aire de la calle a mi me huele a goma fresca.
 Yo lo asumo, me lo fumo y me escapo por la cuesta.
    Am         Em          Dm          E
 Te quiero te quiero como las peras a los peros.
-    Am         Em            Dm                E
-Yo te amo, yo te amo cuando te pierdo y cuando te gano.
+    Am         Em            Dm
+Yo te amo, yo te amo cuando te
+                E
+pierdo y cuando te gano.
 
-C                  G               Am
-Los pantalones sin bolsillos pero los hilos no se amargan.
-C               G                    Am
-Te canto en la Alameda del banco, te canto en la calle Larga
-C                    G                Am
-lo mismo te canto un fandango que yo te canto por Triana
-C                   G           Am
-solo quiero cuarenta pavos para dormirme en una cama.
+C                  G
+Los pantalones sin bolsillos
+      Am
+pero los hilos no se amargan.
+C               G
+Te canto en la Alameda del banco,
+   Am
+te canto en la calle Larga
+C                    G
+lo mismo te canto un fandango
+        Am
+que yo te canto por Triana
+C                   G
+solo quiero cuarenta
+           Am
+pavos para dormirme en una cama.
 
-             F          G                  Am
-No quiero amores, soy vagabundo y amante de la noche.
+             F
+No quiero amores,
+      G                  Am
+soy vagabundo y amante de la noche.
 
 Am            Em          Dm          E
 El aire de la calle a mi me huele a goma fresca
       Am          Em      Dm             E
 Yo lo asumo me lo fumo y me escapo por la cuesta.
-     Am           Em          Dm              E
-Que pena, mira que pena, que mi mechero no tiene piedra.
-      Am            Em             Dm          E
-Quien pudiera quien pudiera pintar olores en la arena.
+     Am           Em
+Que pena, mira que pena,
+     Dm              E
+que mi mechero no tiene piedra.
+      Am            Em
+Quien pudiera quien pudiera
+       Dm          E
+pintar olores en la arena.
 
 Cm     Gm    Dm         E
 Veneno negro yo tengo en la sangre

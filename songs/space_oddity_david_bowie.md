@@ -63,8 +63,10 @@ And I think my spaceship knows which way to go
          Fm              C             F
 Tell my wife I love her very much she knows
 
-G                 E7              Am                      C/G
-Ground control to Major Tom, your circuit's dead, there's something wrong
+G                 E7
+Ground control to Major Tom,
+     Am                      C/G
+your circuit's dead, there's something wrong
         D7/F#
 Can you hear me Major Tom?
         C

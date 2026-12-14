@@ -11,8 +11,10 @@ song_tags:
 Intro:
 C
 
-C                                                  F
-Hace mucho que aprendí estructurar mi vida para ser feliz
+C
+Hace mucho que aprendí
+                            F
+estructurar mi vida para ser feliz
 
                C
 Una garrafa me bebi
@@ -38,8 +40,10 @@ Dice la gente que vamos rapido
 Am                                   F
 Que a nuestra edad es raro pensar lo que pienso yo
 
-C               G            F          E
-Tal vez yo muera antes que los demas, que los demas
+C               G            F
+Tal vez yo muera antes que los
+         E
+demas, que los demas
 
 Am
 Salieron a empujones de forma incontrolada
@@ -59,8 +63,10 @@ Yo me acuerdo de una tarde un bombero en 3 minutos
 F
 Le daba la torta la cara de un camionero
 
-Am                                         F
-Que vendia, vendía vendia vendia sandias de carton,
+Am
+Que vendia,
+                               F
+vendía vendia vendia sandias de carton,
 
             C                        G
 Y no me sabe mal, volverte a decir lo que paso

@@ -30,8 +30,10 @@ Todos los días soñaba en una nueva canción
 Dm               C                 G
 decía que su vida en la tierra no tenía valor.
 
-C                 G   Am            F             C
-Tras la rama el oso rie, ahora es mucho mas feliz que antes
+C                 G   Am
+Tras la rama el oso rie,
+           F             C
+ahora es mucho mas feliz que antes
 G               F
 va descalzo y lo saludo
 G

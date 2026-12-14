@@ -51,10 +51,14 @@ D         Bm          Em         Asus4  A
 G            Em     F#m           Asus4  A
  For showing me the meaning of succe-e-e-ess
 
-Dmaj7sus2    Bm  Bmadd11        Em7*                 A6
-Ooh, ooh-ooh-ooh-ooh-ooh, well, well ... Doo doo doo doo-doo
-Dmaj7sus2    Bm  Bmadd11        Em7*                 A6
-Ooh, ooh-ooh-ooh-ooh-ooh, well, well ... Doo doo doo doo-doo
+Dmaj7sus2    Bm  Bmadd11
+Ooh, ooh-ooh-ooh-ooh-ooh, well,
+Em7*                 A6
+well ... Doo doo doo doo-doo
+Dmaj7sus2    Bm  Bmadd11
+Ooh, ooh-ooh-ooh-ooh-ooh, well,
+Em7*                 A6
+well ... Doo doo doo doo-doo
 
 D    Em           F#m     Em Em7 Em
 Woman, I know you understand
@@ -70,17 +74,23 @@ D        Bm             Em        Asus4  A
 G      Em         F#m            Asus4   A
  After all, it is written in the sta-a-a-ars
 
-Dmaj7sus2    Bm  Bmadd11        Em7*                 A6
-Ooh, ooh-ooh-ooh-ooh-ooh, well, well ... Doo doo doo doo-doo
-Dmaj7sus2    Bm  Bmadd11        Em7*                 A6
-Ooh, ooh-ooh-ooh-ooh-ooh, well, well ... Doo doo doo doo-doo
+Dmaj7sus2    Bm  Bmadd11
+Ooh, ooh-ooh-ooh-ooh-ooh, well,
+Em7*                 A6
+well ... Doo doo doo doo-doo
+Dmaj7sus2    Bm  Bmadd11
+Ooh, ooh-ooh-ooh-ooh-ooh, well,
+Em7*                 A6
+well ... Doo doo doo doo-doo
 
 Eb   Fm       Gm       Fm
 Woman, please let me explain
 Eb       Cm                 Fm        Bb
  I never meant to cause you sorrow or pain
-Ab         Fm        Gm                  Bbsus4    Bb
- So let me tell you again and again and agai-ai-ai-ain
+Ab         Fm        Gm
+ So let me tell you again
+               Bbsus4    Bb
+and again and agai-ai-ai-ain
 
   Ebmaj7 Cm         Fm                 Bb6
 I love   you! Yeah, yeah... now and forever

@@ -33,8 +33,10 @@ then you begin to make it better
 And anytime you feel the pain, hey Jude, refrain
       Bb/F      C/E    C        F         Fmaj7 F7
 Don't carry the world upon your shoulders
-                              Bb       Bb/A     Gm
-For well you know that it's a fool who plays it cool
+                              Bb
+For well you know that it's a fool
+    Bb/A     Gm
+who plays it cool
    Bb/F       C/E     C      F
 by making his world a little colder
 
@@ -52,10 +54,14 @@ then you can start to make it better
 
                          Bb      Bb/A    Gm
 So let it out and let it in, hey Jude, begin
-       Bb/F        C/E     C     F            Fmaj7  F7
-You're waiting for someone to perform with
-                                  Bb       Bb/A         Gm
-And don't you know that it's just you, hey Jude, you'll do
+       Bb/F        C/E
+You're waiting for someone
+C     F            Fmaj7  F7
+to perform with
+                                  Bb
+And don't you know that it's just you,
+    Bb/A         Gm
+hey Jude, you'll do
     Bb/F         C/E     C       F
 The movement you need is on your shoulders
 
@@ -69,7 +75,8 @@ Take a   sad song and make it better
   Bb                           F
 Remember to let her under your skin
                 C                F
-and then you'll begin to make it better, better, better, better, better, better, ahhhhhh!
+and then you'll begin to make it better,
+better, better, better, better, better, ahhhhhh!
 
 F          Eb
 Na na na   na na na na

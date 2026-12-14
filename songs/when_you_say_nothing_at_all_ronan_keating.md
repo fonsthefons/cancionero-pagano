@@ -11,58 +11,88 @@ song_tags:
 Intro:
 G  D  C  D   x2
 
-G        D        Cadd9        D           G      D   Cadd9   D
-It's amazing how you can speak right to my heart
-G         D      Cadd9          D           G      D   Cadd9   D
-Without saying a word, you can light up the dark
+G        D        Cadd9        D
+It's amazing how you can speak right
+      G      D   Cadd9   D
+to my heart
+G         D      Cadd9
+Without saying a word,
+         D           G      D   Cadd9   D
+you can light up the dark
 Cadd9                D
 Try as I may, I can never explain
 G      D             Cadd9        D
 What I hear when you don't say a thing
 
-     G             D            Cadd9         D
-The smile on your face lets me know that you need me
-          G              D           Cadd9       D
-There's a truth in your eyes saying you'll never leave me
-    G       D                      Cadd9                  D       Em  D/F#
-The touch of your hand says you'll catch me where ever I fall
-Cadd9             D                       G   D   Cadd9   D
-You say it best,  when you say nothing at all
+     G             D
+The smile on your face
+         Cadd9         D
+lets me know that you need me
+          G              D
+There's a truth in your eyes
+        Cadd9       D
+saying you'll never leave me
+    G       D                      Cadd9
+The touch of your hand says you'll catch
+                 D       Em  D/F#
+me where ever I fall
+Cadd9
+You say it best,
+D                       G   D   Cadd9   D
+when you say nothing at all
 
 G   D   C    D
 
-G       D          Cadd9       D           G      D   Cadd9   D
-All day long I can hear people talking out loud
-Em       Bm          Cadd9     D              G      D   Cadd9   D
-But when you hold me near, you drown out the crowd
+G       D          Cadd9
+All day long I can hear
+       D           G      D   Cadd9   D
+people talking out loud
+Em       Bm          Cadd9
+But when you hold me near,
+    D              G      D   Cadd9   D
+you drown out the crowd
 Cadd9                     D
 Try as they may, they can never define
 G             D           Cadd9         D
 What's been said between your heart and mine
 
-    G              D            Cadd9         D
-The smile on your face lets me know that you need me
-          G              D           Cadd9       D
-There's a truth in your eyes saying you'll never leave me
-    G              D               Cadd9                 D        Em  D/F#
-The touch of your hand says you'll catch me where ever I fall
+    G              D
+The smile on your face
+         Cadd9         D
+lets me know that you need me
+          G              D
+There's a truth in your eyes
+        Cadd9       D
+saying you'll never leave me
+    G              D               Cadd9
+The touch of your hand says you'll catch
+                D        Em  D/F#
+me where ever I fall
 Cadd9            D                        (E)
 You say it best,  when you say nothing at all
 
 E B Asus2 B  x3
 Asus2  B
 
-    G              D            Cadd9         D
-The smile on your face lets me know that you need me
-          G              D           Cadd9                Cadd9
-There's a truth in your eyes saying you'll never leave me
+    G              D
+The smile on your face
+         Cadd9         D
+lets me know that you need me
+          G              D
+There's a truth in your eyes
+        Cadd9                Cadd9
+saying you'll never leave me
 
 (softer)
 
-    G              D                Cadd9                D      Em  D/F#
-The touch of your hand says you'll catch me where ever I fall
-Cadd9             D                        G   D   Cadd9   D
-You say it best,  when you say nothing at all
+    G              D                Cadd9
+The touch of your hand says you'll catch
+                D      Em  D/F#
+me where ever I fall
+Cadd9
+You say it best,
+D                        G   D   Cadd9   D
+when you say nothing at all
 
 G  D  Cadd9 D
 
@@ -74,10 +104,13 @@ G           D               Cadd9       D
  The smile on your face, The truth in your eyes
 
 (You say it best,  when you say nothing at all)
-     G             D             Cadd9         D
- The touch of your hand, lets me know that you need me
+     G             D
+ The touch of your hand,
+        Cadd9         D
+lets me know that you need me
 
-(You say it best,  when you say nothing       at all)
+(You say it best,
+when you say nothing       at all)
  G           D                  Cadd9       D
 (You say it best,  when you say nothing at all)
  G           D                  Cadd9       D

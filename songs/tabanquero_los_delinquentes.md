@@ -24,8 +24,10 @@ que estoy esterilizao...
 F                   C   F                  C
 Que no puede comprender, que ponga Gonzalez Byass
 
-F                      D                    G  - F  - C
-la radiografia de mi higado, escrita en serigrafia
+F                      D
+la radiografia de mi higado,
+               G  - F  - C
+escrita en serigrafia
 
 Intro:
 
@@ -35,8 +37,10 @@ Yo no debia de beber
 G  - F  - C       G  - F  - C
 pero algo tengo que hacer, ¿ o no ?
 
-G  - F  - C        G  - F  - C       D
-y mientras se me ocurre algo ¡Ay tabanquero wowww!!!
+G  - F  - C        G  -
+y mientras se me ocurre
+F  - C       D
+algo ¡Ay tabanquero wowww!!!
 
 G  - F  - C   G  - F  - C
 Dame de beber,dame de beber.

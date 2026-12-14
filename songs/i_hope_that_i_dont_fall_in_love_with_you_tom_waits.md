@@ -23,7 +23,8 @@ C
   P/O = Pull Off
 
       Hope this helps,
-                  And don't forget to RATE this TAB please
+                  And don't forget
+to RATE this TAB please
                                                          Thanks
                                                              flatwound
 
@@ -36,21 +37,31 @@ C     F     G        C     F     G
   Well I hope that I don't fall in love with you
             C        F                  G
   'Cause falling in love jus' makes me blue
-             F              C                   G              C
-  Well the music plays and you display,  Your heart for me to see
-     F              C               F            G
-  I had a beer and now I hear you callin' out to me
+             F              C
+  Well the music plays and you display,
+       G              C
+Your heart for me to see
+     F              C
+  I had a beer and now
+             F            G
+I hear you callin' out to me
          C               F       G         C
   And I hope that don't fall in love with you
 
-            C                          F        G
-  Well the room is crowded,  There's people everywhere
+            C
+  Well the room is crowded,
+          F        G
+There's people everywhere
           C               F           G
   And I wonder should I offer you a chair
-           F                 C                    G                    C
-  Well if you sit down with this ol' clown, I'll take that frown and break it
-     F                  C              F                  G
-  Before the evening's gone away,  I think that we could make it
+           F                 C
+  Well if you sit down with this ol' clown,
+      G                    C
+I'll take that frown and break it
+     F                  C
+  Before the evening's gone away,
+    F                  G
+I think that we could make it
          C                 F       G         C
   And I hope that I don't fall in love with you
 
@@ -58,10 +69,14 @@ C     F     G        C     F     G
   Well the night does funny things inside a man
              C                F             G
   These old tom-cat feelings you don't understand
-          F               C                  G        C
-  When I turn around to look at you,   You light cigarette
-     F              C                  F               G
-  I wish I had the guts to bum one,   But we've never met
+          F               C
+  When I turn around to look at you,
+      G        C
+You light cigarette
+     F              C
+  I wish I had the guts to bum one,
+ F               G
+But we've never met
          C                 F       G         C
   And I hope that I don't fall in love with you
 
@@ -69,20 +84,32 @@ C     F     G        C     F     G
   I can see that you are lonesome just like me
            C               F           G
   And it being late you'd like some company
-          F              C                 G               C
-  Well I turn around to look at you,  And you look back at me
-       F                  C                     F                  G
-  The guy you're with has up and split,   The chair next to you's free
+          F              C
+  Well I turn around to look at you,
+     G               C
+And you look back at me
+       F                  C
+  The guy you're with has up and split,
+      F                  G
+The chair next to you's free
          C                  F       G        C
   And I hope the you don't fall in love with me
 
-              C                           F             G
-  Now it's closing time,            The music's fading out
+              C
+  Now it's closing time,
+      F             G
+The music's fading out
         C                      F             G
   Last call for drinks,  I'll have another stout
-          F              C                     G             C
-  When I turn around to look at you,  You're nowhere to be found
-       F                  C                             F             G
-  I search the place for your lost face,    Guess I'll have another round
-          C                  F            G               C
-  And I think that I just   fell    in   love    with    you
+          F              C
+  When I turn around to look at you,
+         G             C
+You're nowhere to be found
+       F                  C
+  I search the place for your lost face,
+            F             G
+Guess I'll have another round
+          C                  F
+  And I think that I just   fell
+      G               C
+in   love    with    you

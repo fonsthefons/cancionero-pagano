@@ -30,10 +30,14 @@ But I'm dying to, God I'm trying to
 Cause trying not to love you, only goes so far
                   Bm                    G
 Trying not to need you, is tearing me apart
-                        D                            A
-Can't see the silver lining, from down here on the floor
-                     Bm                           G
-And I just keep on trying, but I don't know what for
+                        D
+Can't see the silver lining,
+                        A
+from down here on the floor
+                     Bm
+And I just keep on trying,
+                       G
+but I don't know what for
                       Em          G
 Cause trying not to love you
                         Bm    A    E
@@ -60,10 +64,14 @@ But I'm dying to, God I'm trying to
 Cause trying not to love you, only goes so far
                   Bm                    G
 Trying not to need you, is tearing me apart
-                        D                            A
-Can't see the silver lining, from down here on the floor
-                     Bm                           G
-And I just keep on trying, but I don't know what for
+                        D
+Can't see the silver lining,
+                        A
+from down here on the floor
+                     Bm
+And I just keep on trying,
+                       G
+but I don't know what for
                       Em          G
 Cause trying not to love you
                         D
@@ -75,10 +83,14 @@ So I sit here divided, just talking to myself
 Was it something that I did
                     D
 Was there somebody else
-                         A                            Em
-When a voice from behind me, that was fighting back tears
-                      G                              Em
-Sat right down beside me, and whispered right in my ear
+                         A
+When a voice from behind me,
+                         Em
+that was fighting back tears
+                      G
+Sat right down beside me,
+                           Em
+and whispered right in my ear
                     G
 Tonight I'm dying to tell you
 
@@ -86,10 +98,14 @@ Tonight I'm dying to tell you
 That trying not to love you, only went so far
                 Bm                       G
 Trying not to need you, was tearing me apart
-                       D                               A
-Now I see the silver lining, from what we're fighting for
-                         Bm                       G
-And if we just keep on trying, we could be much more
+                       D
+Now I see the silver lining,
+                          A
+from what we're fighting for
+                         Bm
+And if we just keep on trying,
+                   G
+we could be much more
                        Em      G
 Cause trying not to love you
                            Em      G

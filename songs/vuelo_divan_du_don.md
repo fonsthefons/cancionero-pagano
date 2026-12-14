@@ -14,8 +14,10 @@ C  Em  Am  F - G
 
 C                               Em
 Tengo que decirle que hace tiempo andaba
-            Am              Em                        F
-así como si nada solitario mujeriego buscando de madrugada
+            Am              Em
+así como si nada solitario mujeriego
+                 F
+buscando de madrugada
                     G7
 en las paginas del mundo una
             C   G
@@ -48,15 +50,21 @@ la luna esta desesperada
 
          C      G7                        Am
 Porque vuelo me tiro de su boca y se que vuelo
-       Em                           F
-porque ahora vivo a dos palmos del suelo que ella pisa
-      C                     Dm                      G                C
-el corazón late deprisa y pierdo la cabeza cuando estalla su sonrisa  x2
+       Em
+porque ahora vivo a dos
+            F
+palmos del suelo que ella pisa
+      C                     Dm
+el corazón late deprisa y pierdo
+                   G                C
+la cabeza cuando estalla su sonrisa  x2
 
 C  Em  Am  F - G
 
-  C                        Em                       Am
-Tengo que decirle que hace tiempo andaba así como si nada
+  C                        Em
+Tengo que decirle que hace tiempo
+                  Am
+andaba así como si nada
                    Em                      F
 pero ahora que la tengo ya salto por la ventana
                G                         C     G
@@ -80,7 +88,11 @@ la luna esta desesperada
 
          C      G7                        Am
 Porque vuelo me tiro de su boca y se que vuelo
-       Em                           F
-porque ahora vivo a dos palmos del suelo que ella pisa
-      C                     Dm                      G                C
-el corazón late deprisa y pierdo la cabeza cuando estalla su sonrisa  x4
+       Em
+porque ahora vivo a dos
+            F
+palmos del suelo que ella pisa
+      C                     Dm
+el corazón late deprisa y pierdo
+                   G                C
+la cabeza cuando estalla su sonrisa  x4

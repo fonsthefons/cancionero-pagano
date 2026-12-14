@@ -24,32 +24,44 @@ A             E/G#       D         A
 
          A               E/G#
 If I lay here, if I just lay here
-              Dmaj7                               A
-Would you lie with me, and just forget the world.
+              Dmaj7
+Would you lie with me,
+                           A
+and just forget the world.
 
 A                 E/G#         D          A
    I don't quite know how to say how I feel
-A                 E/G#               D                   A
-   Those three words, are said too much, they're not enough.
+A                 E/G#
+   Those three words,
+               D                   A
+are said too much, they're not enough.
 
          A               E/G#
 If I lay here, if I just lay here
-              Dmaj7                               A
-Would you lie with me, and just forget the world.
+              Dmaj7
+Would you lie with me,
+                           A
+and just forget the world.
                   A                   E/G#
 Forget what we're told, before we get too old
           Dmaj7                             A
 Show me a garden that's bursting into life.
 
-A                  E/G#          D                A
-   Let's waste time, chasing cars, around our heads.
-A                 E/G#          D                  A
-   I need your grace to remind me, to find my own.
+A                  E/G#
+   Let's waste time,
+            D                A
+chasing cars, around our heads.
+A                 E/G#          D
+   I need your grace to remind me,
+                A
+to find my own.
 
          A               E/G#
 If I lay here, if I just lay here
-              Dmaj7                               A
-Would you lie with me, and just forget the world.
+              Dmaj7
+Would you lie with me,
+                           A
+and just forget the world.
                   A                   E/G#
 Forget what we're told, before we get too old
           Dmaj7                             A
@@ -57,12 +69,16 @@ Show me a garden that's bursting into life.
 
            A              E/G#
 All that I am, all that I ever was
-                Dmaj7                               A
-Is here in your perfect eyes, they're all I can see
+                Dmaj7
+Is here in your perfect eyes,
+                      A
+they're all I can see
              A                     E/G#
 I don't know where, confused about how as well
-                     Dmaj7                                   A
-just know that these things will never change for us at all.
+                     Dmaj7
+just know that these things
+                                 A
+will never change for us at all.
 
          A               E/G#
 If I lay here, if I just lay here

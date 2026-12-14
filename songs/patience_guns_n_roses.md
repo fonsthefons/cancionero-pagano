@@ -16,27 +16,35 @@ C
   Shed a tear cause I'm missing you
 G
   I'm still alright to smile
-A                              D      Dsus2 D  Dsus4 D  Dsus2 D
-  Girl I think about you every day now
+A                              D
+  Girl I think about you every day
+   Dsus2 D  Dsus4 D  Dsus2 D
+now
 C
   Was a time when I wasn't sure
        G
 But you set my mind at ease
-A                                  D       Dsus2 D  Dsus4 D  Dsus2 D
-  There is no doubt, you're in my heart now
+A
+  There is no doubt,
+              D       Dsus2 D  Dsus4 D  Dsus2 D
+you're in my heart now
 
 C             G
   Said woman, take it slow
       C                Em
 It'll work itself out fine
-C              G              D     Dsus2 D  Dsus4  D  Dsus2  D
-All we need is just a little patience
+C              G
+All we need is just
+          D     Dsus2 D  Dsus4  D  Dsus2  D
+a little patience
 C             G
   Said sugar, make it slow and
       C              Em
 It'll come together fine
-C              G              D     Dsus2 D  Dsus4  D  Dsus2  D
-All we need is just a little patience
+C              G
+All we need is just
+          D     Dsus2 D  Dsus4  D  Dsus2  D
+a little patience
 D  Dsus2 D  Dsus4  D  Dsus2  D
             Patience (whispered)
 D  Dsus2 D  Dsus4  D  Dsus2  D
@@ -65,14 +73,18 @@ C             G
   Said woman, take it slow
     C                    Em
 And things will be just fine
-C                 G             D      Dsus2 D  Dsus4  D  Dsus2  D
-You and I'll just use a little patience
+C                 G
+You and I'll just use
+          D      Dsus2 D  Dsus4  D  Dsus2  D
+a little patience
 C             G
   Said sugar, take the time
           C                    Em
 Cause the lights are shining bright
-C                G                 D     Dsus2 D  Dsus4  D  Dsus2
-You and I've got what it takes to make it
+C                G                 D
+You and I've got what it takes to make
+  Dsus2 D  Dsus4  D  Dsus2
+it
    D            Dsus2 D  Dsus4  D
 We won't fake it
  Dsus2 D                  Dsus2 D  Dsus4  D
@@ -80,8 +92,10 @@ Ahh,   I'll never break it
 Dsus2    D            Dsus2 D  Dsus4  D  Dsus2  D
  Cause I can't take it
 
-C   G   C   Em   C   G   D  Dsus2 D  Dsus4  D  Dsus2  D
-C   G   C   Em   C   G   D  Dsus2 D  Dsus4  D  Dsus2  D
+C   G   C   Em   C   G   D
+Dsus2 D  Dsus4  D  Dsus2  D
+C   G   C   Em   C   G   D
+Dsus2 D  Dsus4  D  Dsus2  D
 D  Dsus2 D  Dsus4  D  Dsus2  D
 D  Dsus2 D  Dsus4  D  Dsus2  D
 D  Dsus2 D  Dsus4  D  Dsus2  D

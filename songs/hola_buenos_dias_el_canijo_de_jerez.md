@@ -105,9 +105,15 @@ Vivo peleando en el ojo del huracán
 (Hola buenos días) Yo disparo este cañón
              G        C          D
 (Hola buenos días) Pa curarte el corazón
-             G        C             D
-(Hola buenos días) Yo te canto esta canción compare
-             G            C            D
-(Hola buenos días) Por la mañana yo me escapo por las aceras
-             G                 C                 D
-(Hola buenos días) Hola buenos días, hola buenos días, hola buenos días
+             G        C
+(Hola buenos días) Yo te
+           D
+canto esta canción compare
+             G            C
+(Hola buenos días) Por la mañana
+      D
+yo me escapo por las aceras
+             G                 C
+(Hola buenos días) Hola buenos días,
+            D
+hola buenos días, hola buenos días

@@ -11,8 +11,10 @@ song_tags:
 Intro:
                       Gm7   C7
 and tumbled into the Seine.
-     F         C/E          Bb/D           Bbm/Db
-The water was freezing; she spent a month sneezing,
+     F         C/E
+The water was freezing;
+    Bb/D           Bbm/Db
+she spent a month sneezing,
     Dm7            F/C     Gm7   C7
 but said she would do it again.
 

@@ -29,12 +29,15 @@ tus papeles llenan mis baules
 corazones de tinta y de jazmin
       Em              A     D
 porque tenia yo pa los dos una madriguera
-         B7                    Em
-con colchones en el suelo, con un grifo y una manguera
+         B7
+con colchones en el suelo,
+    Em
+con un grifo y una manguera
  G           D    Am
 pobre seria yo si tuviera que callarme
        C                            D
-que los dos pasamos hambre de comernos todas las tardes
+que los dos pasamos hambre de comernos
+todas las tardes
 
 G   D  Am  C  D   x2
 
@@ -46,26 +49,34 @@ G           C             D
 pero viendo como esta el panorama
 Am               C           B7
 sera mejor que cuente mis garrapatas
-       D               C    C                          Bm
-y si viene un dia una brisa que a mi me guie hasta tu bosque
-   D                 C    C                                 B7
-volare yo de la alegria, que no quiero que vengan vientos del norte
+       D               C
+y si viene un dia una brisa
+C                          Bm
+que a mi me guie hasta tu bosque
+   D                 C
+volare yo de la alegria,
+ C                                 B7
+que no quiero que vengan vientos del norte
 
        Em              A       D
 porque tenia yo pa los dos una madriguera
 
-    B7                           Em
-con colchones en el suelo, con un grifo y una manguera
+    B7
+con colchones en el suelo,
+      Em
+con un grifo y una manguera
 
  G          D      Am
 pobre seria yo si tuviera que callarme
       C                        D
-que los dos pasamos hambre de comernos todas las tardes
+que los dos pasamos hambre de comernos
+todas las tardes
 
 G          D      Am
 pobre seria yo si tuviera que callarme
       C                        D
-que los dos pasamos hambre de comernos todas las tardes
+que los dos pasamos hambre de comernos
+todas las tardes
 
 G   D   Em   D   C   Am   D   D
 G   D   Em   D   C   Am   D   D   G

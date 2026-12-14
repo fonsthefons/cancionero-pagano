@@ -49,8 +49,9 @@ F#5  F5       Em
 Take me to church
                                                B7
 I'll worship like a dog at the shrine of your lies
-                                                 G
-I'll tell you my sins and you can sharpen your knife
+I'll tell you my sins
+                           G
+and you can sharpen your knife
               Am
 Offer me that deathless death
           Em                       A5 G5
@@ -59,8 +60,9 @@ G5   F#5      Em
 Take me to church
                                                B7
 I'll worship like a dog at the shrine of your lies
-                                                 G
-I'll tell you my sins and you can sharpen your knife
+I'll tell you my sins
+                           G
+and you can sharpen your knife
               Am
 Offer me that deathless death
          Em                        A5 G5  G5 F#5
@@ -100,8 +102,9 @@ F#5  F5       Em
 Take me to church
                                                B7
 I'll worship like a dog at the shrine of your lies
-                                                 G
-I'll tell you my sins and you can sharpen your knife
+I'll tell you my sins
+                           G
+and you can sharpen your knife
               Am
 Offer me that deathless death
           Em                       A5 G5
@@ -144,8 +147,9 @@ G5   F#5      Em
 Take me to church
                                                B7
 I'll worship like a dog at the shrine of your lies
-                                                 G
-I'll tell you my sins and you can sharpen your knife
+I'll tell you my sins
+                           G
+and you can sharpen your knife
               Am
 Offer me that deathless death
           Em                       A5 G5  G5 F#5

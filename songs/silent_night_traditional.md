@@ -18,7 +18,8 @@ G|-0---0-------|-0-------0---|-0---0-------|-0-------0---|
 D|-------------|-----0-------|-------------|-----0-------|
 A|-------------|-------------|-------------|-------------|
 E|-3-----------|-3-----------|-3-----------|-3-----------|
-   1   2   3     1   2   3     1   2   3     1   2   3
+   1   2   3     1   2
+3     1   2   3     1   2   3
 
    D             D7            G
 e|-5-------5---|-2-----------|-3-------3---|-------------|
@@ -27,7 +28,8 @@ G|-2-----------|-2-------2---|-0---0-------|-----0-------|
 D|-0---0-------|-0-----------|-------------|---------0---|
 A|-------------|-------------|-------------|-------------|
 E|-------------|-------------|-3-----------|-3-----------|
-   1   2   3     1   2   3     1   2   3     1   2   3
+   1   2   3     1   2
+3     1   2   3     1   2   3
 
    C                           G
 e|-0-------0---|-3-----2-0---|-------0-----|-------------|
@@ -36,7 +38,8 @@ G|-0---0-------|-0---0-------|-0---0-------|-0-------0---|  x2
 D|-------------|-------------|-------------|-----0-------|
 A|-3-----------|-3-----------|-------------|-------------|
 E|-------------|-------------|-3-----------|-3-----------|
-   1   2   3     1   2   3     1   2   3     1   2   3
+   1   2   3     1   2
+3     1   2   3     1   2   3
 
    D                           G             Em
 e|-5-------5---|-8-----5-----|-3-------3/--|-7-----------|
@@ -45,7 +48,8 @@ G|-2-----------|-5-----------|-0-----------|-0-----------|
 D|-0---0-------|-0---0-------|-------------|-0-----------|
 A|-------------|-------------|-------------|-------------|
 E|-------------|-------------|-3-----------|-------------|
-   1   2   3     1   2   3     1   2   3     1   2   3
+   1   2   3     1   2
+3     1   2   3     1   2   3
 
    G             D             G
 e|-3-----------|-------------|-------------|-------------|
@@ -54,25 +58,40 @@ G|-0-----------|-2------2----|-0-----------|-------------|
 D|-------------|-0-----------|-------------|-------------|
 A|-------------|-------------|-------------|-------------|
 E|-3-----------|-------------|-3-----------|-------------|
-   1   2   3     1   2   3     1   2   3     1   2   3
+   1   2   3     1   2
+3     1   2   3     1   2   3
 
-G                         D        D7   G
-Silent night, Holy night, All is calm all is bright
-C                G                 C              G
-Round yon virgin mother and child, Holy infant so tender and mild
+G
+Silent night, Holy night,
+D        D7   G
+All is calm all is bright
+C                G
+Round yon virgin mother and child,
+C              G
+Holy infant so tender and mild
 D        D7       G Em    G       D         G
 Sleep in heavenly peace, sleep in heavenly peace.
 
-G                          D        D7      G
-Silent night, Holy night, Shepherds quake at the sight
-C                   G            C                   G
-Glories stream from Heaven afar, heavenly hosts sing Hallelujah
-D          D7         G Em  G          D          G
-Christ the Saviour is born, Christ the Saviour is born.
+G
+Silent night, Holy night,
+ D        D7      G
+Shepherds quake at the sight
+C                   G
+Glories stream from Heaven afar,
+C                   G
+heavenly hosts sing Hallelujah
+D          D7         G Em
+Christ the Saviour is born,
+G          D          G
+Christ the Saviour is born.
 
-G                         D      D7    G
-Silent night, Holy night, Son of God love's pure light
-C                  G              C                   G
-Radiant beams from thy holy face, With the dawn of redeeming grace
+G
+Silent night, Holy night,
+D      D7    G
+Son of God love's pure light
+C                  G
+Radiant beams from thy holy face,
+C                   G
+With the dawn of redeeming grace
 D     D7          G Em   G     D           G
 Jesus Lord at thy birth, Jesus Lord at thy birth.

@@ -11,22 +11,32 @@ song_tags:
 Intro:
 A Bm G G
 
-A         Bm             G            G
-  Am I alone in your heart? Have I hope with your heart?
-A                Bm                    G              G
- She's such a teaser, she's such a star.Give me a reason or gimme a chance.
+A         Bm             G
+  Am I alone in your heart?
+          G
+Have I hope with your heart?
+A                Bm
+ She's such a teaser,
+                 G
+she's such a star.Give
+         G
+me a reason or gimme a chance.
  A         Bm             G           G
   Am I alone in your heart, or am I alone...?
-                 A    Bm            G           Notes:F#,D,C#
-  It tears me apart.        Am I alone?
+                 A    Bm
+  It tears me apart.
+        G           Notes:F#,D,C#
+Am I alone?
 
 D                 G                       Em
      A
- Doing all I can do, just to be close to you. Every time that we meet,
+ Doing all I can do, just to be close to you.
+Every time that we meet,
 I skip a heartbeat.
 D                   G                         Em
        A
- Always up for a laugh, she's a pain in the arse.Every time that we meet,
+ Always up for a laugh,
+she's a pain in the arse.Every time that we meet,
 I skip a heartbeat.
 
 Verse 2: (Same as verse 1)
@@ -39,7 +49,8 @@ I'll walk you home safe, from the dark.
 
 I'll give you my jacket, I'll give you my heart.
 
-But she won't come dancing tonight, She's having the time of her life.
+But she won't come dancing tonight,
+She's having the time of her life.
 Am I alone?
 
 Doing all I can do, just to be close to you.

@@ -50,7 +50,8 @@ Y hacer bien la maleta pa quedarme en casa
         Am
 Porque esta muy deprimida
       E mayor                F
-Y se esta volviendo loca porque el sol ya no la mima
+Y se esta volviendo loca
+porque el sol ya no la mima
           E mayor
 Porque El sol ya no la toca
 
@@ -63,7 +64,8 @@ Pa decir con luz blanca y sincera q esta noche
                 E mayor
 quiero morirme a tu vera
 
-Porque te quiero como el mar quiere un pez que nada dentro
+Porque te quiero
+como el mar quiere un pez que nada dentro
 Dándole de respirar
 Protegiéndolo del viento
 
