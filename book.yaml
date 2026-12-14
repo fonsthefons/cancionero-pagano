@@ -10,4 +10,5 @@ language_tags: true
 record_added: true
 strict_tags: true
 size_hints: true
+one_song_view: true
 url: https://fonsthefons.github.io/cancionero-pagano/
