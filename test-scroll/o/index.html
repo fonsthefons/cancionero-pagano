@@ -16607,8 +16607,11 @@ if ("wakeLock" in navigator) {
 // top of a very tall page) and all the page's JS still finds them.
 (() => {
     const main = document.querySelector("main.songs");
-    document.head.append(Object.assign(document.createElement("style"),
-        { textContent: "main.songs > .song:not(.open) { display: none; }" }));
+    // Shown songs are few: lay them out fully, so their height is real from the start.
+    document.head.append(Object.assign(document.createElement("style"), { textContent:
+        "main.songs > .song:not(.open) { display: none; } main.songs > .song.open { content-visibility: visible; }" }));
+    // scroll-anchor.js would take a song appearing (0 -> full height) as a resize and move the page.
+    if (typeof songResizes !== "undefined") songResizes.disconnect();
 
     let picked = null; // the tapped song when it is not in the session
     const inSession = (id) => typeof session !== "undefined" && session.includes(id);
@@ -16616,12 +16619,17 @@ if ("wakeLock" in navigator) {
     function show() {
         const ids = typeof session !== "undefined" ? [...session] : [];
         if (picked && !ids.includes(picked)) ids.unshift(picked);
-        main.querySelectorAll(".song.open").forEach((s) => s.classList.remove("open"));
-        ids.forEach((id) => {
-            const s = document.getElementById(id);
-            s.classList.add("open");
-            main.append(s); // shown order: tapped song, then the session
-        });
+        const want = ids.map((id) => document.getElementById(id));
+        const now = [...main.querySelectorAll(".song.open")];
+        // Keep the song being read where it is on screen while others come, go or move.
+        const ref = now.find((s) => s.getBoundingClientRect().bottom > 0);
+        const before = ref?.getBoundingClientRect().top;
+        now.forEach((s) => { if (!want.includes(s)) s.classList.remove("open"); });
+        want.forEach((s) => s.classList.add("open"));
+        // Shown order: tapped song, then the session. Move songs only when the order changed.
+        const shown = [...main.querySelectorAll(".song.open")];
+        if (shown.some((s, i) => s !== want[i])) main.append(...want);
+        if (ref && want.includes(ref)) scrollBy(0, ref.getBoundingClientRect().top - before);
     }
 
     function route() {
