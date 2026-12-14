@@ -16601,44 +16601,44 @@ if ("wakeLock" in navigator) {
     });
 }
 </script>
-<script>// One-song test: the book opens on the contents; tapping a song shows only that song
-// (or, for a song in the Sing Session, the whole session in order). Every other song
-// stays in the page but display:none, so the page is short (iOS Safari crashes
-// scrolling to the top of a very tall page) and all the page's JS still finds them.
+<script>// One-song test: the contents stay on top; under them only the tapped song and the
+// Sing Session's songs (in session order) are shown. Every other song stays in the
+// page but display:none, so the page is short (iOS Safari crashes scrolling to the
+// top of a very tall page) and all the page's JS still finds them.
 (() => {
     const main = document.querySelector("main.songs");
-    const contents = document.getElementById("index");
-    document.head.append(Object.assign(document.createElement("style"), { textContent: `
-        main.songs > .song:not(.open) { display: none; }
-        body.reading #index { display: none; }
-        body:not(.reading) main.songs { display: none; }
-        .back-to-contents { display: block; margin: 1rem; font-size: 1.1rem; }` }));
-    const back = Object.assign(document.createElement("a"),
-        { href: "#index", className: "back-to-contents", textContent: "← Contenido" });
-    main.prepend(back);
+    document.head.append(Object.assign(document.createElement("style"),
+        { textContent: "main.songs > .song:not(.open) { display: none; }" }));
 
-    let contentsY = 0;
-    function route() {
-        const song = document.getElementById(location.hash.slice(1));
-        if (!song?.classList.contains("song")) {
-            main.querySelectorAll(".song.open").forEach((s) => s.classList.remove("open"));
-            document.body.classList.remove("reading");
-            scrollTo(0, contentsY);
-            return;
-        }
-        if (!document.body.classList.contains("reading")) contentsY = scrollY;
-        // `session` is session.js's list of song ids.
-        const ids = typeof session !== "undefined" && session.includes(song.id) ? session : [song.id];
+    let picked = null; // the tapped song when it is not in the session
+    const inSession = (id) => typeof session !== "undefined" && session.includes(id);
+
+    function show() {
+        const ids = typeof session !== "undefined" ? [...session] : [];
+        if (picked && !ids.includes(picked)) ids.unshift(picked);
         main.querySelectorAll(".song.open").forEach((s) => s.classList.remove("open"));
         ids.forEach((id) => {
             const s = document.getElementById(id);
             s.classList.add("open");
-            main.append(s); // session order
+            main.append(s); // shown order: tapped song, then the session
         });
-        document.body.classList.add("reading");
+    }
+
+    function route() {
+        const song = document.getElementById(location.hash.slice(1));
+        if (!song?.classList.contains("song")) return;
+        picked = inSession(song.id) ? picked : song.id;
+        show();
         song.scrollIntoView();
     }
+
+    // Keep the shown songs in step when the session changes (session.js calls setSession).
+    if (typeof setSession === "function") {
+        const set = setSession;
+        window.setSession = (ids) => { set(ids); show(); };
+    }
     addEventListener("hashchange", route);
+    show();
     route();
 })();
 </script><div style="position:fixed;bottom:0;left:0;z-index:99;background:red;color:#fff;padding:2px 6px">o</div></body>
