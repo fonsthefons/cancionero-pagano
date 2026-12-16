@@ -18,7 +18,7 @@ I've been alone with you inside my mind
 And in my dreams I've kissed
            F      G
 your lips a thousand times
-  Am                 Am/G              F    G
+  Am                 Am/G              F G
 I sometimes see you pass outside my door
 Am   Am/G    F                  A
 Hello, is it me you're looking for?
@@ -42,7 +42,7 @@ And I want to tell you so much, I love you ...
 I long to see the sunlight in your hair
     Am                 Am/G             F      G
 And tell you time and time again how much I care
-  Am                 Am/G              F    G
+  Am                 Am/G              F G
 Sometimes I feel my heart will overflow
 Am  Am/G        F               A
 Hello, I've just got to let you know
@@ -79,5 +79,5 @@ Tell me how to win your heart
 For I haven't got a clue
     Bb              Esus4 E
 but let me start by saying,
-      Am  G  F  G                      A
+      Am  G  F G A
 I love you ...

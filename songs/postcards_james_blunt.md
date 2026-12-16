@@ -51,7 +51,7 @@ Can't spell it any better
 L.O.V.E forever
             Am            C
 I hope you know that I'm sending a postcard
-   G                                        D
+   G                              D
 I don't care who sees what I sent
 
 Or if the whole world knows what's in my head
@@ -97,7 +97,7 @@ Can't spell it any better
 L.O.V.E forever
             Am            C
 I hope you know that I'm sending a postcard
-   G                                        D
+   G                              D
 I don't care who sees what I sent
 
 Or if the whole world knows what's in my head
@@ -109,7 +109,7 @@ C  G  D  Am
 You know sometimes it's hard to see
         C
 You say the world that torture me
-       Em                                 D
+       Em                            D
 But inside I know exactly how I feel
         Am
 The things that I can't say out loud
@@ -136,7 +136,7 @@ Can't spell it any better
 L.O.V.E forever
             Am            C
 I hope you know that I'm sending a postcard
-   G                                        D
+   G                              D
 I don't care who sees what I sent
 
 Or if the whole world knows what's in my head

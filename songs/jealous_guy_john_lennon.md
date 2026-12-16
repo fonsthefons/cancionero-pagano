@@ -1,0 +1,82 @@
+---
+title: Jealous Guy
+key: G
+autor: John Lennon
+link: "https://open.spotify.com/track/3D9iV6cYkYJRAPFO6DRKIE"
+added: "2026-12-15"
+song_tags:
+  english: []
+---
+
+Intro:
+  G / Em / D / / / D7 / / / Em / / /
+
+  G         Em              D   D6 [ D7 ]
+      I was dreaming of the past
+  D7                           Em   Em7
+      and my heart was beating fast.
+  Em6                    D    Dsus4 D
+      I began to lose control,
+  Em      Em7            C
+      I began to lose control.
+
+  G            Dm/F         C   Dsus4
+      I didn't mean to hurt you,
+  G             Dm/F   Bb
+      I'm sorry that I made you cry.
+  G            G/F#           Em  Em7/D
+      I didn't want to hurt you,
+  C                      G
+      I'm just a jealous guy.
+
+  G         Em          D   D6 [ D7 ]
+      I was feeling insecure,
+  D7                           Em   Em7
+      you might not love me anymore.
+  Em6                    D    Dsus4 D
+      I was shivering inside,
+  Em        Em7          C
+      I was shivering inside.
+
+  G            Dm/F         C   Dsus4
+      I didn't mean to hurt you,
+  G             Dm/F   Bb
+      I'm sorry that I made you cry.
+   G            G/F#               Em   Em7/D
+      Oh no, I didn't want to hurt you,
+  C                      G
+      I'm just a jealous guy.
+
+(Whistle part)
+   G    Em  D    D6 D7          Em     Em6      D      Em  Em7   C
+
+  G            Dm/F         C   Dsus4
+      I didn't mean to hurt you,
+  G             Dm/F   Bb
+      I'm sorry that I made you cry.
+  G            G/F#                Em  Em7/D
+      Oh no, I didn't want to hurt you,
+  C                      G
+      I'm just a jealous guy.
+
+   G         Em              D   D6 [ D7 ]
+      I was trying to catch your eyes,
+  D7                                 Em     Em7
+      thought that you was trying to hide.
+  Em6                     D  Dsus4  D
+      I was swallowing my pain,
+  Em        Em7           C
+      I was swallowing my pain.
+
+  G            Dm/F         C   Dsus4
+      I didn't mean to hurt you,
+  G             Dm/F   Bb
+      I'm sorry that I made you cry.
+   G            G/F#               Em  Em7/D
+      Oh no, I didn't want to hurt you,
+  C                      G
+      I'm just a jealous guy, watch out,
+  C                      G
+      I'm just a jealous guy, look out, babe,
+  C                      G
+      I'm just a jealous guy.

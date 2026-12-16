@@ -1,0 +1,95 @@
+---
+title: Back In The U.S.S.R.
+key: D
+autor: The Beatles
+link: "https://open.spotify.com/track/0j3p1p06deJ7f9xmJ9yG22"
+added: "2026-12-15"
+song_tags:
+  english: []
+---
+
+Intro:
+E  E7
+
+A                        D
+Flew in from Miami Beach B. O. A. C.
+C                      D
+Didn't get to bed last night
+A                            D
+On the way the paper bag was on my knee
+C                    D
+Man I had a dreadful flight
+
+                      A
+I'm back in the U.S.S.R.
+C                             D
+ You don't know how lucky you are boy
+D7                A  D E
+Back in the U.S.S.R.
+
+A                          D
+Been away so long I hardly knew the place
+C                        D
+Gee it's good to be back home
+A                           D
+Leave it till tomorrow to unpack my case
+C                    D
+Honey disconnect the phone
+
+                      A
+I'm back in the U.S.S.R.
+C                             D
+ You don't know how lucky you are boy
+
+D7
+Back in the U.S.
+
+Back in the U.S.
+                  A
+Back in the U.S.S.R.
+
+         D
+Well the Ukraine girls really knock me out
+     A
+They leave the West behind
+    D
+And Moscow girls make me sing and shout
+     E7                        D7             A    D E
+That Georgia's always on my mi mi mi mi mi mi mind
+
+A  D
+C  D
+A  D
+C  D
+
+                      A
+I'm back in the U.S.S.R.
+C                             D
+ You don't know how lucky you are boy
+                      A
+I'm back in the U.S.S.R.
+
+         D
+Well the Ukraine girls really knock me out
+     A
+They leave the West behind
+    D
+And Moscow girls make me sing and shout
+     E7                        D7             A    D E
+That Georgia's always on my mi mi mi mi mi mi mind
+
+    A                                         D
+Oh, show me 'round your snow-peaked mountains way down south
+C                       D
+Take me to your daddy's farm
+A                            D
+Let me hear your balalaikais ringing out
+C                          D
+Come and keep your comrade warm
+
+                      A
+I'm back in the U.S.S.R.
+C                             D
+ You don't know how lucky you are boy
+D7                A   D E   A
+Back in the U.S.S.R.

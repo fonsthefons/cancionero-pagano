@@ -20,7 +20,7 @@ Em G D C (x2)
 from college she was always around
            Em                      G
    We were good for each other but some
-                            D      C
+                            D   C
 things they just don't work out
               Em
    There were tears
@@ -30,7 +30,7 @@ in my eyes when she walked away
    We had plans to get married some day
            Em                      G
    But the promises were broken before
-                 D       B
+                 D   B
 they were even made:
 
 CHOURS:

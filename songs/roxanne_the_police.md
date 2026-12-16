@@ -1,0 +1,96 @@
+---
+title: Roxanne
+key: Em
+autor: The Police
+capo: "3"
+link: "https://open.spotify.com/track/0SYRVn2YF7HBscQEmlkpTI"
+added: "2026-12-15"
+song_tags:
+  english: []
+---
+
+Intro:
+Em Bm/D Em Bm/D Cmaj7 Dsus4 Esus4
+
+    Em       Bm/D                   Cmaj7              Bm7
+Rox-anne...       You don't have to put on the red light
+Am7                  Dsus4                 Esus4
+   Those days are ov-er, you don't have to sell your body to the night
+    Em       Bm/D                   Cmaj7              Bm7
+Rox-anne...       You don't have to wear that dress tonight
+Am7                     Dsus4            Esus4
+   Walk the streets for money, you don't care if it's wrong or if it's right
+
+    Am7      Dsus4                  Esus4
+Rox-anne...       You don't have to put on the red light
+    Am       Dsus4                  Esus4                E7sus4
+Rox-anne...       You don't have to put on the red light
+
+Am  G
+Rox-anne....    (put on the red light)
+C  D
+Rox-anne....    (put on the red light)
+D   Em
+Rox-anne....    (put on the red light)
+D/A G
+Rox-anne....    (put on the red light)
+C  D                                 Esus4  Em
+Rox-anne....    (put on the red light) Oh!
+
+    Em       Bm/D
+I loved you since I knew you
+   Cmaj7              Bm7
+I wouldn't talk down to you
+Am7                  Dsus4
+I have to tell you just how I feel
+Esus4
+I won't share you with another boy
+   Em       Bm/D
+You know my mind is made up
+   Cmaj7              Bm7
+So put away your make up
+Am                    Dsus4
+Told you once, I won't tell you again
+Esus4
+It's a bad way
+
+    Am7      Dsus4                  Esus4
+Rox-anne...       You don't have to put on the red light
+    Am7      Dsus4                  Esus4                E7sus4
+Rox-anne...       You don't have to put on the red light
+
+Am  G
+Rox-anne....    (put on the red light)
+C  D
+Rox-anne....    (put on the red light)
+D   Em
+Rox-anne....    (put on the red light)
+D/A G
+Rox-anne....    (put on the red light)
+C  D
+Rox-anne....    (put on the red light)
+
+D   Em
+Rox-anne....    (put on the red light)
+D/A G
+Rox-anne....    (put on the red light)
+C  D
+Rox-anne....    (put on the red light)
+D   Em
+Rox-anne....    (put on the red light)
+D/A G
+Rox-anne....    (put on the red light)
+C  D
+Rox-anne....    (put on the red light)
+D   Em
+Rox-anne....    (put on the red light)
+D/A G
+Rox-anne....    (put on the red light)
+C  D
+Rox-anne....    (put on the red light)
+D   Em
+Rox-anne....    (put on the red light)
+D/A G
+Rox-anne....    (put on the red light)
+C  D
+Rox-anne....    (put on the red light)

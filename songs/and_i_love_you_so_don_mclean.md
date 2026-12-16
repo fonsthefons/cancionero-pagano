@@ -25,7 +25,7 @@ I guess they understand
 How lonely life has been.
                  Bm   D
 But life began again
-                                A
+                          A
 The day you took my hand.
 
 A   Aaug                      Bm

@@ -30,9 +30,9 @@ refusing to believe me,
         D7
 You're always there.
 
-                          Gm            Cm
+                          Gm        Cm
 And even though I don't invite you,
-                        Gm      Ebmaj7
+                        Gm   Ebmaj7
 And your presence is a pain,
 Eb                              D
 You always let me be just who I am,

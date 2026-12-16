@@ -20,11 +20,11 @@ These mist covered mountains
 Are home now for me
         D#m/A#       G#m     D#m
 But my home is the low lands
-                E       F#sus4
+                E  F#sus4
 And always will be
      F#         G#m     D#m
 Someday you'll return to
-                      E      C#m7   F#sus4
+                      E     C#m7 F#sus4
 Your valleys and your farms
            F#        G#m
 And you'll no longer burn
@@ -41,11 +41,11 @@ Through these fields of destruction
 Baptisms of fire
       D#m/A#        G#m      D#m
 I've witnessed your suffering
-                      E       F#sus4   F#
+                      E    F#sus4 F#
 As the battle raged higher
                     G#m         D#m
 And though they did hurt me so bad
-                  E     C#m     F#sus4
+                  E   C#m F#sus4
 In the fear and alarm
     F#       G#m
 You did not desert me
@@ -55,11 +55,11 @@ My brothers in arms
 | G#m  E  | C#m  E  | G#m
 E  | C#m | G#m   E F# | G#m |
 
-           F#              G#m      B    F#
+           F#              G#m   B F#
 There's so many different worlds
    B               E     F#
 So many different suns
-    F#               G#m     B   F#
+    F#               G#m   B F#
 And we have just one world
         B                E      E
 But we live in different ones
@@ -73,11 +73,11 @@ Now the sun's gone to hell   and
 The moon's riding high
        D#m/A#      G#m    D#m
 Let me bid you farewell
-                 E      F#
+                 E   F#
 Every man has to die
                          G#m      D#m
 But it's written in the starlight
-                        E    C#m    F#sus4
+                        E   C#m F#sus4
 And every line in your palm
         F#           G#m
 We're fools to make war

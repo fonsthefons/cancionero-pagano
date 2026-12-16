@@ -130,11 +130,11 @@ que has vení'o te puedes ir yendo (Vámonos)
 
             F
 Wuff, wuff
-            G   Em
+           G Em
 Vamos Kiko
         Am
 Díselo
-                F   G
+               F G
 Dale tu veneno
       Em        Am
 Eso e', eso e', eso e'

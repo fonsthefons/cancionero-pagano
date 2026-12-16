@@ -73,5 +73,5 @@ Oh God, how I need You
 
    G/B   C         G/D      C
 My one defense, my righteousness
-   G/D        D    G   C    G
+   G/D        D    G   C G
 Oh God, how I need You

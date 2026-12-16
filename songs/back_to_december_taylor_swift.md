@@ -143,5 +143,5 @@ turn around and change my own mind
      Am                G
 I go back to December all the time
 
-C    Am  F           C     Am  F
+C    Am  F           C   Am F
             All the time

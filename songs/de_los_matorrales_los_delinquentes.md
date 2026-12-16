@@ -88,7 +88,7 @@ C           D              Bm7              Em
 Yo me amarro los cordones  y empiezo a correr
 C           D              Bm7              Em
 Ojos pardos como el humo cuando duermo me consumo
-C           D              Bm7              Em
+C           D              Bm7          Em
 Yo me tapo las orejas y empiezo a volar
           Am
 Lejos de tiiii.....

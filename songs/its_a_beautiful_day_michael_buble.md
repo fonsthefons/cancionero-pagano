@@ -18,7 +18,7 @@ I don't know why you think that you could hold me
 When you couldn't get by by yourself
                  G                      Am
 And I don't know who would ever want to tear
-             F                 C
+             F              C
 the seam of someone's dream
            G
 Baby, it's fine,

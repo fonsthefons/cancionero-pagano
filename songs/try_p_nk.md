@@ -15,13 +15,13 @@ Am    F    C    G
 Am    F    C    G
 Am    F    C    G
 
- Am            F               C      G
+ Am            F               C   G
  Ever wonder about what he's doing
- Am          F             C      G
+ Am          F             C G
  How it all turned to lies
  Am             F             C      G
  Sometimes I think that it's better
-    Am      F      C    G
+    Am      F     C G
  To never ask why
 
  Am    F     C    G
@@ -50,11 +50,11 @@ Am    F    C    G
 
  Am             F               C      G
  Funny how the heart can be deceiving
-  Am               F           C      G
+  Am               F           C G
  More than just a couple times
-Am          F               C      G
+Am          F               C   G
  Why do we fall in love so easy
-Am               F        C      G
+Am               F        C G
  Even when it's not right
 
  Am    F     C    G
@@ -83,11 +83,11 @@ Am               F        C      G
 
  Am            F                C      G
  Ever worried that it might be ruined
-      Am               F          C     G
+      Am               F         C G
  And does it make you wanna cry?
   Am                     F                 C     G
  When you're out there doing what you're doing
- Am            F          C     G
+ Am            F          C G
  Are you just getting by?
           Am           F          C    G
  Tell me are you just getting by by by
@@ -120,9 +120,9 @@ Am               F        C      G
  You gotta get up and try try
   Am    F    C    G    Am    F    C    G
  Try
-               Am        F      C    G
+               Am        F      C G
  You gotta get up and try try try
-           Am        F      C     G
+           Am        F      C G
  Gotta get up and try try try
 
  Am    F    C    G

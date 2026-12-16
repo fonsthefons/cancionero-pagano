@@ -25,7 +25,7 @@ me a reason or gimme a chance.
   Am I alone in your heart, or am I alone...?
                  A    Bm
   It tears me apart.
-        G           Notes:F#,D,C#
+        G   Notes:F#,D,C#
 Am I alone?
 
 D                 G                       Em

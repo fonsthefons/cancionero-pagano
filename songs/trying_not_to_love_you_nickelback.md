@@ -38,11 +38,11 @@ from down here on the floor
 And I just keep on trying,
                        G
 but I don't know what for
-                      Em          G
+                      Em     G
 Cause trying not to love you
-                        Bm    A    E
+                        Bm  A E
 Only makes me love you more
-                        Bm    A    E
+                        Bm  A E
 Only makes me love you more
 
 Bm         A      E                      Bm
@@ -72,7 +72,7 @@ from down here on the floor
 And I just keep on trying,
                        G
 but I don't know what for
-                      Em          G
+                      Em     G
 Cause trying not to love you
                         D
 Only makes me love you more
@@ -110,7 +110,7 @@ we could be much more
 Cause trying not to love you
                            Em      G
 Oh, yeah, trying not to love you
-                        Bm    A    E
+                        Bm  A E
 Only makes me love you more
-                        Bm    A    E
+                        Bm  A E
 Only makes me love you more

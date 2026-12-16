@@ -81,7 +81,7 @@ C            D        G     D/F#         Em
   And then I tell her, as I turn off the light:
            C
 I say: "My darling,
-         D           G      D/F#     Em
+         D           G      D/F# Em
 you were wonderful tonight!
   D/F#          Em       C
                    Oh my darling,

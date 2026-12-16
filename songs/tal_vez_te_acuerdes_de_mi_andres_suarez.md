@@ -59,7 +59,7 @@ F                                        G
 Y cuando escuches Nessum Dorma y haya estrellas
      C          G            Am
 escapando de sí mismas con color,
-C         G        Am      G
+C         G        Am G
 vas a acordarte de mí
 F                                            G
 Y cuando llores a escondidas porque no te abraza

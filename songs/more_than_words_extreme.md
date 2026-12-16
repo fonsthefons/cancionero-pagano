@@ -100,7 +100,7 @@ Cadd9            Am7
 de-dei-dei-dei More than words
 Cadd9            Am7   C     D
   La-de-da-la-de-da    La-da More
-     G   Dsus2/F#   Dsus2/F   Esus4   Am7   D
+     G   Dsus2/F#   Dsus2/F   Esus4 Am7 D
 than wooooooooooooooooooooooooords
           G   Cadd9  G/B  Gm/Bb  Am7   G
 More than words

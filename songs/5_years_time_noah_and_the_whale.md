@@ -91,19 +91,19 @@ And I'm always pretty happy
                D                 C
 when I'm just kicking back with you
 
-                G          C      D
+                G          C   D
 And there'll be love love love
                  C
 All through our bodies
-    G          C      D
+    G          C   D
 And love love love
                  C
 All through our minds
-                G          C      D
+                G          C   D
 And there'll be love love love
           C
 All over her face
-    G          C      D
+    G          C   D
 And love love love
           C
 All over mine
@@ -135,7 +135,7 @@ We might not speak
 Oh in five years time
              C
 We might not get along
-   G          C       D
+   G          C    D
 In five years time
                C          G     C  D  C
 You might just prove me wrong

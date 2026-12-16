@@ -28,7 +28,7 @@ Let me forget, there are such places
        Dm7/G       G7     | Cmaj7 G13 | [ C ]
 They remind me too much of you
 
-C        C7          F          Faug  F6
+C        C7          F        Faug F6
   Must I evermore be haunted?
           G                 |  C     G  |
 Day after day, my whole life through

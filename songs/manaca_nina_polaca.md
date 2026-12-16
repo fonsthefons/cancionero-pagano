@@ -53,7 +53,7 @@ Yo quiero subir un vídeo a mi historia
 sonriendo mucho con críos en favelas
                              D
 Ir de interraíl comiendo en McDonals
-                           F#m           D
+                           F#m   D
 Tengo 20 años, hotel 5 estrellas
                             A
 Joder hay polvo en mi encimera

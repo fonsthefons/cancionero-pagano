@@ -21,7 +21,7 @@ Cadd9  G/B  Am7      G    G/B  Cadd9  D
 On     our  way back home
              Cadd9  G    G/B  Cadd9  D
 We're on our way    home
-             Cadd9  Gadd9    G/B  Cadd9
+             Cadd9  Gadd9 G/B Cadd9
 We're on our way    home
       Cadd9  G
 We're going  home.
@@ -56,7 +56,7 @@ Cadd9  G/B Am7      G   G/B  Cadd9  D
 On     our way back home
              Cadd9 G   G/B  Cadd9  D
 We're on our way   home
-             Cadd9 Gadd9    G/B  Cadd9
+             Cadd9 Gadd9 G/B Cadd9
 We're on our way   home
       Cadd9   G
 We're going  home.
@@ -76,7 +76,7 @@ Cadd9  G/B Am7      G   G/B  Cadd9  D
 On     our way back home
 D            Cadd9  G   G/B  Cadd9  D
 We're on our way    home
-D            Cadd9  Gadd9    G/B  Cadd9
+D            Cadd9  Gadd9 G/B Cadd9
 We're on our way    home
       Cadd9  G
 We're going  home.

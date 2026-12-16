@@ -36,7 +36,7 @@ Just have a little patience
 I'm still hurting from a love I lost
                  Em     G    Cadd9 D
 I'm feeling your frustration
-               Em   G        Cadd9    D
+               Em   G        Cadd9 D
 Any minute all the pain will stop
 
          Cadd9           G/B                Cadd9
@@ -61,7 +61,7 @@ Patience
 I really wanna start over again
                     Em     G  Cadd9  D
 I know you wanna be my salvation
-                   Em   G    Cadd9    D
+                   Em   G    Cadd9 D
 The one that I can always depend
 
          Cadd9

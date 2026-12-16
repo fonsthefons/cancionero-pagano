@@ -51,7 +51,7 @@ She's ahead of her time
 
 Dm7   G7                   C    Am
 Ohhh.. and she never gives out
-                    Bb    E
+                    Bb E
 And she never gives in
          E7          A     A7
 She just changes her mind
@@ -84,7 +84,7 @@ She's ahead of her time
 
 Dm7   G7                   C    Am
 Ohhh.. and she never gives out
-                    Bb    E
+                    Bb E
 And she never gives in
          E7          A     A7
 She just changes her mind

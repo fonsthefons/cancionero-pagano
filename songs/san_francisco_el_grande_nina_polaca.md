@@ -28,7 +28,7 @@ Salgo de aquí a pedazos y orgullo herido
 Hierve cada bocanada que respiro
                     B7
 Me siento en el infierno
-                 E       F#m
+                 E    F#m
 y es julio en mi piso
                            B
 Y vuelvo a ser todos los atontados
@@ -37,7 +37,7 @@ Que venden su amor propio por un par de abrazos
                                    A
 Cuando tú has caído, yo me hundí contigo
 Y cuando tú has fallado,
-               F#m    B   E
+               F#m   B E
 yo he pegado el tiro
                                    A
 Me va a costar mirar tu lado de la cama
@@ -79,7 +79,7 @@ Que venden su amor propio por un par de abrazos
                                    A
 Cuando tú has caído, yo me hundí contigo
 Y cuando tú has fallado,
-               F#m    B   E
+               F#m   B E
 yo he pegado el tiro
                                    A
 Me va a costar mirar tu lado de la cama

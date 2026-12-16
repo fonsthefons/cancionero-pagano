@@ -13,17 +13,17 @@ Intro:
 
 |C          | F  C  F    |
 
-F                             C   F
+F                            C F
 She broke down and let me in
 
 |C          | F  C  F    |
 
-F                              C   F
+F                            C F
 Made me see   where I'd been
 
 |C          | F  C  F    |
 
-F    C    F                     C    F
+F    C    F                     C F
             Been down one time,
                 C    F
 been down two times
@@ -41,19 +41,19 @@ Dm                   C     F     C   F       C  F
 |Dm     C |
  Hmmmmmmm
 
-F                                     C    F
+F                                   C F
 You don't know what it means to win
 
 |C          | F  C  F    |
 
-F                             C   F
+F                           C F
 Come round and see me again
 
 |C          | F  C  F    |
 
-F    C    F                     C    F
+F    C    F                     C F
             Been down one time,
                 C     F
 been down two times
-Dm                   C     F     C   F
+Dm                   C     F   C F
    Hmm, never going back again

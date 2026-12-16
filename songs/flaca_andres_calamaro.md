@@ -23,7 +23,7 @@ Flaca, no me claves,
 Tus puñales, por la espalda,
        G             D
 Tan profundo, no me duelen,
-             G       D
+             G   D
 no me hacen mal.
   G          B7
 Lejos, en el centro,
@@ -31,7 +31,7 @@ Lejos, en el centro,
 de la tierra, las raices,
       G            D
 del amor, donde estaban,
-    G         D
+    G     D
 quedaran.
 
 G
@@ -72,7 +72,7 @@ compañero, un perro ideal,
 que aprendio a ladrar, y a
              D
 volver al hogar,
-              G        D
+              G     D
 para poder comer...
 
   G                B7
@@ -81,7 +81,7 @@ Flaca, no me claves,
 Tus puñales, por la espalda,
        G             D
 Tan profundo, no me duelen,
-             G       D
+             G   D
 no me hacen mal.
   G          B7
 Lejos, en el centro,
@@ -89,7 +89,7 @@ Lejos, en el centro,
 de la tierra, las raices,
       G            D
 del amor, donde estaban,
-    G         D
+    G     D
 quedaran.
 
 G  B7  Em  C  G  D  G  D  x7

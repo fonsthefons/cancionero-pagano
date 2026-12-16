@@ -72,7 +72,7 @@ We what da land folks loves to cook
 Under da sea we off da hook
           F                    G
 We got no troubles, life is da bubbles
-         F    C           G     C
+         F    C           G  C
 Under da sea,   Under da sea
 C               F
   Since life is sweet here,

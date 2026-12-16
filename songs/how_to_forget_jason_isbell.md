@@ -56,7 +56,7 @@ Dm                 G
 Teach me how to forget,
       C                  Am
 cause I ain't sorry just yet
-Dm                G       C         Am
+Dm                G       C      Am
 Teach me how to unlearn a lesson
 
 C   Am
@@ -86,7 +86,7 @@ Dm                 G
 Teach me how to forget,
       C                  Am
 cause I ain't sorry just yet
-Dm                G       C         Am
+Dm                G       C      Am
 Teach me how to unlearn a lesson
 
 Dm  G  Am
@@ -102,7 +102,7 @@ Dm                 G
 Teach me how to forget,
       C                  Am
 cause I ain't sorry just yet
-Dm                G       C         Am
+Dm                G       C      Am
 Teach me how to unlearn a lesson
 
 Dm                 G      C                   Am

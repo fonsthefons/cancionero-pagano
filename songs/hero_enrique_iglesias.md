@@ -63,11 +63,11 @@ Have I lost my mind?
         C            D      G
 I don't care, you're here tonight.
 
-G     D             Cadd9    G
+G     D             Cadd9 G
 I can be your hero, baby.
-G     D             Cadd9    G
+G     D             Cadd9 G
 I can kiss away the pain.
-G      D               Cadd9    G
+G      D               Cadd9 G
 I will stand by you forever.
 G       D               Cadd9
 You can take my breath away.

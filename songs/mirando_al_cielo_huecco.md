@@ -12,17 +12,17 @@ song_tags:
 Intro:
 C  G  Am  Em  F  C  F  G
 
-C                        G                  (Ab)
+C                        G          (Ab)
 Los mejores años de nuestras vidas.
       Am                   E
 Las mejores lunas sabor a miel.
  F                          C
 Tus manos traviesas nunca se olvidan
-G                            F         G
+G                            F   G
 Tu boca impaciente sobre mi piel
 C                              G
 Siento dentro que se acaban mis
-               (Ab)
+     (Ab)
 días
    Am                          E
 El siguiente héroe caído puedo ser
@@ -60,7 +60,7 @@ Los mejores años de nuestras vidas
 Se los estoy dando no se a qué o a quién
 F                               C
 Me he emboscao? en una misión suicida
-   G                   F        G
+   G                   F     G
 Esta puede ser la última vez
 
              C         G

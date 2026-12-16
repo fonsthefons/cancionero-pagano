@@ -44,7 +44,7 @@ Dejarse llevar suena demasiado bien.
 Jugar al azar,
  A       E          D            A
 nunca saber donde puedes terminar...
-E          Bm       A    E
+E          Bm  A E
     o empezar.
 
 Bm     A

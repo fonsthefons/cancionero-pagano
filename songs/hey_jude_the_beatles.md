@@ -56,7 +56,7 @@ then you can start to make it better
 So let it out and let it in, hey Jude, begin
        Bb/F        C/E
 You're waiting for someone
-C     F            Fmaj7  F7
+C     F         Fmaj7 F7
 to perform with
                                   Bb
 And don't you know that it's just you,

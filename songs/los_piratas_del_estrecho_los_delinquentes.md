@@ -10,10 +10,10 @@ song_tags:
 Intro:
 Em
 
-Em               F                Em          F
+Em               F                Em   F
 Esta es la canción de un viaje en tren
 
-Em          F                  Em             F
+Em          F                Em F
 Una expedición de alto nivel
 
  Em         G             Am
@@ -41,10 +41,10 @@ Em             G           Am
 Va por los rincones de Tarifa
                B7         Em
 Y el viento allí le da caló
-            F                Em           G
+            F                Em G
 Le vuelve loco hasta el corazón
 
-Em                  F         Em    F
+Em                  F         Em F
 Olé mi manué nadie canta como él
 Em                            F            Em   G
 Como le gusta a él dar la respuesta sin querer
@@ -56,7 +56,7 @@ Dibuja tus sueños en el aire....abrub..
 Am        B7           Em
 Tiene un mapa en los pies
 (Se mira cuando duda de la vida)
-C          B7       Am   B7        C           D
+C          B7       Am   B7        C    D
 Siempre acaba bien todo lo que empieza?
 
 G           D           Em

@@ -17,7 +17,7 @@ F           Am
  Such a holiday
 Am               |      Am Am/G |
 Ooh, you're a holiday
-F            Am       G
+F            Am  G
   Such a holiday
 
      C                        G
@@ -35,7 +35,7 @@ Am    Am/G F                       Am
 Don't be - lieve that it's all the same
 Am
 Can't think what I've just said
-Am  Am/G  F                 Am      G
+Am  Am/G  F                 Am   G
 Put a     soft pillow on my head
 
 C                    G
@@ -71,7 +71,7 @@ Ooh, you're a holiday, ev'ry   day
 Such a holiday
 Am
 Now it's my turn to say,
-    Am/G F                Am     G
+    Am/G F                Am  G
 And I    say you're a holiday
 
      C                        G

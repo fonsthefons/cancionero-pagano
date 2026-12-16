@@ -38,7 +38,7 @@ Am                  E C                E
    Just one more hit   and I'll be fine
 Am            F        G
    I swear to God this
-           C          F      E7
+           C          F  E7
 will be my one last time
 
        Am             E
@@ -66,7 +66,7 @@ Am                  E C                E
    Voice in my head    will soon be fed
 Am        F        G
    By the vultures
-            C           F      E7
+            C           F  E7
 that circle round the dead
 
        Am             E
@@ -96,7 +96,7 @@ Dm            E         Am             C
    Staring at sidewalks    hiding my track marks
 Dm           E            Am
    I left my best friends
-            C           E       E7
+            C           E  E7
 or did they just leave me?
 
 Am E   C F Dm C E
@@ -127,13 +127,13 @@ Fallen leaves, fallen leaves,
           C            E
 fallen leaves on the ground
 
-       Am             E      C
+       Am             E   C
 Run away before you drown
          F              Dm
 Fallen leaves, fallen leaves,
           C            E
 fallen leaves on the ground
-       Am             E      C
+       Am             E   C
 Run away before you drown
          F              Dm
 Fallen leaves, fallen leaves,

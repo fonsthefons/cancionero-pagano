@@ -1,0 +1,78 @@
+---
+title: Gimme Shelter
+key: B
+autor: The Rolling Stones
+capo: "2"
+link: "https://open.spotify.com/track/14uQWXYRflpBP8J6olZ8mH"
+added: "2026-12-15"
+song_tags:
+  english: []
+---
+
+Intro:
+B A G  6x
+
+B
+Oh, a storm is threat'ning
+My very life today
+If I don't get some shelter
+Oh yeah, I'm gonna fade away
+
+B    A        G
+War, children, it's just a shot away
+It's just a shot away
+B    A        G
+War, children, it's just a shot away
+It's just a shot away
+
+B
+Ooh, see the fire is sweepin'
+My very street today
+Burns like a red coal carpet
+Mad bull lost its way
+
+B    A        G
+War, children, it's just a shot away
+It's just a shot away
+B    A        G
+War, children, it's just a shot away
+It's just a shot away
+B A G . . . .
+
+B     A
+Rape, murder!
+G
+It's just a shot away
+It's just a shot away
+
+B     A
+Rape, murder!
+G
+It's just a shot away
+It's just a shot away
+
+B
+The floods is threat'ning
+My very life today
+Gimme, gimme shelter
+Or I'm gonna fade away
+
+B    A        G
+War, children, it's just a shot away
+It's just a shot away
+B
+It's just a shot away
+A
+It's just a shot away
+G
+It's just a shot away
+
+           B     A      G
+I tell you love, sister, it's just a kiss away
+It's just a kiss away
+B
+It's just a kiss away
+A
+It's just a kiss away
+G
+It's just a kiss away

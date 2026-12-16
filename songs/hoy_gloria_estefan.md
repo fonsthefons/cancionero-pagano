@@ -15,7 +15,7 @@ G#m                   F#
 Tengo marcado en el pecho,
                         E
 todos los días que el tiempo
-          F#         B    B/A#m
+          F#         B B/A#m
 no me dejó estar aquí.
 
 G#m                 F#

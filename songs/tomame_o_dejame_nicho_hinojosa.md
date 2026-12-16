@@ -13,7 +13,7 @@ D
 
 D        A
 Tómame o déjame
-     G           A           D    D/C#    Bm
+     G           A           D   D/C# Bm
 pero no me pidas que te crea más
        G              A
 cuando llegas tarde a casa
@@ -24,13 +24,13 @@ pues tu ropa huele a leña de otro hog-a-ar
 
 D        A
 Tómame o déjame
-        G              A        D     D/C#    Bm
+        G              A        D   D/C# Bm
 si no estoy despierto, déjame soñar
       G           A
 no me beses en la frente
       D     D/C#   Bm
 sabes que te oí llegar
-     G           A        D      A7
+     G           A        D   A7
 y tu beso sabe a culpabilidad
 
         D             A                Bm
@@ -50,7 +50,7 @@ ni te espío ni te quito libertad
 pero si dejas el nido
       D       D/C# Bm
 si me vas a abandonar
-      G            A             D     A
+      G            A             D  A
 házlo antes de que empiece aclarear
 
         D             A                Bm

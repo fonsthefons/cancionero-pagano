@@ -67,5 +67,5 @@ Tu forma de mirar y sonreír
 Que no me atrevo a hablar
      Em           F
 Confesarte lo que hay
-    G              C     Em       F    G     C
+    G              C     Em       F   G C
 Que no quiero escribirte por WhatsApp

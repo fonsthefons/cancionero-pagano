@@ -27,7 +27,7 @@ But I can see
 How strong a man I'm gonna have to be
            G                   D
 To do for you what comes so naturally
-                    Em       C
+                    Em   C
 It's in the way you move
 
 Am         D

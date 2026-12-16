@@ -17,7 +17,7 @@ C
 I set out to get you with a fine tooth comb.
       F
 I was soft inside,
-                          C     F C
+                          C  F C
 there was something goin' on
 C
 You do something to me that I can't explain

@@ -35,7 +35,7 @@ No reason for words to rhyme
                  Bb         D
 'Cause if you're bleeding, so am I.
 
-          D     F#m           D     F#m
+          D     F#m           D  F#m
 A wishful look,      a hesitate,
        D                    F#m             G
 You're hoping I will notice that you're not OK.

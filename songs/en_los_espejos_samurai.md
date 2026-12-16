@@ -44,7 +44,7 @@ F
 ¿Qué más te puedo dar?
 G                           Am      Em
 ¿Cómo hacer que sigas aquí mañana?
- F                           G              Dm
+ F                           G           Dm
 Dime qué falta para que no me pidas nada
 
 Am              F                     G
@@ -75,7 +75,7 @@ Ah, haz que algo me encaje
 
 F
 ¿Qué más te puedo dar?
-G                              Am      Em
+G                              Am  Em
 ¿Cómo hacer que sigas aquí mañana?
 F                             G        E
 Si te tengo delante y no me salen las palabras

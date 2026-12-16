@@ -52,9 +52,9 @@ Te comenté mi pura ideología
 Bm      A               D
 por mis cojones que podré volar
 
-G       A               D
+G       A       D
 Aaaaaahh aaaaah
-G       A               D
+G       A       D
 Aaaaaahh aaaaah
 
 D
@@ -98,7 +98,7 @@ Te comenté mi triste ideología
 Bm      A               D
 por mis cojones que podré volar
 
-G       A               D
+G       A       D
 Aaaaaahh aaaaah
-G       A               D
+G       A       D
 Aaaaaahh aaaaah

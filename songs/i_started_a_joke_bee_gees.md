@@ -23,7 +23,7 @@ G            Bm   C
 I started a joke
                   D          G      Bm   C
 Which started the whole world crying
-    D         G   Bm   C
+    D         G  Bm C
 But I didn't see
           D         G   Bm  C  D
 That the joke was on me, oh no
@@ -32,7 +32,7 @@ G            Bm   C
 I started to cry
                   D          G        Bm   C
 Which started the whole world laughing
-       D          G      Bm   C
+       D          G  Bm C
 Oh, if I'd only seen
          D            G
 That the joke was on me
@@ -52,7 +52,7 @@ G            Bm      C
 'Til I finally died
                  D            G      Bm   C
 Which started the whole world living
-  C    D       G      Bm   C
+  C    D       G     Bm C
 Oh, if I'd only seen
          D           G
 That the joke was on me
@@ -72,9 +72,9 @@ G            Bm    C
 'Til I finally died
                   D           G      Bm   C
 Which started the whole world living
-       D          G      Bm   C
+       D          G  Bm C
 Oh, if I'd only seen
-         D           G   Bm   C
+         D           G  Bm C
 That the joke was on me
 
           D         G   Bm  C  D

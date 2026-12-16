@@ -37,18 +37,18 @@ I've got the rest on my mind.
 But my heart, it don't beat,
           F
 it don't beat the way it used to.
-        C                           G            E
+        C                           G    E
 And my eyes, they don't see you no more.
         Am
 And my lips, they don't kiss,
              F
 they don't kiss the way they used to,
-        C                           G         E
+        C                           G    E
 and my eyes don't recognize you no more.
 
-     C         F       Am         G
+     C         F     Am G
 For reasons unknown;
-     C         F       Am         G
+     C         F    Am G
 for reasons unknown
 
               F
@@ -63,38 +63,38 @@ I've got the rest on my mind.
 But my heart, it don't beat,
           F
 it don't beat the way it used to.
-        C                           G        E
+        C                           G    E
 And my eyes, they don't see you no more.
         Am
 And my lips, they don't kiss,
             F
 they don't kiss the way they used to,
-        C                           G        E
+        C                           G   E
 and my eyes don't recognize you at all.
 
-     C         F       Am         G
+     C         F     Am G
 For reasons unknown;
-     C         F       Am         G
+     C         F    Am G
 for reasons unknown
 
             C              F
 I said my heart, it don't beat,
           Am               G
 it don't beat the way it used to
-        C               F           Am      G
+        C               F           Am   G
 and my eyes don't recognize you no more.
         Am               F
 And my lips, they don't kiss,
             C                 G
 they don't kiss the way they used to,
-        Am              F           C        G
+        Am              F           C    G
 and my eyes don't recognize you no more.
 
-     C         F       Am         G
+     C         F     Am G
 For reasons unknown;
-     C         F       Am         G
+     C         F    Am G
 for reasons unknown
-     C         F       Am         G
+     C         F     Am G
 For reasons unknown;
      C         F       Am         G      C
 for reasons unknown
