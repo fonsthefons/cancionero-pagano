@@ -80,7 +80,7 @@ G            A                Bm
 I can't take back the things I said
             Em           D
 And I won't say that I regret
-     A             G   A   Bm   D
+     A             G   A Bm D
 Any day that I was yours
 
 G             D

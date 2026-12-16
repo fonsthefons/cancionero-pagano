@@ -56,7 +56,7 @@ C           G               Am        F
 C      G             Am        F
    So dry your tears I say       and
 
-C     G             Am    F
+C     G             Am F
    No woman, no cry
 C     Fmaj7 Am7 Dm C F G Am7 G
    No woman, no cry
@@ -75,7 +75,7 @@ C               G              Am         F
 as it was, like a wood burnin'
             Am      F
 through the night
-C                G              Am         F
+C                G              Am      F
    Then we would cook cornmeal porridge
 C               G          Am         F
   Of which I'll share with you, (oooh).
@@ -129,7 +129,7 @@ C               G              Am         F
 as it was, like a wood burnin'
             Am      F
 through the night
-C                G              Am         F
+C                G              Am      F
    Then we would cook cornmeal porridge
 C               G          Am         F
   Of which I'll share with you, (oooh).

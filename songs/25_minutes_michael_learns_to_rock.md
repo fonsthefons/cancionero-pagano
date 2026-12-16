@@ -11,7 +11,7 @@ song_tags:
 Intro:
 F# F#7  B Bm  D#m C#
 
-F#              A#m   C#   D#m
+F#              A#m C# D#m
    After some time
                            Daug   A#
 I've finally made up my mind
@@ -48,7 +48,7 @@ I'm sorry your are
       B                      C#
    twenty five minutes too late
 
-F#               A#m   C#   D#m
+F#               A#m C# D#m
    Against the wind
                      Daug   A#
 I'm going home again

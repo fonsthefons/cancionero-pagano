@@ -136,5 +136,5 @@ Yeah yeah, well I need you
 Ooooh, I need you
        G
 Woh, I need you
-            D     G    D
+            D    G D
 Ooooh, this time

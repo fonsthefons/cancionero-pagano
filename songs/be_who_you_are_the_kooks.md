@@ -11,22 +11,22 @@ song_tags:
 Intro:
 C       E       Am          F
 Ta, ta, ta, ta, ta, ta, ta, ta
-C       E           Am      F
+C       E           Am F
 ta, ta, ta, ta, ta, ta
 C       E       Am          F
 Ta, ta, ta, ta, ta, ta, ta, ta
-C       E           Am      F
+C       E           Am F
 ta, ta, ta, ta, ta, ta
 
-C           E           Am         F
+C           E           Am  F
 You don't know, who you are
 C                 E
 The road's gonna take you,
-                  Am           F
+                  Am  F
 make you walk too far
 C          E                Am              F
 You're a liar, you're are a thief, you're a star
-C              E            Am            F
+C              E            Am F
 But you don't know who you are
 
 Am              F                      Dm
@@ -48,16 +48,16 @@ C       E       Am
 Ta, ta, ta, ta, ta, ta,
     F
 ta, ta (Baby you're a star)
-C       E           Am      F
+C       E           Am F
 ta, ta, ta, ta, ta, ta
 
-C           E      Am            F
+C           E      Am   F
 Never give up, Coltrane
-C             E               Am            F
+C             E               Am  F
 Never be a slave to your own name
 C         E              Am            F
 You're a poet, you're a fake, you're a star
-C              E           Am         F
+C              E           Am  F
 But you don't know who you are
 
 Am               F                      Dm
@@ -81,7 +81,7 @@ C       E       Am
 Ta, ta, ta, ta, ta, ta,
     F
 ta, ta (Baby you're a star)
-C       E           Am      F
+C       E           Am F
 ta, ta, ta, ta, ta, ta
 
 Eb Em Am G#aug

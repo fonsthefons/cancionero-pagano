@@ -28,7 +28,7 @@ Take all of your savings out
 We might never make it out
               Am      G
 And I was not born to drown
-        C        F C
+        C  F C
 Baby c'mon
 
                    C

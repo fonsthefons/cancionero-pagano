@@ -37,7 +37,7 @@ Em            D          C
 While she is here in my arms
        Em  D    G
 'Cause I know something
-      C            D    Em  D
+      C            D  Em D
 the prince never knew
    G      G/A      G/B      C
 Oh I will dance with Cinderella
@@ -65,7 +65,7 @@ Em            D          C
 While she is here in my arms
        Em  D    G
 'Cause I know something
-      C            D    Em  D
+      C            D  Em D
 the prince never knew
    G      G/A      G/B      C
 Oh I will dance with Cinderella
@@ -97,7 +97,7 @@ Em            D          C
 While she is here in my arms
        Em  D    G
 'Cause I know something
-      C            D    Em  D
+      C            D  Em D
 the prince never knew
    G      G/A      G/B      C
 Oh I will dance with Cinderella

@@ -34,7 +34,7 @@ hallelu-u-u-u-jah ....
 Well, your faith was strong but you needed proof
     C               Am
 You saw her bathing on the roof
-    F                        G   C            G
+    F                        G   C         G
 Her beauty and the moonlight overthrew you
     C               F       G
 She tied you to her kitchen chair

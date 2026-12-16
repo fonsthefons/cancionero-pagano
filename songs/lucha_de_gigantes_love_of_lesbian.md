@@ -34,7 +34,7 @@ Em7                       A7
 
       D7               G/B
 en un mundo descomunal
-                 C      B
+                 C   B
 siento mi fragilidad
 
 C9           Dsus
@@ -87,9 +87,9 @@ Bm                     Am7(x4)(x4)
 
 C9 - Dsus - Em7 - A7 (X2)
 
-C9              Dsus            Em7   Am7
+C9              Dsus           Em7 Am7
     Deja que pasemos sin miedo
-C9              Dsus            Em7   Am7
+C9              Dsus           Em7 Am7
     Deja que pasemos sin miedo
 C9              Dsus            Em7 ~
     Deja que pasemos...     sin miedo

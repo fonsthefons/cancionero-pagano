@@ -14,26 +14,26 @@ C Cmaj7 Am C/G
 
          C
 When you try your best,
-        Cmaj7     Am     C/G
+        Cmaj7     Am  C/G
 but you don't succeed
          C
 When you get what you want,
-    Cmaj7         Am     C/G
+    Cmaj7         Am  C/G
 but not what you need
          C
 When you feel so tired,
-    Cmaj7        Am     C/G
+    Cmaj7        Am C/G
 but you can't sleep
  C            Cmaj7 Am    C/G
 Stuck in re - ver - se.
 
          C                    Cmaj7
 When the tears come streaming down
-       Am    C/G
+       Am C/G
 your face
-         C                  Cmaj7      Am    C/G
+         C                  Cmaj7      Am C/G
 When you lose something you can't replace
-         C                    Cmaj7      Am    C/G
+         C                    Cmaj7      Am C/G
 When you love someone, but it goes to waste
          C           Cmaj7  Am   C/G   F
 Could it be  wo - rse?
@@ -84,12 +84,12 @@ C                                     G*
 I promise you that I'll learn from my mistakes
 C             Fmaj7
 Tears stream down your face
-C         G*
+C     G*
 And I
 
     F                    G
 Lights will gu - ide you home
      F            G
 And ig - nite your bones
-     F              G        C
+     F              G     C
 And I will try to fix you

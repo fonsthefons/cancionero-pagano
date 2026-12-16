@@ -43,7 +43,7 @@ hoy te vi...  y me quedé
 
    C/G       E7            Am
 Aunque soy alérgico a la franela
-     Gm7         F   Fm   Fsus2
+     Gm7         F  Fm Fsus2
 me quedé en tu cama
        Gm7          C/G   E7          Am
 No combinan tus cortinas con mis entretelas
@@ -83,7 +83,7 @@ Yo venía de visita y me quedé
 
    C/G       E7            Am
 Aunque soy alérgico a la franela
-     Gm7         F   Fm   Fsus2
+     Gm7         F  Fm Fsus2
 me quedé en tu cama
        Gm7          C/G   E7          Am
 No combinan tus cortinas con mis entretelas

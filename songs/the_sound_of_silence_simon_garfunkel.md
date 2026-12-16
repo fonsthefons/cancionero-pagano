@@ -22,7 +22,7 @@ Because a vision softly creeping,
 Left its seeds while I was sleeping,
         F                             C
 And the vision that was planted in my brain
-            C/B Am    C
+            C/B Am C
 Still remains
            G        Am
 Within the sound of silence.
@@ -39,7 +39,7 @@ I turned my collar to the cold and damp
 When my eyes were stabbed
                         C
 by the flash of a neon light
-                    C/B Am    C
+                    C/B Am C
 That split the night
                 G        Am
 And touched the sound of silence.
@@ -54,7 +54,7 @@ People talking without speaking,
 People hearing without listening,
                F                         C
 People writing songs that voices never share
-               C/B Am    C
+               C/B Am C
 And no one dare
             G        Am
 Disturb the sound of silence.
@@ -67,7 +67,7 @@ Silence like a cancer grows.
 Hear my words that I might teach you,
                      F           C
 Take my arms that I might reach you.
-       F                           C        C/B Am
+       F                           C     C/B Am
 But my words like silent raindrops fell,
     C             G        Am
 And echoed in the wells of silence

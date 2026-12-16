@@ -47,7 +47,7 @@ C
    A saxophone someplace far off played
 Cmaj7
    As she was walking on by the arcade
-C7                                              F
+C7                                           F
    As the light bust through a beat-up shade
        F
 Where he was waking up

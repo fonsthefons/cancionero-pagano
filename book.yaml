@@ -3,8 +3,9 @@ short_name: Pagano
 storage_key: cancionero-pagano
 install_tip: "off"
 notation_setting: false
-fold_tags: false
-fold_subtags: false
+fold_tags: true
+fold_subtags: true
+fold_all_songs: true
 sites: [ultimate_guitar]
 language_tags: true
 record_added: true

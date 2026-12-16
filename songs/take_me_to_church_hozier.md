@@ -128,7 +128,7 @@ There is no sweeter innocence than our gentle sin
 In the madness and soil of that sad earthly scene
      C/G       G
 Only then I am human
-     B7           Em    D    C
+     B7           Em D C
 Only then I am clean
  G   C  G    Cm  G     Cm  G     G5 F#5
 Oh, a - men  A - men  Aa-aa-men

@@ -1,0 +1,163 @@
+---
+title: Hot N Cold
+key: D
+autor: Katy Perry
+capo: "5"
+link: "https://open.spotify.com/track/0iGckQFyv6svOfAbAY9aWJ"
+added: "2026-12-15"
+song_tags:
+  english: []
+---
+
+Intro:
+D
+
+D                A
+You change your mind
+        Em             G
+Like a girl changes clothes
+     D     A
+Yeah you, PMS
+         Em
+Like a bitch
+         G
+I would know
+     D         A
+And you over think
+         Em
+Always speak
+    G
+Crypticly
+          D
+I should know
+      A                 Em   G
+That you're no good for me
+
+              D
+Cause you're hot then you're cold
+        A
+You're yes then you're no
+        Em
+You're in then you're out
+        G
+You're up then you're down
+       D
+You're wrong when it's right
+     A
+It's black and it's white
+   Em
+We fight, we break up
+   G
+We kiss, we make up
+      D                          A
+(you) You don't really want to stay, no
+          Em                           G
+(but you) But you don't really want to go-o
+       D
+You're hot then you're cold
+       A
+You're yes then you're no
+       Em
+You're in and you're out
+       G
+You're up and you're down
+
+D     A     Em     G
+
+D           A
+We used to be
+           Em
+Just like twins
+       G
+So in sync
+     D       A
+The same energy
+         Em       G
+Now's a dead battery
+        D            A
+Used to laugh bout nothing
+         Em       G
+Now your plain boring
+          D
+I should know that
+ A                Em   G
+You're not gonna change
+
+              D
+Cause you're hot then you're cold
+        A
+You're yes then you're no
+        Em
+You're in then you're out
+        G
+You're up then you're down
+       D
+You're wrong when it's right
+     A
+It's black and it's white
+   Em
+We fight, we break up
+   G
+We kiss, we make up
+      D                          A
+(you) You don't really want to stay, no
+          Em                           G
+(but you) But you don't really want to go-o
+       D
+You're hot then you're cold
+       A
+You're yes then you're no
+       Em
+You're in and you're out
+       G
+You're up and you're down
+
+Bm     G     D     A
+Bm     G     D     A
+
+Bm        G
+Someone call the doctor
+D        A
+Got a case of a love bi-polar
+Bm          G
+Stuck on a roller coaster
+D               A
+Can't get off this ride
+
+(STRUM SLOW OR PLUCK CHORDS)
+
+D                 A
+You change your mind
+        Em             G
+Like a girl changes clothes
+
+              D
+Cause you're hot then you're cold
+        A
+You're yes then you're no
+        Em
+You're in then you're out
+        G
+You're up then you're down
+       D
+You're wrong when it's right
+     A
+It's black and it's white
+   Em
+We fight, we break up
+   G
+We kiss, we make up
+      D                          A
+(you) You don't really want to stay, no
+          Em                           G
+(but you) But you don't really want to go-o
+       D
+You're hot then you're cold
+       A
+You're yes then you're no
+       Em
+You're in and you're out
+       G
+You're up and you're down
+
+D

@@ -54,9 +54,9 @@ ahogando el ácido en el infierno
             C
 dentro la cueva...
 
-                  Em        D                C
+                  Em      D C
  La cueva bien me sabe...
-                  Em        D                C
+                  Em      D C
  Sobra to con tu cueva...
 
  Bm     C      Bm      C
@@ -112,7 +112,7 @@ La cueva bien me sabe, soy perro que no obedece,
  sobra to con tu cueva,
     D                C
 Dios me dió cara de fantasma
-           B7       C
+           B7 C
  pa quemar...
            B7       Em
  Pa quemar mis pestañas.

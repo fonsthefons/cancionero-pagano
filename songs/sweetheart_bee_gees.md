@@ -16,13 +16,13 @@ If your heart tells
 you so that you should leave me
    A7
 Don't try to forget,
-        G                              D
+        G                     D
 you and I've never been meant
       G                                   D
 And before you fly, one kiss should tell me why
                 E
 You've forgotten all the words
-                                 A7
+                   A7
 that you once said
 
 D
@@ -44,13 +44,13 @@ I'll keep on calling you sweetheart
 If my love for you can't make you happy
         A7
 Just open the door
-                                 G               D
+                             G D
 and you won't see my anymore
            G                                     D
 And before you fly, one kiss should tell me why
                 E
 You've forgotten all the words
-                                A7
+                   A7
 that you once said
 
 When you said

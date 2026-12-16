@@ -96,7 +96,7 @@ And we're lying in the dark
 'Cause they'll all burn out one day
                       C
 They'll all burn out one day
- G   Am                         C       G  Am
+ G   Am                         C     G Am
 Oooh oh, they'll all burn out one day
                         C     C G Am
 They'll all burn out one day

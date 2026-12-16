@@ -24,7 +24,7 @@ And God, I know I'm one.
 C   D  F
 Am  E  Am  E
 
-   Am     C     D           F
+   Am     C     D       F
 My mother was a tailor.
     Am       C        E     E
 She sewed my new blue jeans.

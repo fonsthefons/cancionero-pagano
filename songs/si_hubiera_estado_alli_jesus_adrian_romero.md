@@ -19,7 +19,7 @@ Que tu muerte pidió, que te crucifico
 Lo tengo que admitir, hubiera yo también,
                   C
 clavado en esa cruz
-    Am           D                       Em    D7
+    Am           D                       Em D7
 Tus manos mi Jesús, si hubiera estado allí
 
                   G                       Em
@@ -32,7 +32,7 @@ Pensándolo más bien,
 yo fui el que corono de espinas y dolor
    Am              D
 Tu frente buen señor,
-                      Em    D7
+                      Em D7
 también yo estaba allí
 
                      G                      Em

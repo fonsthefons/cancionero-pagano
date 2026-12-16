@@ -31,7 +31,7 @@ C                        E7
 Now I don't know where I am,
                         Am
 I don't know where I've been
-           D7              G      G7
+           D7              G  G7
 But I know where I want to go
 
          C           G       Am
@@ -54,7 +54,7 @@ C                    E7
 And I thought it was strange,
                     Am
 you said everything changed
-            D7                 G     G7
+            D7                 G  G7
 You felt as if you'd just woke up
            C               E7              Am
 And you said, "This is the first day of my life.
@@ -64,7 +64,7 @@ C                E7
 But now I don't care,
                Am
 I could go anywhere with you,
-        D7            G        G7
+        D7            G     G7
 And I'd probably be happy."
 
           C     G       Am

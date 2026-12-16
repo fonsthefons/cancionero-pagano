@@ -39,7 +39,7 @@ Dm         Bb         F         C
    And you look for a place to hide?
 Dm         Bb             F        C
    Did someone break your heart inside?
-           Bb         C5
+           Bb   C5
 You're in ruins
 
 F5   C/E  D5
@@ -69,7 +69,7 @@ Dm         Bb       F        C
    And the hangover doesn't pass
 Dm           Bb   F         C
    Nothing's ever built to last
-           Bb         C5
+           Bb    C5
 You're in ruins.
 
 F5   C/E  D5

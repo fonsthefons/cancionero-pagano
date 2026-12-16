@@ -1,0 +1,71 @@
+---
+title: Ticket To Ride
+key: A
+autor: The Beatles
+link: "https://open.spotify.com/track/7CZiDzGVjUssMSOXrDNYHL"
+added: "2026-12-15"
+song_tags:
+  english: []
+---
+
+Intro:
+  A         Asus4    A      Asus4        A
+I think I'm gonna be sad, I think it's today, yeah
+                Asus4      A      Asus4  Bm   E
+The girl that's driving me mad is going away
+
+F#m                   D     F#m                   G
+She's got a ticket to ride, she's got a ticket to ride
+F#m                   E                   A
+She's got a ticket to ride, and she don't care.
+
+    A         Asus4       A     Asus4        A
+She said that living with me is bringing her down, yeah
+              Asus4    A         Asus4  Bm   E
+For she would never be free when I was around
+
+F#m                   D     F#m                   G
+She's got a ticket to ride, she's got a ticket to ride
+F#m                   E                   A
+She's got a ticket to ride, and she don't care.
+
+  D7
+I don't know why she's riding so high
+                                                  E  E7
+She ought to think twice she ought to do right by me
+  D7
+Before she gets to saying goodbye
+                                                  E
+She ought to think twice she ought to do right by me
+
+  A         Asus4    A      Asus4        A
+I think I'm gonna be sad, I think it's today, yeah
+                Asus4      A      Asus4  Bm   E
+The girl that's driving me mad is going away
+
+F#m                   D     F#m                   G
+She's got a ticket to ride, she's got a ticket to ride
+F#m                   E                   A
+She's got a ticket to ride, and she don't care.
+
+  D7
+I don't know why she's riding so high
+                                                  E  E7
+She ought to think twice she ought to do right by me
+  D7
+Before she gets to saying goodbye
+                                                  E
+She ought to think twice she ought to do right by me
+
+    A         Asus4       A     Asus4        A
+She said that living with me is bringing her down, yeah
+              Asus4    A         Asus4  Bm   E
+For she would never be free when I was around
+
+F#m                   D     F#m                   G
+She's got a ticket to ride, she's got a ticket to ride
+F#m                   E                   A
+She's got a ticket to ride, and she don't care.
+
+A       Asus4 A
+My baby don't care... 3x

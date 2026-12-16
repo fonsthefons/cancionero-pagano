@@ -39,7 +39,7 @@ Don't you worry, don't you worry child
 See heaven's got a plan for you
           Bm                     G
 Don't you worry, don't you worry now
-         A     Bm             G       A
+         A     Bm             G   A
 Yeah!          Ooh ooh ooh ooooh!
           Bm                      G
 Don't you worry, don't you worry now
@@ -71,7 +71,7 @@ Don't you worry, don't you worry child
 See heaven's got a plan for you
           Bm                     G
 Don't you worry, don't you worry now
-         A     Bm             G       A
+         A     Bm             G   A
 Yeah!          Ooh ooh ooh ooooh!
           Bm                      G
 Don't you worry, don't you worry now

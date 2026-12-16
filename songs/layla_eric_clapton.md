@@ -23,7 +23,7 @@ You know it's just your foolish pride
 
 A     Dm  Bb
 Layla
-C            Dm             Dm  Bb
+C            Dm           Dm Bb
 Got me on my knees, Layla
     C               Dm           Dm  Bb
 I'm beggin' darling please, Layla

@@ -28,7 +28,7 @@ And when you're out there, without care,
 Yeah, I was out of touch
                                        F
 But it wasn't because I didn't know enough
-                       Esus4  E
+                     Esus4 E
 I just knew too much
 
                   Am
@@ -37,7 +37,7 @@ Does that make me crazy?
 Does that make me crazy??
                   F
 Does that make me crazy???
-                  Esus4     E
+          Esus4 E
 Possibly.
 
 A
@@ -52,7 +52,7 @@ Come on now, who do you, who do you,
 who do you, who do you think you are,
                       F
 Ha ha ha bless your soul
-                             Esus4       E
+                             Esus4 E
 You really think you're in control
 
                   Am
@@ -61,7 +61,7 @@ Well, I think you're crazy!
 I think you're crazy!
                   F
 I think you're crazy,
-                  Esus4     E
+              Esus4 E
 Just like me.
 
 A
@@ -70,7 +70,7 @@ A
 to lose their lives out on a limb
             Cmaj7
 And all I remember is thinking,
-                 Esus4     E
+                 Esus4 E
 I wanna be like them
 Am
   Ever since I was little,
@@ -78,7 +78,7 @@ Am
 ever since I was little it looked like fun
                                F
 And it's no coincidence I've come
-                        Esus4     E
+                        Esus4 E
 And I can die when I'm done
 
           Am
@@ -87,7 +87,7 @@ Maybe I'm crazy
 Maybe you're crazy
             F
 Maybe we're crazy
-            Esus4     E
+         Esus4 E
 Probably
 
 A   F Cmaj7  Esus4  E  Am

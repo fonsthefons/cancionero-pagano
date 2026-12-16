@@ -36,7 +36,7 @@ put a gun against his head,
 pulled my trigger, now he's dead.
 Bb               Gm              Cm
 Mama,   life had just begun, but now I've gone and
-Eb/Cb     Eb/Bb  Am7b5   Abmaj7  Eb/G
+Eb/Cb     Eb/Bb  Am7b5 Abmaj7 Eb/G
 thrown it all    away.
 
 Eb    Bb/D  Cm          Fm

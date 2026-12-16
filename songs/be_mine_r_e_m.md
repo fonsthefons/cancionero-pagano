@@ -75,7 +75,7 @@ Esus4                        A
 I'll be the vast and stormy sea
 Esus4                              A
 I'll be the lights that guide you inward
-Esus4                         D   B    E
+Esus4                         D  B E
 I'll be the visions you will see
 B                G#m  A
 Visions you will see

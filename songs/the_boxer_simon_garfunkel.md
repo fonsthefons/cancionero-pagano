@@ -60,7 +60,7 @@ Just a come-on from the whores on Seventh Avenue.
 I do declare, there were times
            F
 when I was so lonesome
-                     C           G            C
+                     C           G         C
 I took some comfort there, la la la la la.
 
 C, C G/B Am, G, G7, C

@@ -55,7 +55,7 @@ D       A         E         G
 And I see no chance of release
 D   A     E              G
 And I know I'm dead on the surface
-D        A         E               G
+D        A         E           G
 But I am screaming underneath.
 
 E                    G

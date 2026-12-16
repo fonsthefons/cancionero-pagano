@@ -19,7 +19,7 @@ F            G
 Now here you go again
        F                G
 You say you want your freedom
-F            G                 F    G
+F            G                 F G
 Well, who am I to keep you down?
 F             G                 F
 It's only right that you should play
@@ -31,7 +31,7 @@ But listen carefully to the sound
 Of your loneliness,
         F                     G
 like a heartbeat, drives you mad
-         F            G                    F    G
+         F            G                    F G
 In the stillness of remembering what you had
               F    G
 And what you lost
@@ -46,9 +46,9 @@ Fmaj7         G6                    Fmaj7    G
 Players only love you when they're playing
      Fmaj7             G6
 Say, women, they will come
-              Fmaj7    G
+              Fmaj7 G
 and they will go
-Fmaj7             G6                   Fmaj7    G
+Fmaj7             G6                   Fmaj7 G
 When the rain washes you clean, you'll know
        Fmaj7
 You'll know
@@ -73,7 +73,7 @@ Have you any dreams you'd like to sell
 Dreams of loneliness
        F                     G
 like a heartbeat drives you mad
-         F            G                    F    G
+         F            G                    F G
 In the stillness of remembering what you had
               F    G
 And what you lost
@@ -86,9 +86,9 @@ Fmaj7         G6                Fmaj7    G
 Thunder only happens when it's raining
 Fmaj7         G6                    Fmaj7    G
 Players only love you when they're playing
-Fmaj7             G6                Fmaj7    G
+Fmaj7             G6                Fmaj7 G
 Women, they will come and they will go
-Fmaj7             G6                   Fmaj7    G
+Fmaj7             G6                   Fmaj7 G
 When the rain washes you clean, you'll know
 
     Fmaj7         G6                Fmaj7    G
@@ -97,11 +97,11 @@ Fmaj7         G6                    Fmaj7    G
 Players only love you when they're playing
      Fmaj7             G6
 Say, women, they will come
-              Fmaj7    G
+              Fmaj7 G
 and they will go
-Fmaj7             G6                   Fmaj7    G
+Fmaj7             G6                   Fmaj7 G
 When the rain washes you clean, you'll know
-       Fmaj7    G
+       Fmaj7 G
 You'll know
          Fmaj7
 You will know

@@ -18,7 +18,7 @@ C    F     C    F
 When you're weary,     feeling small
 F      Bb    F    C       F
   When tears are in your eyes,
-       C         F   C   F
+       C         F  C F
 I will dry them all
 C     G/B Am   G7                      C    Cmaj7
   I'm on your side, oh, when times get rough
@@ -40,7 +40,7 @@ When you're down and out
 When you're on the street
      Bb F    C Cmaj7   Dm7
 When evening falls so hard
-       C        F   C   F
+       C        F  C F
 I will comfort you
 C      G/B  Am   G7
   I'll take your part

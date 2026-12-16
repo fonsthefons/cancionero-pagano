@@ -17,9 +17,9 @@ E           A     E        D
 She casts a spell she's a magician
 E                 A        E            D
 She says she's a saint but i just don't know
-E              A   E       D
+E              A E D
 Oh I told you so
-E              A   E       D
+E              A E D
 Oh I told you so
 
 E              A        E         D
@@ -28,7 +28,7 @@ E              A        E         D
 A promise so fine but just for tomorrow
 E               A     E           D
 She says thats ok but i just dont know
-E              A   E       D
+E              A E D
 Oh I told you so
 E              A   E       D   E
 Oh I told you so
@@ -47,7 +47,7 @@ E             A        E          D
 Alone in her shell she dreams of tomorrow
 E               A     E            D
 She says she's ok but i just don't know
-E              A   E       D
+E              A E D
 Oh I told you so
 E              A   E       D   E
 Oh I told you so
@@ -66,11 +66,11 @@ E           A     E        D
 She casts a spell she's a magician
 E                 A        E            D
 She says she's a saint but i just don't know
-E              A   E       D
+E              A E D
 Oh I told you so
-E              A   E       D
+E              A E D
 Oh I told you so
-E              A   E       D
+E              A E D
 Oh I told you so
-E              A   E       D
+E              A E D
 Oh I told you so

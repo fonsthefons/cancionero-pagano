@@ -17,7 +17,7 @@ C                                  F
 Teeth were white and our skin was young
 Dm                            Gm
 Eyes as bright as the Spanish sun
-A                           Dm   Gm  Dm
+A                           Dm Gm Dm
 We had nothing we could hide.
 
 Dm                             Gm

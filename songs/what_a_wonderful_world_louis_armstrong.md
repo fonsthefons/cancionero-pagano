@@ -28,7 +28,7 @@ Gm7                   F     A7
 the dark sacred night,
       Db              Gm7
 And I think to myself,
-       C7        F         Gm/F   F
+       C7        F      Gm/F F
 what a wonderful world\
 
     Gm/C               C7     F/C           F6/C
@@ -52,7 +52,7 @@ Gm7                    F     A7
 than I'll ever know
       Db              Gm7
 And I think to myself
-       C7        F       Eb9  D9
+       C7        F     Eb9 D9
 what a wonderful world
    D7b9   Gm7               C7b9
 Yes     I think to myself,

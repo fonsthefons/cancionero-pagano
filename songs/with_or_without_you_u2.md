@@ -25,9 +25,9 @@ On a bed of nails she makes me wait
        A        Bm       G
 And I wait, without you
 
-            D            A
+            D       A
 With or without you
-            Bm           G
+            Bm      G
 With or without you
 
 D               A                 Bm
@@ -94,7 +94,7 @@ Bm       G
 Oh-oh-oh-oh-oh
 D        A
 Oh-oh-oh-oh
-    Bm      G
+    Bm   G
 Oh-oh-oh
 
             D         A

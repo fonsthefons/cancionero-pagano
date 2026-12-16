@@ -36,11 +36,11 @@ A A A         D/F# D/F# G           D/F# D/F# G
 D/F# D/F# G      D/F#      E
       My friends are gonna be there too
 
-           A   A   A  D/A      G
+           A   A   A  D/A  G
 I'm on the highway to hell
-    D/F#   A   A   A  D/A      G
+    D/F#   A   A   A  D/A  G
     On the highway to hell
-    D/F#   A   A   A  D/A      G
+    D/F#   A   A   A  D/A  G
            Highway to hell
     D/F#   A   A   A  D/A
 I'm on the highway to hell
@@ -65,11 +65,11 @@ A A A        D/F# D/F# G          D/F# D/F# G
 D/F# D/F# G    D/F#     E
    I'm on my way to the promised land
 
-           A   A   A  D/A      G
+           A   A   A  D/A  G
 I'm on the highway to hell
-    D/F#   A   A   A  D/A      G
+    D/F#   A   A   A  D/A  G
            Highway to hell
-    D/F#   A   A   A  D/A      G
+    D/F#   A   A   A  D/A  G
 I'm on the highway to hell
     D/F#   A   A   A  D/A
            Highway to hell
@@ -81,11 +81,11 @@ D  Dsus4  D             D  Dsus4  D  Dsus4  D
 
 | A           D/A |(D/A)    G
 
-    D/F#   A   A   A  D/A      G
+    D/F#   A   A   A  D/A  G
 I'm on the highway to hell
-    D/F#   A   A   A  D/A      G
+    D/F#   A   A   A  D/A  G
     On the highway to hell
-    D/F#   A   A   A  D/A      G
+    D/F#   A   A   A  D/A  G
 I'm on the highway to hell
     D/F#   A   A   A  D/A N.C. G
     On the highway to          hell!

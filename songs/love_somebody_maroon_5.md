@@ -1,0 +1,104 @@
+---
+title: Love Somebody
+key: C
+autor: Maroon 5
+capo: "1"
+link: "https://open.spotify.com/track/3UBVRfcLmyHmN6e7gdqlMt"
+added: "2026-12-15"
+song_tags:
+  english: []
+---
+
+Intro:
+C
+
+C              G                          Am Am C
+I know your inside, you're feeling so hollow
+            G                      Am   Am
+And it's a hard pill for you to swallow
+        C G        Am         Am
+But if I fall for you, i'll never recover
+  C  G       Am       Am
+If I fall for you, i'll never be the same
+
+C               G            Am
+I really wanna love somebody
+                  F        G    C
+I really wanna dance the night away
+                  G
+I know we're only half way there
+             Am                          F                   C
+But you can take me all the way, you can take me all the way
+                 G            Am
+I really wanna touch somebody
+                    F      G      C
+I think about you every single day
+                   G
+I know we're only half way there
+             Am                          F                    C
+But you can take me all the way, you can take me all the way
+
+                G                   Am  Am C
+You're such a hard act for me to follow
+           G                     Am         Am
+Love me today don't leave me tomorrow, yeah
+        C G        Am         Am
+But if I fall for you, i'll never recover
+  C  G       Am       Am
+If I fall for you, i'll never be the same
+
+C               G            Am
+I really wanna love somebody
+                  F        G    C
+I really wanna dance the night away
+                  G
+I know we're only half way there
+             Am                          F                   C
+But you can take me all the way, you can take me all the way
+                 G            Am
+I really wanna touch somebody
+                    F      G      C
+I think about you every single day
+                   G
+I know we're only half way there
+             Am                          F                    C
+But you can take me all the way, you can take me all the way
+
+    G      Am  F   C
+Oh, oh, oh, oh
+    G    Am  F
+Oh, oh, oh, oh
+
+C                          G
+I don't know where to start, I'm just a little lost
+Am                      F
+I wanna feel like we never gonna ever stop
+C                      G
+I don't know what to do, I'm right in front of you
+Am                              F                    C
+Asking you to stay, you should stay, stay with me tonight, yeah
+
+C               G            Am
+I really wanna love somebody
+                  F        G    C
+I really wanna dance the night away
+                  G
+I know we're only half way there
+             Am                          F                   C
+But you can take me all the way, you can take me all the way
+                 G            Am
+I really wanna touch somebody
+                    F      G      C
+I think about you every single day
+                   G
+I know we're only half way there
+             Am                          F                    C
+But you can take me all the way, you can take me all the way
+
+    G      Am  F C
+Oh, oh, oh, oh
+    G
+Oh, oh, oh, oh
+
+        Am                            F                  C
+You can take me all the way, you can take me all the way

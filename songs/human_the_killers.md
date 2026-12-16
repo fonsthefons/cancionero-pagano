@@ -24,7 +24,7 @@ I was brought, but I was kind.
 And sometimes I get nervous
        D           F#m
 when I see an open door.
-           D                D         E         E
+           D                D      E E
 Close your eyes, clear your heart.
 
         A             C#m   D           A
@@ -51,7 +51,7 @@ they always did the best they could.
 And so long to devotion,
               D            F#m
 you taught me everything I know.
-         D            D         E         E
+         D            D     E E
 Wave goodbye, wish me well.
 
                   A           C#m   D
@@ -91,7 +91,7 @@ E            F#m   D              E
   My sign is vital,  my hands are cold.
         A     C#m                    F#m      F#m
 And I'm on my knees, looking for the answer.
-       Bm    D    D
+       Bm    D D
 Are we human?
           A        C#m      D        A
 Or are we dancer?

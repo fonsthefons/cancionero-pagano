@@ -13,13 +13,13 @@ G   D   C     G
 
                                D
 The sun is overshadowed by the presence
-               C
+            C
 of the moon
 Night time has fallen,
-                              G
+                           G
 she'll be coming home soon
 Leave the door wide open, ah,
-   D                       C
+   D                    C
 so she won't need a key
 Lock it behind you baby,
                                     G-C
@@ -31,7 +31,7 @@ C                       G      Bm
 Don't let, don't let me down
 Em         C                   G
 Don't let______, don't let me down
-   D                       C       G
+   D                       C    G
 My feelings are near the ground
 
 Silence is golden, ah,
@@ -53,7 +53,7 @@ C                       G      Bm
 Don't let, don't let me down
 Em         C                   G
 Don't let______, don't let me down
-   D                       C       Em
+   D                       C    Em
 My feelings are near the ground
 
                                    C
@@ -70,7 +70,7 @@ Making life worth living
 Being alive's how you should feel
     C                        G
 And don't let, don't let me down
-   D                       C       G
+   D                       C    G
 My feelings are near the ground
 
 Don't want the sun to be shining,

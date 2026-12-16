@@ -13,7 +13,7 @@ Intro:
 
    Bm
 si te miento no me
-                             Em7 Asus2
+        Em7 Asus2
 engaño,
         Em7
 si te olvido

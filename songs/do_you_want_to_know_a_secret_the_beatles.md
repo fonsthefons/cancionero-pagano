@@ -38,7 +38,7 @@ Closer
 Let me whisper in your ear
           B7               A     B7
 Say the words you long to hear
-                  C#m  F#m     B7
+                  C#m  F#m B7
 I'm in love with you  oh
 
 E       G#m7  Gm7  F#m
@@ -56,7 +56,7 @@ Closer
 Let me whisper in your ear
           B7              A     B7
 Say the words you long to hear
-                 C#m   F#m     B7
+                 C#m   F#m B7
 I'm in love with you  oh
 
 A                F#m         C#m     Bm
@@ -79,7 +79,7 @@ Closer
 Let me whisper in your ear
           B7               A     B7
 Say the words you long to hear
-                  C#m  F#m     B7
+                  C#m  F#m B7
 I'm in love with you  oh
 
 (Fade Out?)

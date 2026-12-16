@@ -15,7 +15,7 @@ Gm7                    Bb                Eb
 Once I was seven years old, my mama told me
                                            F
 Go make yourself some friends or you'll be lonely
-Gm7                    Bb     Eb
+Gm7                    Bb  Eb
 Once I was seven years old
 
 Gm                        Bb
@@ -37,7 +37,7 @@ Gm7                       Bb            Eb
 Once I was eleven years old, daddy told me,
                                     F
 Go get yourself a wife or you'll be lonely
-Gm7                     Bb         Eb
+Gm7                     Bb  Eb
 Once I was eleven years old
 
 Gm                  Bb
@@ -58,7 +58,7 @@ Gm7                         Bb               Eb
 Once I was twenty years old, my story got told
 Eb                                    F     Gm
 Before the morning sun, when life was lonely
-Gm7                     Bb          Eb
+Gm7                     Bb  Eb
 Once I was twenty years old
 
 Gm              Bb
@@ -80,7 +80,7 @@ Eb
 I was writing about
                    F         Gm
 everything I saw before me
-Gm7                 Bb     Eb
+Gm7                 Bb  Eb
 Once I was 20 years old
 
 Gm7                    Bb
@@ -90,7 +90,7 @@ our songs have been sold
 We've traveled around the world
                 F      Gm
 and we're still roaming
-Gm7                    Bb       Eb       Bb
+Gm7                    Bb  Eb Bb
 Soon we'll be 30 years old
 
     Gm              F   Bb
@@ -147,7 +147,7 @@ Once I was seven years old, my mama told me
 Go make yourself some friends
              F     Gm
 or you'll be lonely
-                      Bb      Eb    Bb
+                      Bb   Eb Bb
 Once I was seven years old
 Gm              F         Bb
 Once I was seven years old

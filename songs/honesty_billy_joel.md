@@ -28,7 +28,7 @@ It always seems to be so hard to give
 
 Ebmaj7   F7   D/F#          Gm7  F
 Honest - y is such a lonely word
-Eb          F  Eb/Bb  Bb    D
+Eb          F  Eb/Bb  Bb D
 Everyone is so untrue-ue
 Ebmaj7   F7   D/F#        Gm7   F
 Honest - y is hardly ever heard
@@ -52,7 +52,7 @@ Eb               A7           Dsus4 D
 
 Ebmaj7   F7   D/F#          Gm7  F
 Honest - y is such a lonely word
-Eb          F  Eb/Bb  Bb    D
+Eb          F  Eb/Bb  Bb D
 Everyone is so untrue-ue
 Ebmaj7   F7   D/F#        Gm7   F
 Honest - y is hardly ever heard
@@ -69,7 +69,7 @@ Eb            Bb/F    F       Eb/Bb     Bb
    Anyone can comfort me with promises again
   C9sus4   C       F
 I know, (I know) I know,
-D/F#  D    Eb       F9sus4
+D/F#  D    Eb   F9sus4
 whoa, whoa ohhh
 
 Bb                Eb           F
@@ -89,7 +89,7 @@ Cause you're the one that I depend upon
 
 Ebmaj7   F7  D/F#                 Gm7  F
 Honest - y       is such a lonely word
-Eb          F  Eb/Bb   Bb    D
+Eb          F  Eb/Bb  Bb D
 Everyone is so untrue
 Ebmaj7   F7  D/F#               Gm7   F
 Honest - y       is hardly ever heard

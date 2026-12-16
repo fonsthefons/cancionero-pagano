@@ -69,5 +69,5 @@ F         G
 I wanna know
          C    C/B      Am    Am7/G
 Have you ever seen the rain
-F        G                C     G    C
+F        G                C G C
 Coming down on a sunny day

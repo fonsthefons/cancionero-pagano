@@ -47,7 +47,7 @@ la miel en los labios y escarcha en el pelo.
 Tenían razón,
                            Edim
 mis amantes en eso de que antes,
-                      F#m
+                F#m
 el malo era yo,
              B7
 con una excepción:
@@ -62,7 +62,7 @@ me dejó el corazón en los huesos
 y yo de rodillas.
      Am                   E
 Desde el taxi, y haciendo un exceso,
-    C#7           F#m  B7                E
+    C#7           F#m  B7           E
 me tiró dos besos, uno por mejilla.
 
  Riff
@@ -119,7 +119,7 @@ Riff 1
 Dijo: hola y adiós,
                            Edim
 y el portazo sonó como un signo
-                       F#m
+                  F#m
 de interrogación,
              B7
 sospecho que así,

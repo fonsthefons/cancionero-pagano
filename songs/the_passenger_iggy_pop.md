@@ -53,7 +53,7 @@ You know it looks so good tonight
 
 Am       F      C    G
 I am the passenger
-Am       F       C    E
+Am       F       C E
 I stay under glass
 Am     F          C          G
 I look through my window so bright
@@ -104,7 +104,7 @@ Am      F     C    G
 How-how he rides
 Am      F      C   E
 Oh, the passenger
-Am       F          C    G
+Am       F          C G
 He rides and he rides
 Am       F              C    E
 He looks through his window

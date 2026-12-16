@@ -42,7 +42,7 @@ I'm by your side.
 
 D                       Bm
 Oh, it's what you do to me,
-D                       Bm     A
+D                       Bm  A
 Oh, it's what you do to me,
 D                       Bm
 Oh, it's what you do to me,

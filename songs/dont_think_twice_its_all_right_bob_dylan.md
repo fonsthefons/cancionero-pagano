@@ -56,11 +56,11 @@ C G Am F C
 
        C               G              Am
 No, it ain't no use in callin' out my name, gal
-F                            C    G
+F                            C G
   Like you never done before
        C               G              Am
 And it ain't no use in callin' out my name, gal
-D7                          G    G7
+D7                          G G7
    I can't hear you anymore
       C
 I'm a-thinkin'

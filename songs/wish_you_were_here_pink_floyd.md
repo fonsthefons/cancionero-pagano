@@ -9,9 +9,9 @@ song_tags:
 ---
 
 Intro:
-                    Em7                G
+                  Em7 G
   (omit 1st time)
-                    Em7               A7sus4
+                  Em7 A7sus4
   (omit 2nd time)
 
 Strum

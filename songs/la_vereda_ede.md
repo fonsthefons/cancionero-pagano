@@ -110,9 +110,9 @@ Por encima del mar
 
          F   Am   G
 Y voy a volar
-         F   Am   G
+         F  Am G
 Voy a volar
-         F   Am   G
+         F  Am G
 Voy a volar
          Dm
 Voy a volar

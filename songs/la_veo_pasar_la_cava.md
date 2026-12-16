@@ -46,7 +46,7 @@ F                                   Bbm
 Déjame quererte, déjame que yo te quiera
      Eb
 deja que pase el tiempo
-                       Ab      C
+                       Ab   C
 eternamente en la primavera
  F                                  Bbm
 déjame quererte, déjame que yo te quiera
@@ -89,7 +89,7 @@ F                                   Bbm
 Déjame quererte, déjame que yo te quiera
      Eb
 deja que pase el tiempo
-                       Ab      C
+                       Ab   C
 eternamente en la primavera
  F                                  Bbm
 déjame quererte, déjame que yo te quiera

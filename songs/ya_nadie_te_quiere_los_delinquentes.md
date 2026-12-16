@@ -71,7 +71,7 @@ Criticando por la espalda
 Siempre a costa de mezclar
 Mentira y realidad
 
-D        E              A       F#m
+D        E              A    F#m
 Eres un bulto entre la gente
 No te sale nada bien
 Solo te gusta el dinero

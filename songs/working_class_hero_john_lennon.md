@@ -80,5 +80,5 @@ A working class hero is something to be
 If you want to be a hero well just follow me
        Am                     G
 If you want to be a hero well just
-       D          Am
+       D  Am
 follow me

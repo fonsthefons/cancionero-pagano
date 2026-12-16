@@ -18,7 +18,7 @@ E                          B
   El hielo hará crecer la herida,
 A          C#m  B
 más sabia, más sabia.
-E                             B          A      B
+E                             B        A B
   Si te encuentras frente al silencio…
 E                  B        A        C#m B
   Pronto te darás cuenta de todo, de todo
@@ -38,7 +38,7 @@ E                       B
 más altas, más altas.
 E
 
-E                     B          A              B
+E                     B          A      B
   Si baten contra los muros; las aguas.
 E                      B     A      C#m  B
   De la grieta nace la duda         más sabia.

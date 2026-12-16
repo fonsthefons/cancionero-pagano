@@ -34,7 +34,7 @@ There's a truth in your eyes
 saying you'll never leave me
     G       D                      Cadd9
 The touch of your hand says you'll catch
-                 D       Em  D/F#
+                 D   Em D/F#
 me where ever I fall
 Cadd9
 You say it best,
@@ -66,7 +66,7 @@ There's a truth in your eyes
 saying you'll never leave me
     G              D               Cadd9
 The touch of your hand says you'll catch
-                D        Em  D/F#
+                D    Em D/F#
 me where ever I fall
 Cadd9            D                        (E)
 You say it best,  when you say nothing at all
@@ -87,7 +87,7 @@ saying you'll never leave me
 
     G              D                Cadd9
 The touch of your hand says you'll catch
-                D      Em  D/F#
+                D    Em D/F#
 me where ever I fall
 Cadd9
 You say it best,

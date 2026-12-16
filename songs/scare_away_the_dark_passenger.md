@@ -12,13 +12,13 @@ song_tags:
 Intro:
 C
 
-    C                                          F
+    C                                  F
 So sing, sing at the top of your voice
 Am                G
 Love, without fear
                          C  C*  C/G
 in your heart
-C                                           F
+C                                       F
 Feel, feel like you still have a choice
 Am                                G
 If we all light up we can scare away
@@ -32,7 +32,7 @@ spend our weekends in bed
 We drink ourselves stupid and work ourselves dead
       Am                                     C/G
 and all just because that's what mom and dad said
-                              F    G
+             F G
 we should do
                 C
 We should run through the forests,
@@ -49,13 +49,13 @@ You should hear what
                                     G
 I'm saying and know what it means to sing
 
-    C                                          F
+    C                                  F
 So sing, sing at the top of your voice
 Am                G
 Love, without fear
                          C  C*  C/G
 in your heart
-C                                           F
+C                                       F
 Feel, feel like you still have a choice
 Am                                G
 If we all light up we can scare away
@@ -86,13 +86,13 @@ but we're all slowing
                                     G
 dying in front of f****** computers
 
-    C                                          F
+    C                                  F
 So sing, sing at the top of your voice
 Am                G
 Love, without fear
                          C  C*  C/G
 in your heart
-C                                           F
+C                                       F
 Feel, feel like you still have a choice
 Am                                G
 If we all light up we can scare away
@@ -107,7 +107,7 @@ the icecaps are melting and Al-Qaeda is here
 now every curtain twitching,
           C/G                              F
 suburban is scared of every man that's wearing
-               G
+         G
 a turban
                    C
 you see, the unknown breeds fear,
@@ -121,13 +121,13 @@ and it strangled the hope
              F                                 G
 so let's open the windows and turn on the light
 
-    C                                          F
+    C                                  F
 So sing, sing at the top of your voice
 Am                G
 Yeah love, with all
                         C  C*  C/G
 of your heart
-C                                           F
+C                                       F
 Feel, feel like you still have a choice
 Am                                G
 If we all light up we can scare away
@@ -136,15 +136,15 @@ the dark
 
            C
 Oh and sing,
-                                        F
+                              F
 sing at the top of your voice
       Am                G
 And love without fear in
                          C  C*  C/G
 your heart
-C                                          F
+C                                       F
 Feel, feel like you still have a choice
         Am                        G
 If we all light up we can scare away
-                          C
+         C
 the dark

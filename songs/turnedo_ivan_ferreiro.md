@@ -72,5 +72,5 @@ quien no tiene el valor para marcharse?
 ¿quién no tiene el valor para marcharse?
  D                                E
 ¿quien prefiere quedarse y aguantar?
- E             D               A
+ E             D        A
 marcharse y aguantar...
