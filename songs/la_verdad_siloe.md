@@ -7,6 +7,8 @@ link: "https://open.spotify.com/track/6NPMKlhQ38z5k3t7Z5GFY3"
 added: "2026-12-15"
 song_tags:
   spanish: []
+  playlists:
+    - piano
 ---
 
 Intro:

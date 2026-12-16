@@ -6,6 +6,8 @@ link: "https://www.youtube.com/watch?v=Zrb8WTOinpM"
 added: "2016-07-09"
 song_tags:
   english: []
+  playlists:
+    - piano
 ---
 
 Intro:

@@ -7,6 +7,8 @@ link: "https://open.spotify.com/track/7Fw5i56my24ZBnGS7hFX2n"
 added: "2017-11-02"
 song_tags:
   english: []
+  playlists:
+    - piano
 ---
 
 Intro:

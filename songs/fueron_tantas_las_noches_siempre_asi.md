@@ -7,6 +7,8 @@ link: "https://www.youtube.com/watch?v=r8_4-sceeuQ"
 added: "2016-07-16"
 song_tags:
   spanish: []
+  playlists:
+    - piano
 ---
 
 Intro:

@@ -7,6 +7,8 @@ link: "https://open.spotify.com/track/5e0PwEGe79HnekZ2sonCpK"
 added: "2019-08-14"
 song_tags:
   spanish: []
+  playlists:
+    - piano
 ---
 
 Intro:

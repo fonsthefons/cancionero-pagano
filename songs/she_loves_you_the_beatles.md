@@ -6,6 +6,8 @@ link: "https://open.spotify.com/track/6nEkxYIEnrbYH7h1hJ8Xn6"
 added: "2026-12-15"
 song_tags:
   english: []
+  playlists:
+    - piano
 ---
 
 Intro:
