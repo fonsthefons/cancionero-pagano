@@ -8,6 +8,7 @@ song_tags:
   english: []
   playlists:
     - piano
+    - piano_fiesta
 ---
 
 Intro:

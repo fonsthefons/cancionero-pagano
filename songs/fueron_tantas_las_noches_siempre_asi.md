@@ -9,6 +9,7 @@ song_tags:
   spanish: []
   playlists:
     - piano
+    - piano_fiesta
 ---
 
 Intro:
